@@ -83,11 +83,11 @@ In place of an agent's client list. A wrestler is listed when a source names him
 - In his 2008 book he described his pupil as unable to hide his feelings, and underneath as delicate, pure and quick to cry. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
 
 ## 💔 6. How it ended between them
-- The break came over money: the two fell out completely over the takings of the October 2010 retirement ceremony (Japanese Wikipedia, citing a tabloid site; read in full by the owner). ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- The break came over money: the two fell out completely over the takings and other matters of the October 2010 retirement ceremony (zakzak, 6 Feb 2024, read first-hand). ([source](https://www.zakzak.co.jp/article/20240206-ZDSBIJC7CFKF3F4AJHBP663HQI/))
 - From then until the stablemaster retired in 2020, Asashoryu was barred from the stable, and he was not allowed to take part in Asasekiryu's hair-cutting ceremony. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
-- In November 2020 Asashoryu told a sports paper he had been a badly behaved child to his master, that it was 99.99 percent his own fault but not 100, and that he wanted to tell him to his face that he was the one who made his biggest dream come true. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- In November 2020, as the master neared retirement, Asashoryu told Sports Hochi that he had been a badly behaved child to him, that it was 99.99 percent his own fault but not 100, and that he wanted to tell him to his face that he was the one who made his biggest dream come true. The master, he said, used to tell every gathering that his dream was to raise a wrestler stronger than himself. He added that both of them call Kochi home, and that a parent and child stay parent and child whether they like each other or not. ([source](https://hochi.news/articles/20201124-OHT1T50225.html))
 - He went back into the stable on 26 Nov 2021, after 11 years, and encouraged the suspended Asanoyama. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
-- At the farewell gathering on 5 Feb 2024 he stayed about 30 minutes without meeting the family, and said he had tried many times as a pupil to see his sick master but never could. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- At the farewell gathering on 5 Feb 2024 (about 350 guests) he was not on the guest list and met neither the family nor the new stablemaster. He said he had tried many times to see his sick master and that people around him got in the way; that whatever their differences a pupil should see his master off; that he wished they had parted with a handshake; and that he told him at the altar he was grateful for 25 titles. He left after 30 minutes, when the host began to describe a master pushed around by a naughty yokozuna. ([source](https://www.zakzak.co.jp/article/20240206-ZDSBIJC7CFKF3F4AJHBP663HQI/))
 - In his last years he said he would delete his former pupil's messages without reading them (Japanese Wikipedia). ([source](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)))
 - Asked in November 2020 whether he would raise him again: 'no comment'. ([source](https://www.daily.co.jp/general/2020/11/04/0013838309.shtml))
 - Asashoryu did come to his farewell event, though not as an invited guest (Japanese Wikipedia). ([source](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)))
@@ -107,5 +107,5 @@ In place of an agent's client list. A wrestler is listed when a source names him
 - His exact words about Asashoryu in his 2020 Bungei Shunju farewell interview (paywalled; the title says he too had wanted to be yokozuna).
 - A fetch tool summary named 'Asashoryu' as his successor and as the stable's last salaried wrestler in 2016. That was a misreading of Asasekiryu (朝赤龍), whose name differs by one character; the search preview of the same articles shows Asasekiryu.
 - They were not reconciled before his death, by Asashoryu's own account at the 2024 farewell gathering (via Japanese Wikipedia).
-- The dispute over the retirement ceremony's takings: one tabloid site via Japanese Wikipedia; no amounts known.
+- What exactly the 2010 dispute over the retirement ceremony's takings was, and any amounts: the one article read says only that they broke over it.
 
