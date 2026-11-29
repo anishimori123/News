@@ -115,6 +115,44 @@ def chart_seasons(d):
     return "".join(out)
 
 
+def chart_life(d):
+    """Life chart: a to-scale bar of life phases, then milestones grouped by phase (data field `life_chart`)."""
+    lc = d["life_chart"]
+    y0, y1, W, left, right = lc["start"], lc["end"], 900, 20, 880
+    sx = lambda y: left + (y - y0) / (y1 - y0) * (right - left)
+    phases, ms = lc["phases"], lc["milestones"]
+    rows = sum(1 + len([m for m in ms if p["from"] <= m["year"] < p["to"]]) for p in phases)
+    top, rh = 96, 30
+    H = top + rows * rh + 14
+    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{E(lc.get("title", "Life chart"))}" class="chart">']
+    for i, p in enumerate(phases):
+        col = p.get("color") or SERIES[i % len(SERIES)]
+        x, w = sx(p["from"]), sx(p["to"]) - sx(p["from"])
+        out.append(f'<rect x="{x:.1f}" y="26" width="{max(w - 2, 2):.1f}" height="26" rx="5" fill="{col}"><title>{E(p["label"])}: {int(p["from"])} to {int(p["to"])}</title></rect>')
+        out.append(f'<text x="{x:.1f}" y="68" class="tick">{int(p["from"])}</text>')
+        if w > 60:
+            out.append(f'<text x="{x + w / 2:.1f}" y="44" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:600">{E(p.get("short", p["label"]))}</text>')
+    out.append(f'<text x="{right}" y="68" class="tick" text-anchor="end">{int(y1)}</text>')
+    out.append(f'<text x="{left}" y="16" class="leg">{E(lc.get("bar_note", "Life so far, to scale"))}</text>')
+    y = top
+    for i, p in enumerate(phases):
+        col = p.get("color") or SERIES[i % len(SERIES)]
+        mine = [m for m in ms if p["from"] <= m["year"] < p["to"]]
+        out.append(f'<rect x="{left}" y="{y - 19}" width="{right - left}" height="24" rx="5" fill="{col}" opacity=".14"/>')
+        out.append(f'<rect x="{left}" y="{y - 19}" width="6" height="{rh * (len(mine) + 1) - 6}" rx="3" fill="{col}"/>')
+        out.append(f'<text x="{left + 16}" y="{y - 2}" style="font-size:13px;font-weight:700;fill:#0b0b0b">{E(p["label"])}</text>')
+        out.append(f'<text x="{right - 8}" y="{y - 2}" text-anchor="end" class="tick">{E(p.get("span", ""))}</text>')
+        y += rh
+        for m in mine:
+            out.append(f'<circle cx="{left + 3}" cy="{y - 6}" r="6" fill="#fff" stroke="{col}" stroke-width="3"/>')
+            out.append(f'<text x="{left + 18}" y="{y - 2}" style="font-size:12.5px;font-weight:700;fill:#0b0b0b">{E(m["when"])}</text>')
+            out.append(f'<text x="{left + 108}" y="{y - 2}" class="tick">{E(m.get("age", ""))}</text>')
+            out.append(f'<text x="{left + 150}" y="{y - 2}" style="font-size:12.5px;fill:#0b0b0b">{E(m.get("icon", ""))} {E(m["label"])}</text>')
+            y += rh
+    out.append("</svg>")
+    return "".join(out)
+
+
 def chart_hbars(items, unit, mx=None, fmt=str, colors=None):
     """items = [(label, value)]. One horizontal bar per row with the value written at the end."""
     mx = mx or max(v for _, v in items)
@@ -356,6 +394,9 @@ def build_html(d, sport):
                    + [["", "<b>Total</b>", "", "", "", f"<b>{apps}</b>", f"<b>{goals}</b>"]], num_cols=(5, 6)))
 
     b.append("<h2>🗓️ 3. Year-by-year timeline</h2>")
+    if d.get("life_chart"):
+        b.append(f'<h3>{E(d["life_chart"].get("title", "Life at a glance"))}</h3>{chart_life(d)}'
+                 + (f'<p class="small">{E(d["life_chart"]["note"])}</p>' if d["life_chart"].get("note") else ""))
     icon = {"club": "🏟️ Club", "japan": "🎌 Japan", "life": "🌱 Life"}
     b.append(table(["Year", "Age", "", "Type", "What happened"],
                    [[f'<b>{E(t["year"])}</b>', t["age"], t["flag"], icon[t["tag"]], E(t["event"])] for t in d["timeline"]], num_cols=(1,)))

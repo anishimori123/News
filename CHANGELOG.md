@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.35** | 2026-11-28 |  | New "life at a glance" chart on Asashoryu's page: his 46 years as five coloured chapters to scale, with 32 milestones. | 16 | 79,948 | about 20 minutes (no helpers) |
 | **v0.4.34** | 2026-11-28 |  | Asashoryu and Takasago pages: ten of Wikipedia's sources opened and read first-hand, replacing "via Wikipedia" with the original articles where possible. | 16 | 79,948 | about 20 minutes (no helpers) |
 | **v0.4.33** | 2026-11-28 |  | Asashoryu and Takasago pages updated from Japanese Wikipedia's full article, which the owner read and pasted: family, why he left school, more injuries, eight advertisers, the tax report, incidents in Mongolia, and the break with his stablemaster. | 16 | 78,680 | about 25 minutes (no helpers) |
 | **v0.4.32** | 2026-11-28 |  | Asashoryu page: new chapter on his injuries (46 days lost to injury in 11 years, almost all elbow trouble in 2008). | 16 | 76,090 | about 10 minutes (no helpers) |
@@ -72,6 +73,19 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.35 — 2026-11-28
+**Summary:** New "life at a glance" chart on Asashoryu's page: his 46 years as five coloured chapters to scale, with 32 milestones.  
+**Pages on site:** 16  
+**Words on site:** 79948  
+**Time spent:** about 20 minutes (no helpers)
+
+**What changed**
+- The build tool can now draw a life chart from a new `life_chart` block in a person's data file: a to-scale bar of life chapters, then the milestones of each chapter with date, age and an icon (🏆 victory, ⚠️ trouble, 🌱 life, 💼 business).
+- Asashoryu's page shows it at the top of the timeline section. Other pages are unchanged until they get a `life_chart` block.
+
+**Why**
+- The owner wanted a milestone chart to take in the whole life of someone this big at one look.
 
 ## v0.4.34 — 2026-11-28
 **Summary:** Asashoryu and Takasago pages: ten of Wikipedia's sources opened and read first-hand, replacing "via Wikipedia" with the original articles where possible.  
