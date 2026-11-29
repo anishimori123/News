@@ -10,7 +10,7 @@
  "figure_color": "#1d5aa8",
  "figure_note": "No. 68: he was the 68th yokozuna (grand champion) in sumo history. 青 in his name means blue.",
  "updated": "2026-11-28",
- "status": "Retired from sumo since 4 February 2010. Today (Nov 2026, age 46) he is a businessman and public figure in Mongolia; his own X profile lists Ulaanbaatar and Tokyo. Mongolia's company registry no longer lists him as a shareholder of the bank he founded. He is the uncle of the current yokozuna Hoshoryu, though the two are reported to be distant. In the news this week: on 24 Nov 2026 he posted an angry message on X tagging the head of the Japanese finance group SBI Holdings, and on 27 Nov SBI published a statement saying its chairman never said the words in the post. No new word from either side had been found by 28 Nov.",
+ "status": "Retired from sumo since 4 February 2010. Today (Nov 2026, age 46) he is a businessman and public figure in Mongolia; his own X profile lists Ulaanbaatar and Tokyo. He is not among the shareholders in his old bank's 2024 annual report. He is the uncle of the current yokozuna Hoshoryu, though the two are reported to be distant. In the news this week: on 24 Nov 2026 he posted an angry message on X tagging the head of the Japanese finance group SBI Holdings, and on 27 Nov SBI published a statement saying its chairman never said the words in the post. No new word from either side had been found by 28 Nov.",
  "summary": "Born Dolgorsürengiin Dagvadorj in Ulaanbaatar, Mongolia. He came to Japan in 1997 as a 78 kg high-school exchange student who could not yet do basic sumo moves, turned professional in January 1999, and four years later became the first Mongolian yokozuna (sumo's highest rank). He won 25 top-division championships, including all six in 2005, which nobody had done before. He was also the most criticised champion of his time and left the sport at 29 after an alleged late-night assault. Back in Mongolia he built a family business group (bank, property, mining, a circus building) and held public posts.",
  "photo": "images/asashoryu.jpg",
  "tiles": [
@@ -108,7 +108,7 @@
   ],
   [
    "After sumo",
-   "Family business group in Ulaanbaatar (bank, brokerage, property, mining, the former state circus building). As of the registry's April 2026 update he is no longer a listed shareholder of the bank. Also: head of Mongolia's freestyle wrestling federation (by 2013); special envoy of Mongolia's president for Japan (2017); producer of a fighting event in Ulaanbaatar (2017)."
+   "Family business group in Ulaanbaatar (bank, brokerage, property, mining, the former state circus building). He is not among the six shareholders in the bank's 2024 annual report. Also: head of Mongolia's freestyle wrestling federation (by 2013); special envoy of Mongolia's president for Japan (2017); producer of a fighting event in Ulaanbaatar (2017)."
   ],
   [
    "Social media",
@@ -1717,16 +1717,16 @@
       {
        "cells": [
         "Is he still an owner?",
-        "Not on the registry. He appears as a shareholder in the 2019 and 2022 entries, both now marked removed. The current list, dated 7 Aug 2023, has six names without him: his brother Sumiyabazar, M. Otgontsetseg, a Singapore citizen, the Japanese company Fulltime System Co., Ltd, UB Diversified Ltd, and one more Mongolian citizen.",
-        "REGISTRY"
+        "No. The bank's own 2024 annual report lists six shareholders and he is not one: M. Otgontsetseg 41.14%, Koh Siak Khee (Singapore) 29.92%, his brother D. Sumiyabazar 11.20%, the Japanese company Fulltime System Co., Ltd 10.00%, S. Damdinbazar 4.00%, UB Diversified Ltd 3.74% (these add up to 100%). The public registry agrees: his 2019 and 2022 entries are marked removed.",
+        "OFFICIAL (the bank's 2024 annual report, read by the owner) + REGISTRY"
        ],
-       "url": "https://opendatalab.mn/search/2693771"
+       "url": "https://www.nibank.mn/rpt/2024.pdf"
       },
       {
        "cells": [
         "Who controls it?",
-        "The registry names M. Otgontsetseg as the ultimate owner (registered 30 Sep 2022). She is also named by coki as chief executive of Royal Plaza, the circus-building company. Her relationship to him, if any, is not confirmed here.",
-        "REGISTRY + one secondary source"
+        "M. Otgontsetseg is the largest shareholder with 41.14% and the registry names her as ultimate owner (registered 30 Sep 2022). coki also names her as chief executive of Royal Plaza, the circus-building company. Her relationship to him, if any, is not confirmed here.",
+        "OFFICIAL + REGISTRY + one secondary source"
        ],
        "url": "https://opendatalab.mn/search/2693771"
       },
@@ -1740,11 +1740,19 @@
       },
       {
        "cells": [
-        "Did Japanese money come in?",
-        "In January 2021 Mongolian sites reported that an unnamed Japanese businessman had agreed to buy the bank and that the logo and management had changed. By 2023 a Japanese company, Fulltime System, is on the shareholder list.",
-        "REPORTED + REGISTRY"
+        "How healthy is the bank?",
+        "From the 2024 report as pasted by the owner (figures in million tugrik, layout partly garbled): deposits about 162,318, almost unchanged; owners' equity 13,989, up 2.3%; loan book 28,700, down from 32,484; loans classed as non-performing 26,162, down from 29,635; loans net of reserves only about 2,646; net fixed assets 108,201. My reading: about nine-tenths of the loan book is classed as bad and already written down, so this is a bank that takes deposits and holds buildings but does very little lending. The report also names two subsidiaries (National Securities and National Investment Management) and says the old logo was retired in August 2024.",
+        "OFFICIAL figures; the interpretation is my reading and the totals need a second look at the PDF"
        ],
-       "url": "https://www.arslan.mn/economy/bank/623036.shtml"
+       "url": "https://www.nibank.mn/rpt/2024.pdf"
+      },
+      {
+       "cells": [
+        "Did Japanese money come in?",
+        "Partly. On 23 Jan 2021 news.mn reported that a Japanese businessman had agreed to buy the bank, that he then held 57% and his brother's side 21.7%, and that it would soon be 100% Japanese-funded. The 2024 report shows something smaller: one Japanese company with 10%.",
+        "REPORTED (news.mn, read in full by the owner) + OFFICIAL"
+       ],
+       "url": "https://news.mn/r/2394854/"
       },
       {
        "cells": [
@@ -1910,7 +1918,7 @@
        "cells": [
         "Isao Iijima",
         "Adviser to Japan's cabinet, former aide to prime ministers",
-        "Published a talk with him in 2015 and wrote that he wanted to help him. The title promises the reason he became close to Prime Minister Abe (paywalled).",
+        "Published a talk with him in October 2015 and wrote that hearing he had stopped drinking made him want to help him. The title promises the reason he became close to Prime Minister Abe; that part is for paying members only (the owner confirmed).",
         "🟡 opening lines only"
        ],
        "url": "https://president.jp/articles/-/16389"
@@ -1946,10 +1954,10 @@
        "cells": [
         "Fulltime System Co., Ltd",
         "Japanese company",
-        "On the bank's shareholder list since August 2023. Whether it is the 'Japanese businessman' of the 2021 reports: not confirmed.",
-        "✅ registry"
+        "Holds 10.00% of the bank (2024 annual report). Whether it is the 'Japanese businessman' of the 2021 reports: not confirmed.",
+        "✅ official report"
        ],
-       "url": "https://opendatalab.mn/search/2693771"
+       "url": "https://www.nibank.mn/rpt/2024.pdf"
       },
       {
        "cells": [
@@ -1968,6 +1976,15 @@
         "✅ registry and reports"
        ],
        "url": "https://opendatalab.mn/search/2693771"
+      },
+      {
+       "cells": [
+        "Koh Siak Khee",
+        "Singapore citizen",
+        "Second-largest shareholder of the bank with 29.92% (2024). Any direct link to him: not known.",
+        "✅ official report"
+       ],
+       "url": "https://www.nibank.mn/rpt/2024.pdf"
       }
      ]
     },
@@ -2312,10 +2329,10 @@
       {
        "cells": [
         "A Japanese businessman was buying the whole bank and it would become 100% Japanese-owned.",
-        "Mongolian sites, January 2021",
-        "Partly borne out: a Japanese company is on the 2023 shareholder list. But the bank is not 100% Japanese-owned on the registry."
+        "news.mn (23 Jan 2021) and other Mongolian sites",
+        "Not borne out as stated. The bank's 2024 report shows one Japanese company with 10.00%; the largest holders are a Mongolian citizen (41.14%) and a Singapore citizen (29.92%). What did happen: he left the shareholder list."
        ],
-       "url": "https://www.arslan.mn/economy/bank/623036.shtml"
+       "url": "https://news.mn/r/2394854/"
       }
      ]
     }
@@ -2487,32 +2504,12 @@
        "https://news.yahoo.co.jp/articles/bdbe4b5b5b681235afe6281111316aba07761370"
       ],
       [
-       "National Investment Bank's 2024 annual report (blocked for my tools). Would show shareholders with percentages, profit or loss and the auditor's opinion.",
-       "https://www.nibank.mn/rpt/2024.pdf"
-      ],
-      [
-       "isee.mn on the bank's branches closing (error).",
-       "http://www.isee.mn/n/39380"
-      ],
-      [
-       "xemnel.com on health-insurance money in the bank (error).",
-       "https://xemnel.com/archives/11991"
-      ],
-      [
-       "news.mn articles on the bank (only headlines seen): Japanese investors, Jan 2021.",
-       "https://news.mn/r/2394854/"
-      ],
-      [
        "news.mn: the 66.6 billion tugrik debt cleared, Oct 2024 (headline only).",
        "https://news.mn/r/2758733/"
       ],
       [
        "SBI's 17 May 2022 release on Royal Plaza (the list page shows the title; the PDF itself was not opened).",
        "https://www.sbigroup.co.jp/news/2022/05.html"
-      ],
-      [
-       "President Online, 2015: Iijima's talk with him, on why he became close to Prime Minister Abe (paywall).",
-       "https://president.jp/articles/-/16389"
       ],
       [
        "Bungei Shunju: the stablemaster's 2020 farewell interview (paywall).",
@@ -2539,6 +2536,26 @@
       [
        "28 Nov 2026: Number's October 2010 interview needs a login; not read.",
        "https://number.bunshun.jp/premier/articles/10314"
+      ],
+      [
+       "28 Nov 2026: National Investment Bank, 2024 annual report (text pasted by the owner). Six shareholders with percentages, none of them Dagvadorj; two subsidiaries; a Japan representative office opened in 2006, the first by a Mongolian commercial bank; headline figures for deposits, equity, loans and bad loans. The financial statement pages are images, so the audited totals were not captured.",
+       "https://www.nibank.mn/rpt/2024.pdf"
+      ],
+      [
+       "28 Nov 2026: news.mn, 23 Jan 2021, by A. Zul (read in full by the owner). A Japanese businessman had agreed to invest in and buy the bank; management and logo had changed; he then held 57% and his brother's side 21.7%; it was said to become 100% Japanese-funded. The businessman is not named.",
+       "https://news.mn/r/2394854/"
+      ],
+      [
+       "28 Nov 2026: President Online, Oct 2015. The owner confirms it is a members-only article; only Iijima's opening (he stopped drinking; Iijima wants to help him) is free.",
+       "https://president.jp/articles/-/16389"
+      ],
+      [
+       "28 Nov 2026: his X profile, signed-in view pasted by the owner: posts from 8 Sep to 22 Oct 2026, now summarised under 'In his own words'.",
+       "https://x.com/Asashoryu"
+      ],
+      [
+       "28 Nov 2026: the owner judged the other blocked Mongolian sites (isee.mn, xemnel.com) not useful; dropped from the list.",
+       ""
       ]
      ]
     }
@@ -2825,10 +2842,10 @@
   ]
  },
  "own_words": {
-  "intro": "His own X account, read through the desktop browser without signing in, so only the pinned post and the four newest posts were visible. This is first-hand for what he said, not proof that what he said is true.",
+  "intro": "His own X account. Two readings: my tools read it without signing in on 28 Nov 2026 (pinned post and the four newest), and the owner pasted the signed-in view the same day, which showed posts from 8 Sep to 22 Oct. This is first-hand for what he said, not proof that what he said is true. Many posts are in Mongolian and X's automatic translation (wrongly labelled 'from Russian') is rough, so those rows are marked.",
   "account": "X account @Asashoryu (about 368,600 followers, about 62,900 posts, joined October 2011; the profile names him as the 68th yokozuna and lists sauna as a hobby)",
   "read_on": "2026-11-28",
-  "note": "Post links go to the profile because single-post addresses were not visible without signing in.",
+  "note": "Post links go to the profile because single-post addresses were not captured. The owner's signed-in view did not show the two 24 Nov posts at the top; whether that is a display quirk or the posts were removed is not known, and my tools could not load the post list a second time.",
   "items": [
    {
     "date": "2026-11-24",
@@ -2859,6 +2876,54 @@
     "what": "A short joking line in Mongolian about coffee. About 5.1 million views.",
     "url": "https://x.com/Asashoryu",
     "tells": "His posts travel far: millions of views for a single line."
+   },
+   {
+    "date": "2026-10-22",
+    "what": "In Japanese: wonders what kind of country has pressure on the press, and calls it strange.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "The 'pressure' claim about the fire story that Agora said he gave no evidence for."
+   },
+   {
+    "date": "2026-10-20",
+    "what": "In Japanese: says it is one-sided to blame only the Japanese, and asks why nobody mentions the Mongolian members of parliament who took the group there.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "On the fire he defended the Japanese side and pointed at Mongolian politicians."
+   },
+   {
+    "date": "2026-10-11",
+    "what": "In Mongolian (machine-translated, unreliable): a shocked, angry post on first hearing that the nature reserve had burned. The automatic translation renders part of it as an insult aimed at Japanese people; the original was not checked.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "His first reaction was fury; nine days later he was arguing the opposite side. A good example of feeling first, position later."
+   },
+   {
+    "date": "2026-10-08",
+    "what": "In Mongolian (machine-translated): lists facts about a gas plant on Sakhalin in Russia, including the shares of Japanese investors.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "He follows resource deals and Japanese investment in the region."
+   },
+   {
+    "date": "2026-10-01",
+    "what": "Mixed Mongolian and Japanese, addressed to a Mongolian member of parliament: asks why he did not join the prime minister's working visit, and says he had expected him to work for Japan and Mongolia.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "He comments on Mongolian politicians by name and sees himself as a judge of who serves the Japan link."
+   },
+   {
+    "date": "2026-09-29",
+    "what": "In Mongolian (machine-translated): says he is glad to act as a bridge to Japan's ruling party for many young people, and that opening the road is what matters.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "How he describes his own role: a go-between."
+   },
+   {
+    "date": "2026-09-23",
+    "what": "In Japanese, to the new ozeki Aonishiki: his lower body is too stiff, he understands the ankle pain, aim for sliding-feet sumo, do not fight long bouts in that state, keep going.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "The teacher's instinct: specific technical advice to a wrestler who is not his pupil."
+   },
+   {
+    "date": "2026-09-10 and 09-16",
+    "what": "In Mongolian (machine-translated, unclear): sharp one-liners about Mongolian politics, foreigners being insulted, and China.",
+    "url": "https://x.com/Asashoryu",
+    "tells": "Too garbled to use; shows he posts on home politics often."
    }
   ]
  },
@@ -2921,7 +2986,6 @@
   "Whether the name 'ASA Group' is correct for his holding company, and what he personally owns today. The registry shows he left the bank's shareholder list, but not whether he sold, transferred or still controls shares through others.",
   "M. Otgontsetseg's relationship to him, and why she is listed as the bank's ultimate owner and as Royal Plaza's chief executive.",
   "The size of SBI's 2022 investment in Royal Plaza, the current shareholder list (seen only through coki), and whether any dispute exists.",
-  "Whether Fulltime System is the 'Japanese businessman' of the January 2021 reports, and what share it holds.",
   "The 2020 allegations about insider loans and state deposits at the bank (anonymous sources), and what the anti-corruption inquiry concluded.",
   "The year the circus building became his (2007 or 2008), the price, and the exact contract terms.",
   "Yujiro Asano's role in the 2010 settlement (one magazine site; no year given there).",
@@ -2949,7 +3013,11 @@
   "Whether he visited the Japanese prime minister's office about the fire, as he announced on 26 Oct 2026.",
   "What actually lies behind the 24 Nov 2026 SBI post, and whether the embassy was consulted.",
   "Hoshoryu's first step into Japan and how much his uncle arranged it (the relevant pages were not read).",
-  "Instagram account @asashoryu68: named by J-CAST, not opened."
+  "Instagram account @asashoryu68: named by J-CAST, not opened.",
+  "Whether Fulltime System (10% of the bank) is the 'Japanese businessman' of the January 2021 reports, and who Koh Siak Khee (29.92%) is.",
+  "The bank's audited totals for 2024 (the pasted figures do not add up cleanly), and my reading that most of its loan book is classed as bad.",
+  "Whether his two 24 Nov 2026 posts about SBI are still on his profile. They were visible to my tools on 28 Nov; the owner's signed-in view the same day began at 22 Oct.",
+  "What his Mongolian-language posts say exactly: X's automatic translation is rough and mislabels the language."
  ],
  "videos": {
   "intro": "No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.",
