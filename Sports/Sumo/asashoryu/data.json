@@ -2376,6 +2376,114 @@
    ]
   },
   {
+   "emoji": "🩹",
+   "title": "Injuries",
+   "intro": "For a man who fought about 840 professional bouts he was hurt remarkably little. He missed 76 days in his career, but 30 of those were the 2007 suspension, so injury cost him 46 days: parts of four tournaments and one whole one. Nearly all of it was the same weak point, his elbows, and nearly all of it came in one bad stretch in 2008. He never had a career-ending injury; he left sumo for other reasons. Only injuries reported from his wrestling career are listed; nothing private.",
+   "parts": [
+    {
+     "heading": "Injury by injury",
+     "kind": "table",
+     "headers": [
+      "When",
+      "What",
+      "Days missed",
+      "What happened next"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Jul 2003",
+        "Bruised neck. He pulled out from day 10 of the tournament in which he had been disqualified for the hair pull.",
+        "5",
+        "Back in September and won the title."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "May 2006",
+        "Right elbow. Pulled out after three days (1 win, 2 losses).",
+        "12",
+        "Warned by the chairman for turning up in the dressing room during his absence to collect signatures for a Mongolia tour. Won the next three tournaments."
+       ],
+       "url": "http://asasyoryu.yoihanashi.net/2007/08/post_7.html"
+      },
+      {
+       "cells": [
+        "Jul 2007",
+        "Doctor's certificate after winning the tournament: damaged ligament on the inside of the left elbow, a nerve problem in the same arm, acute lower-back pain and a stress fracture of the lowest vertebra of the lower back. About six weeks' rest.",
+        "0 from injury (then the suspension: 30)",
+        "This is the certificate behind the football-match affair. His doctor said later the elbow would not need surgery and the back was improving."
+       ],
+       "url": "https://www.jiji.com/jc/v4?id=sumo-jikenshi201712210009"
+      },
+      {
+       "cells": [
+        "Jul 2008",
+        "Left elbow again, hurt when he was pushed down on day 5; he had also had a sore right ankle and little practice beforehand. Pulled out from day 6 (3 wins, 3 losses).",
+        "9",
+        "His first mid-tournament withdrawal since May 2006."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Sep 2008",
+        "Still not right: four losses by day 9, and the chairman advised him to stop. Pulled out (5 wins, 5 losses).",
+        "5",
+        "Talk of retirement begins."
+       ],
+       "url": "http://asasyoryu.yoihanashi.net/2007/08/post_7.html"
+      },
+      {
+       "cells": [
+        "Nov 2008",
+        "Sat out the whole tournament to recover.",
+        "15",
+        "Three tournaments in a row not completed."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Jan 2009",
+        "Returned with the left elbow still slow to heal and little practice; critics expected him to retire if he started badly.",
+        "0",
+        "Won the title in a playoff."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/10420"
+      }
+     ]
+    },
+    {
+     "heading": "What to take from it (my analysis)",
+     "kind": "list",
+     "rows": [
+      [
+       "One weak point: both elbows. That fits his style, which relied on grabbing the belt fast and throwing, and it is where the load goes.",
+       ""
+      ],
+      [
+       "His lightness protected him. Heavy wrestlers ruin their knees; no serious knee injury was found for him.",
+       ""
+      ],
+      [
+       "From his top-division debut in January 2001 to May 2006 he missed only five days in more than five years. That durability is a large part of how he won 25 titles.",
+       ""
+      ],
+      [
+       "The 2007 certificate was real medicine, signed by a doctor, and it was also the paper that made the football match look so bad. Both things are true.",
+       "https://www.jiji.com/jc/v4?id=sumo-jikenshi201712210009"
+      ],
+      [
+       "After retiring he said in 2024 that he was not ill and that his weight loss was a challenge to himself.",
+       "https://www.daily.co.jp/general/2024/03/09/0017412295.shtml"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "emoji": "💪",
    "title": "Still fit and strong after sumo: how?",
    "intro": "Short answer: the opposite of what most former wrestlers do. Many stay heavy and their health suffers. He did three things, all shown in his own posts and in reports: he stopped drinking, he kept training (running and weights), and he took off about 35 kg on purpose. The clearest proof of his strength is the 2017 TV special, when at 37, seven years after retiring, he beat eight challengers in one night. What is NOT known: his actual training plan and diet. No source describes them, so nothing here is a routine you could copy.",
@@ -3389,7 +3497,9 @@
   "His weight when he retired: the sumo association's profile says 154 kg (per Daily Sports); Wikipedia says about 148 kg in 2010.",
   "My career-earnings total (about 1.2 billion yen) is arithmetic, not a reported figure. The weakest parts are the cash from sponsor envelopes and the rank bonus.",
   "Any fee for the Fanta adverts, TV appearances, the 2010 retirement ceremony or the 2017 Abema special.",
-  "His income and wealth today. No dependable figure exists."
+  "His income and wealth today. No dependable figure exists.",
+  "Injury details come from Japanese Wikipedia, Jiji and a 2007 list of his troubles; no medical record is public. Whether any elbow was ever operated on: not found (his doctor said in 2007 that surgery was not expected).",
+  "The count of about 840 professional bouts is wins plus losses (669 + 173) from the same tables."
  ],
  "videos": {
   "intro": "No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.",

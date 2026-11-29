@@ -453,7 +453,28 @@ Section 1 gives the public picture. This chapter collects first-hand accounts: h
 - He has tried to change the thing that hurt him most, alcohol. That is to his credit and is easy to miss.
 - Caution: the kindest stories come from a sympathetic reporter's book and from his own attendants. The harshest come from people he embarrassed. Both are true to their tellers.
 
-### 💪 8.8 Still fit and strong after sumo: how?
+### 🩹 8.8 Injuries
+For a man who fought about 840 professional bouts he was hurt remarkably little. He missed 76 days in his career, but 30 of those were the 2007 suspension, so injury cost him 46 days: parts of four tournaments and one whole one. Nearly all of it was the same weak point, his elbows, and nearly all of it came in one bad stretch in 2008. He never had a career-ending injury; he left sumo for other reasons. Only injuries reported from his wrestling career are listed; nothing private.
+
+#### Injury by injury
+| When | What | Days missed | What happened next | Source |
+|---|---|---|---|---|
+| Jul 2003 | Bruised neck. He pulled out from day 10 of the tournament in which he had been disqualified for the hair pull. | 5 | Back in September and won the title. | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
+| May 2006 | Right elbow. Pulled out after three days (1 win, 2 losses). | 12 | Warned by the chairman for turning up in the dressing room during his absence to collect signatures for a Mongolia tour. Won the next three tournaments. | [link](http://asasyoryu.yoihanashi.net/2007/08/post_7.html) |
+| Jul 2007 | Doctor's certificate after winning the tournament: damaged ligament on the inside of the left elbow, a nerve problem in the same arm, acute lower-back pain and a stress fracture of the lowest vertebra of the lower back. About six weeks' rest. | 0 from injury (then the suspension: 30) | This is the certificate behind the football-match affair. His doctor said later the elbow would not need surgery and the back was improving. | [link](https://www.jiji.com/jc/v4?id=sumo-jikenshi201712210009) |
+| Jul 2008 | Left elbow again, hurt when he was pushed down on day 5; he had also had a sore right ankle and little practice beforehand. Pulled out from day 6 (3 wins, 3 losses). | 9 | His first mid-tournament withdrawal since May 2006. | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
+| Sep 2008 | Still not right: four losses by day 9, and the chairman advised him to stop. Pulled out (5 wins, 5 losses). | 5 | Talk of retirement begins. | [link](http://asasyoryu.yoihanashi.net/2007/08/post_7.html) |
+| Nov 2008 | Sat out the whole tournament to recover. | 15 | Three tournaments in a row not completed. | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
+| Jan 2009 | Returned with the left elbow still slow to heal and little practice; critics expected him to retire if he started badly. | 0 | Won the title in a playoff. | [link](https://number.bunshun.jp/articles/-/10420) |
+
+#### What to take from it (my analysis)
+- One weak point: both elbows. That fits his style, which relied on grabbing the belt fast and throwing, and it is where the load goes.
+- His lightness protected him. Heavy wrestlers ruin their knees; no serious knee injury was found for him.
+- From his top-division debut in January 2001 to May 2006 he missed only five days in more than five years. That durability is a large part of how he won 25 titles.
+- The 2007 certificate was real medicine, signed by a doctor, and it was also the paper that made the football match look so bad. Both things are true. ([source](https://www.jiji.com/jc/v4?id=sumo-jikenshi201712210009))
+- After retiring he said in 2024 that he was not ill and that his weight loss was a challenge to himself. ([source](https://www.daily.co.jp/general/2024/03/09/0017412295.shtml))
+
+### 💪 8.9 Still fit and strong after sumo: how?
 Short answer: the opposite of what most former wrestlers do. Many stay heavy and their health suffers. He did three things, all shown in his own posts and in reports: he stopped drinking, he kept training (running and weights), and he took off about 35 kg on purpose. The clearest proof of his strength is the 2017 TV special, when at 37, seven years after retiring, he beat eight challengers in one night. What is NOT known: his actual training plan and diet. No source describes them, so nothing here is a routine you could copy.
 
 #### The evidence, in order
@@ -477,7 +498,7 @@ Short answer: the opposite of what most former wrestlers do. Many stay heavy and
 - Stopping alcohol came first, years before the weight loss. My reading is that everything else followed from that. ([source](https://number.bunshun.jp/articles/-/833504))
 - Caution: weights and dates come from his own posts as reported by sports papers. The body-fat figures and workout lists on fan sites have no source and are left out.
 
-### 📰 8.9 This week: the SBI post, step by step
+### 📰 8.10 This week: the SBI post, step by step
 Nobody outside knows yet what happened. Four things are solid: what he posted, what SBI answered, that SBI invested in the company behind his old circus building in 2022, and that he has since dropped off the shareholder lists of both that company and his bank. I looked again on 28 Nov 2026: no new post was visible on his profile, no Mongolian news report on the row turned up in two searches, and no Japanese outlet has explained the background.
 
 #### Timeline (Japan time)
@@ -502,7 +523,7 @@ Nobody outside knows yet what happened. Four things are solid: what he posted, w
 - SBI's statement denies the words but says nothing about whether the two sides have a dispute. ([source](https://www.sbigroup.co.jp/news/2026/1127_16764.html))
 - What to watch: his X account, any statement from Mongolia's embassy in Tokyo, the news site ikon.mn, and whether SBI or Royal Plaza says more. ([source](https://news.yahoo.co.jp/articles/31dce5de7df9f999125de31fcc74ea9c286ce1cd))
 
-### 🗯️ 8.10 Rumours and unofficial reports (NOT facts)
+### 🗯️ 8.11 Rumours and unofficial reports (NOT facts)
 Weekly magazines, single insiders and old tabloid lines. None of these is established. They are here so you know what was said and how well it stands up. Nothing in this table is used anywhere else on the page as a fact.
 
 #### Claims and checks
@@ -520,7 +541,7 @@ Weekly magazines, single insiders and old tabloid lines. None of these is establ
 | He now earns about 1 billion yen a year and is worth more than 10 billion yen. | Several Japanese celebrity-money websites, 2024 to 2026 | No source is given on any of them. Against: the only careful estimate (Forbes, 2012) was far lower and hedged; he has left the bank's shareholder list; the bank's own figures look weak. Treat as unfounded. | [link](https://richness4.com/asashouryu-sigoto-nensyuu/) |
 | Retiring would bring him about 1 billion yen in all: the association's payment, more than 300 million from the retirement ceremony, a tell-all book and a fighting debut. | A tabloid item of February 2010, copied on a blog | Partly wrong already: the book and the fighting career never happened. The ceremony's takings were never published. | [link](https://minkara.carview.co.jp/smart/userid/361287/blog/16807623/) |
 
-### 🇲🇳 8.11 Good references on Mongolia
+### 🇲🇳 8.12 Good references on Mongolia
 To understand him it helps to understand his country: three million people between Russia and China, one of the emptiest lands on earth, socialist until 1990, then a hard jump to a market economy in the years he was a boy, and since the 2000s a mining economy with repeated banking troubles. These are solid places to read more. All links were seen working in my searches on 28 Nov 2026.
 
 #### Where to read
@@ -542,7 +563,7 @@ To understand him it helps to understand his country: three million people betwe
 - Many Mongolian news sites mix reporting with unnamed sources and strong opinion. Treat a single site as a lead, not as proof.
 - Amounts are in tugrik (MNT). Very roughly, 1 billion tugrik was about 300,000 to 400,000 US dollars in the early 2020s (my rough figure; check the rate for any exact sum).
 
-### 🔒 8.12 Sources I could not open (for you to check by hand)
+### 🔒 8.13 Sources I could not open (for you to check by hand)
 These pages were blocked, behind a paywall, or seen only as a headline. If you open one and paste what you find, I will add it under 'Checked by the owner'.
 
 #### Could not open
@@ -712,6 +733,8 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - My career-earnings total (about 1.2 billion yen) is arithmetic, not a reported figure. The weakest parts are the cash from sponsor envelopes and the rank bonus.
 - Any fee for the Fanta adverts, TV appearances, the 2010 retirement ceremony or the 2017 Abema special.
 - His income and wealth today. No dependable figure exists.
+- Injury details come from Japanese Wikipedia, Jiji and a 2007 list of his troubles; no medical record is public. Whether any elbow was ever operated on: not found (his doctor said in 2007 that surgery was not expected).
+- The count of about 840 professional bouts is wins plus losses (669 + 173) from the same tables.
 
 ## 🎥 Appendix: videos and interviews
 No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.

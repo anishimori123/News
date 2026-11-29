@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.32** | 2026-11-28 |  | Asashoryu page: new chapter on his injuries (46 days lost to injury in 11 years, almost all elbow trouble in 2008). | 16 | 76,025 | about 10 minutes (no helpers) |
 | **v0.4.31** | 2026-11-28 |  | Asashoryu page: new chapter adding up what he earned, about 1.2 billion yen from sumo by my estimate, plus what is and is not known about adverts and income after sumo. | 16 | 75,450 | about 15 minutes (no helpers) |
 | **v0.4.30** | 2026-11-28 |  | Asashoryu page: new chapter on how he has stayed fit and strong since retiring (no alcohol, steady training, about 35 kg lost on purpose, eight wins in one night at 37). | 16 | 74,472 | about 10 minutes (no helpers) |
 | **v0.4.29** | 2026-11-28 |  | Asashoryu page updated with four sources the owner read by hand: the bank's 2024 annual report (he is not a shareholder), the 2021 news.mn article, his older X posts and the President Online paywall check. | 16 | 73,690 | about 15 minutes (no helpers) |
@@ -69,6 +70,18 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.32 — 2026-11-28
+**Summary:** Asashoryu page: new chapter on his injuries (46 days lost to injury in 11 years, almost all elbow trouble in 2008).  
+**Pages on site:** 16  
+**Words on site:** 76025  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- New deep dive "Injuries": a dated table (neck 2003, right elbow 2006, the 2007 doctor's certificate, left elbow 2008) with days missed and what happened next, plus my analysis.
+
+**Why**
+- The owner asked whether he suffered any injuries.
 
 ## v0.4.31 — 2026-11-28
 **Summary:** Asashoryu page: new chapter adding up what he earned, about 1.2 billion yen from sumo by my estimate, plus what is and is not known about adverts and income after sumo.  
