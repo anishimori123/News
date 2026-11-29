@@ -61,6 +61,7 @@ In place of an agent's client list. A wrestler is listed when a source names him
 ## 🚪 4. How he found Asashoryu
 - The door was a friendship. The sumo coach of Meitoku Gijuku High School, Toshiyuki Hamamura, had been his classmate at Kindai University, and recommended the boy as someone who never stopped training. ([source](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)))
 - Why the timing: the boy would have turned 19 in his last school year and an age rule barred him from high-school tournaments, so he needed somewhere to go. The stablemaster said later that he had wanted a lively kid to pull the stable along and that this one, though small, was exactly that. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- Asashoryu's own version, at his retirement press conference: it began with a phone call from the stablemaster after he took third place at a high-school tournament. ([source](https://www.jiji.com/jc/v2?id=20100204asasyou_14))
 - He saw the talent himself and invited him before graduation, in December 1998. ([source](https://number.bunshun.jp/articles/-/865333))
 - Asashoryu told him on joining that he wanted to rise fast and become yokozuna. ([source](https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14))
 - A patron of the stable bet the newcomer a diamond that he could not do it in five years. He did it in four. ([source](https://number.bunshun.jp/articles/-/833504))
@@ -83,6 +84,7 @@ In place of an agent's client list. A wrestler is listed when a source names him
 - In his 2008 book he described his pupil as unable to hide his feelings, and underneath as delicate, pure and quick to cry. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
 
 ## 💔 6. How it ended between them
+- On the day he retired (4 Feb 2010) Asashoryu still called his master a stand-in parent and said he was grateful; he said he had always known the two of them would one day sit side by side at such a press conference. The break came afterwards. ([source](https://www.jiji.com/jc/v2?id=20100204asasyou_14))
 - The break came over money: the two fell out completely over the takings and other matters of the October 2010 retirement ceremony (zakzak, 6 Feb 2024, read first-hand). ([source](https://www.zakzak.co.jp/article/20240206-ZDSBIJC7CFKF3F4AJHBP663HQI/))
 - From then on Asashoryu was in effect barred from the stable, and could not take part in Asasekiryu's hair-cutting ceremony (zakzak, 27 Nov 2021, read first-hand). ([source](https://www.zakzak.co.jp/article/20211127-NB46VU4OUNK2HAJ4DY42PF6ZJQ/))
 - In November 2020, as the master neared retirement, Asashoryu told Sports Hochi that he had been a badly behaved child to him, that it was 99.99 percent his own fault but not 100, and that he wanted to tell him to his face that he was the one who made his biggest dream come true. The master, he said, used to tell every gathering that his dream was to raise a wrestler stronger than himself. He added that both of them call Kochi home, and that a parent and child stay parent and child whether they like each other or not. ([source](https://hochi.news/articles/20201124-OHT1T50225.html))

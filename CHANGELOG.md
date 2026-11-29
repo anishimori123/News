@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.36** | 2026-11-28 |  | Asashoryu and Takasago pages: seven more sources the owner opened by hand, including his own words at the 2010 retirement press conference. | 16 | 80,936 | about 15 minutes (no helpers) |
 | **v0.4.35** | 2026-11-28 |  | New "life at a glance" chart on Asashoryu's page: his 46 years as five coloured chapters to scale, with 32 milestones. | 16 | 79,948 | about 20 minutes (no helpers) |
 | **v0.4.34** | 2026-11-28 |  | Asashoryu and Takasago pages: ten of Wikipedia's sources opened and read first-hand, replacing "via Wikipedia" with the original articles where possible. | 16 | 79,948 | about 20 minutes (no helpers) |
 | **v0.4.33** | 2026-11-28 |  | Asashoryu and Takasago pages updated from Japanese Wikipedia's full article, which the owner read and pasted: family, why he left school, more injuries, eight advertisers, the tax report, incidents in Mongolia, and the break with his stablemaster. | 16 | 78,680 | about 25 minutes (no helpers) |
@@ -73,6 +74,22 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.36 — 2026-11-28
+**Summary:** Asashoryu and Takasago pages: seven more sources the owner opened by hand, including his own words at the 2010 retirement press conference.  
+**Pages on site:** 16  
+**Words on site:** 80936  
+**Time spent:** about 15 minutes (no helpers)
+
+**What changed**
+- New part "The day he retired, in his own words" (Jiji's question-and-answer record): why he retired, his view that reports and reality differed, his line about becoming a demon on the ring, his happiest moment.
+- The 2013 party incident, the 2016 resignation from the wrestling association, the 2017 film with Jack Ma and the 2025 shrine ceremony now rest on the original articles.
+- The retirement ceremony: about 10,000 spectators (J-CAST).
+- Takasago page: how Asashoryu himself told the story of being recruited, and that on retirement day he still called his master a stand-in parent.
+- Seven entries added to "Checked by the owner"; five links leave the could-not-open list.
+
+**Why**
+- The owner opened the pages my tools could not and pasted them.
 
 ## v0.4.35 — 2026-11-28
 **Summary:** New "life at a glance" chart on Asashoryu's page: his 46 years as five coloured chapters to scale, with 32 milestones.  
