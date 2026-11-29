@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.28** | 2026-11-28 | 🆕 **🏯 Takasago stablemaster (former ozeki Asashio)** | Asashoryu deeper dig: his bank and circus building today, the businessmen around him, a personality chapter, Mongolia references, the owner's hand-checked sources, plus a new page for his stablemaster Takasago. | 16 | 72,562 | about 40 minutes (no helpers) |
 | **v0.4.27** | 2026-11-28 | 🆕 **🤼 Asashoryu Akinori** | New sport and person: Asashoryu (sumo), the first Mongolian yokozuna, from his childhood in Ulaanbaatar to his businesses today and this week's SBI news. | 15 | 67,723 | about 60 minutes (5 research helpers running in parallel) |
 | **v0.4.26** | 2026-11-27 |  | The "Add your own photo: see README" line is removed from the name-and-number boxes. | 14 | 57,726 | about 5 minutes |
 | **v0.4.25** | 2026-11-27 |  | Every athlete now has a name-and-number box: NOMO 16, SATO 8 and YOSHIDA 4, each with a one-line note saying which number it is. | 14 | 57,726 | about 15 minutes |
@@ -65,6 +66,26 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.28 — 2026-11-28
+**Summary:** Asashoryu deeper dig: his bank and circus building today, the businessmen around him, a personality chapter, Mongolia references, the owner's hand-checked sources, plus a new page for his stablemaster Takasago.  
+**New pages:** 🏯 Takasago stablemaster (former ozeki Asashio)  
+**Pages on site:** 16  
+**Words on site:** 72562  
+**Time spent:** about 40 minutes (no helpers)
+
+**What changed**
+- New page under Agents: the Takasago stablemaster (former ozeki Asashio), the nearest thing Asashoryu had to an agent: timeline, wrestlers he raised, how he found Asashoryu, criticism and his defence, how it ended between them.
+- Asashoryu, businesses today: Mongolia's public company registry (read through the desktop browser) shows his bank is still licensed but he is no longer a listed shareholder; a Japanese company is. The circus-building company now lists SBI's subsidiary. Reported troubles at the bank are added and labelled.
+- Asashoryu, new chapter "Businessmen and politicians around him" (SBI's Kitao, patron Yujiro Asano, Horie, Nishimura and Kenjo, Iijima, Abe, Battulga, Passin) with how sure each link is.
+- Asashoryu, new chapter "Personality: what the people closest to him say" (attendants, a reporter's book, his stablemaster, writers).
+- Asashoryu, new chapter "Good references on Mongolia".
+- SBI chapter re-checked on 28 Nov: nothing new from either side; my reading is added and labelled as not a fact.
+- "Checked by the owner": Time Asia 2003 and Mainichi 11 Feb 2010 (both read in full by the owner and summarised in my words), Sumo Reference (no page found), Number 2010 (login needed). The retirement payment now shows Mainichi's breakdown: 120 million yen, cut from about 150 million.
+- Three new rows in controversies: the circus building, state money in the bank, distance from his nephew Hoshoryu.
+
+**Why**
+- The owner pasted two articles and asked for deeper digs on the SBI post, the stablemaster, his businesses today, his business relationships, his personality, and good references on Mongolia.
 
 ## v0.4.27 — 2026-11-28
 **Summary:** New sport and person: Asashoryu (sumo), the first Mongolian yokozuna, from his childhood in Ulaanbaatar to his businesses today and this week's SBI news.  

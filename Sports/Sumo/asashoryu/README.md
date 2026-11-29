@@ -3,7 +3,7 @@
 > Born Dolgorsürengiin Dagvadorj in Ulaanbaatar, Mongolia. He came to Japan in 1997 as a 78 kg high-school exchange student who could not yet do basic sumo moves, turned professional in January 1999, and four years later became the first Mongolian yokozuna (sumo's highest rank). He won 25 top-division championships, including all six in 2005, which nobody had done before. He was also the most criticised champion of his time and left the sport at 29 after an alleged late-night assault. Back in Mongolia he built a family business group (bank, property, mining, a circus building) and held public posts.
 
 **Last updated:** 2026-11-28  
-**📌 Status:** Retired from sumo since 4 February 2010. Today (Nov 2026, age 46) he is a businessman and public figure in Mongolia; his own X profile lists Ulaanbaatar and Tokyo. He is the uncle of the current yokozuna Hoshoryu. In the news this week: on 24 Nov 2026 he posted an angry message on X tagging the head of the Japanese finance group SBI Holdings, and on 27 Nov SBI published a statement saying its chairman never said the words in the post.
+**📌 Status:** Retired from sumo since 4 February 2010. Today (Nov 2026, age 46) he is a businessman and public figure in Mongolia; his own X profile lists Ulaanbaatar and Tokyo. Mongolia's company registry no longer lists him as a shareholder of the bank he founded. He is the uncle of the current yokozuna Hoshoryu, though the two are reported to be distant. In the news this week: on 24 Nov 2026 he posted an angry message on X tagging the head of the Japanese finance group SBI Holdings, and on 27 Nov SBI published a statement saying its chairman never said the words in the post. No new word from either side had been found by 28 Nov.
 
 🖨️ **Colour web page (best for printing):** `docs/sports/sumo/asashoryu.html`
 
@@ -19,9 +19,9 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Record | 669 wins, 173 losses, 76 absences in 67 tournaments. Top division only: 596 wins, 153 losses, 76 absences. |
 | Titles | 25 top-division championships (Nov 2002 to Jan 2010), five of them with a perfect 15 wins and 0 losses |
 | Gateway to Japan | Meitoku Gijuku High School in Kochi. Its principal and its sumo coach went to Mongolia, watched him win a wrestling selection tournament in 1997 and invited him. |
-| Agent | Sumo has no player agents. A wrestler belongs to a stable and its stablemaster. His stablemaster was Takasago (the former champion-rank wrestler Asashio). A personal manager, Akihiro Ichimiya, is named in 2010 reports. A management office for adverts: not confirmed. |
+| Agent | Sumo has no player agents. A wrestler belongs to a stable and its stablemaster. His stablemaster was Takasago (the former champion-rank wrestler Asashio). A personal manager, Akihiro Ichimiya, is named in 2010 reports. A management office for adverts: not confirmed. See the stablemaster's own page on this site. |
 | Family in sport and politics | Brother Sumiyabazar: Olympic wrestler, later a minister and Mayor of Ulaanbaatar (2020 to 2023). Brother Serjbüdee: pro wrestler 'Blue Wolf' in Japan. Nephew Hoshoryu: the 74th yokozuna (promoted Jan 2025). |
-| After sumo | Family business group in Ulaanbaatar (bank, brokerage, property, mining, the former state circus building); head of Mongolia's freestyle wrestling federation (by 2013); special envoy of Mongolia's president for Japan (2017). |
+| After sumo | Family business group in Ulaanbaatar (bank, brokerage, property, mining, the former state circus building). As of the registry's April 2026 update he is no longer a listed shareholder of the bank. Also: head of Mongolia's freestyle wrestling federation (by 2013); special envoy of Mongolia's president for Japan (2017); producer of a fighting event in Ulaanbaatar (2017). |
 | Social media | X: @Asashoryu, about 368,600 followers and about 62,900 posts (read 28 Nov 2026). Instagram: @asashoryu68 (named by J-CAST; not opened). |
 
 ## 🧭 1. What kind of champion was he?
@@ -100,6 +100,7 @@ _Source: the tournament tables on English and Japanese Wikipedia, which agree wi
 | 2005 | 24 | 🇯🇵 | Wins all six tournaments (a first), 84 of 90 bouts (a record for one year) and completes seven titles in a row. |
 | Jan 2007 | 26 | 🇯🇵 | A weekly magazine alleges he bought wins. He denies it; the sumo association and wrestlers sue the publisher. |
 | Aug 2007 | 26 | 🇯🇵 | Suspended for two tournaments, with a 30% pay cut for four months, after missing a regional tour for injury and then being filmed playing football in Mongolia. |
+| 2008 | 27 | 🇲🇳 | The State Circus in Ulaanbaatar passes into his private ownership (2008 per a Mongolian news site; Wikipedia says 2007). Criticism that Mongolia's circus lost its home follows for years. |
 | Jan 2008 | 27 | 🇯🇵 | Returns from suspension and loses the title decider to Hakuho on the final day; wins his 22nd title in March. |
 | Jan 2009 | 28 | 🇯🇵 | After three injury-hit tournaments and calls to sit out, wins his 23rd title in a playoff against Hakuho. |
 | Mar 2009 | 28 | 🇯🇵 | Tokyo District Court orders the magazine's side to pay 42.9 million yen in total for libel over the match-fixing articles. |
@@ -112,7 +113,10 @@ _Source: the tournament tables on English and Japanese Wikipedia, which agree wi
 | 2013 | 33 | 🇲🇳 | Joins Mongolia's Democratic Party (May, per Wikipedia). By October he is president of the Mongolian Freestyle Wrestling Federation. |
 | Aug 2017 | 36 | 🇲🇳 | President Battulga names him a special envoy for cooperation with Japan. |
 | 31 Dec 2017 | 37 | 🇯🇵 | Live AbemaTV special in Japan: eight challengers try to push him out of a ring for 10 million yen. |
+| Jan 2021 | 40 | 🇲🇳 | Mongolian sites report that a Japanese businessman has agreed to invest in and buy his bank, where he held about 57%. |
 | May 2022 | 41 | 🇲🇳 | SBI Holdings of Japan announces an investment in Royal Plaza, the company behind the renamed circus building (reported by coki; amount not disclosed). |
+| 2 Nov 2023 | 43 | 🇯🇵 | His former stablemaster Takasago (ex-ozeki Asashio) dies at 67. The two were estranged in the stablemaster's last years. |
+| Feb 2024 | 43 | 🇯🇵 | He is absent from his nephew Hoshoryu's ozeki promotion party; Tokyo Sports dates the coolness between them from here. |
 | Jan 2025 | 44 | 🇯🇵 | His nephew Hoshoryu is promoted to yokozuna (the 74th). He attends the family's celebrations in Tokyo. |
 | Jan 2026 | 45 | 🇯🇵 | Posts on X that the top ranks of the January tournament are weak; Japanese media report it. |
 | Oct 2026 | 46 | 🇲🇳 | Posts daily about a large fire in a nature reserve in eastern Mongolia that reports linked to a vehicle of a KDDI subsidiary. |
@@ -172,6 +176,7 @@ _Source: the tournament tables on English and Japanese Wikipedia, which agree wi
 
 ## 🌱 6. Roots: where he comes from
 - **🏠 A family of fighters in Ulaanbaatar:** Born in the Mongolian capital in 1980. In a 2005 interview he described his father as a former high-ranked Mongolian wrestler and said he himself wanted to be a fighter from a young age. He credited his mother with teaching him to set a goal and keep working until he reached it. ([source](https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14))
+- **📰 How Time magazine saw him in 2003:** Time Asia named him one of its Asian heroes in 2003. It said his father and two of his brothers were high-ranking Mongolian wrestlers, that he left for Japan at 16, and that he was the first yokozuna who was neither Japanese nor American. Four days after his promotion he told the magazine: "A yokozuna is not allowed to lose." (Read in full by the owner on 28 Nov 2026; summarised in my words.) ([source](https://web.archive.org/web/20080503093925/http://www.time.com/time/asia/2003/heroes/dolgorsuren_dagvadorj.html))
 - **🤼 Brothers who also made their names:** Sumiyabazar wrestled at two Olympics, then went into politics (member of parliament, mining minister, Mayor of Ulaanbaatar 2020 to 2023). Serjbüdee wrestled in Japan as the pro wrestler 'Blue Wolf'. Sources disagree on whether there were three or four brothers. ([source](https://en.wikipedia.org/wiki/Dolgors%C3%BCrengiin_Sumyaabazar))
 - **✈️ The invitation:** The principal and the sumo coach of Meitoku Gijuku High School in Kochi travelled to Mongolia and watched a Mongolian wrestling selection tournament. He won it; they invited him; he says he accepted on the spot. He saw the sea for the first time at Kansai Airport. ([source](https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14))
 - **🍚 Raw fish, five bowls of rice and one phone call a week:** No teacher spoke Mongolian. Raw fish was hard to eat. The club rule was five bowls of rice at dinner. He could phone home once a week, and a 1,000-yen card lasted about two minutes, so he wrote a letter every week. Each morning he faced north toward Mongolia before breakfast. ([source](https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14))
@@ -214,6 +219,9 @@ There is a lot here, and it is the reason his career ended early. Each row says 
 | Oct 2026 | 🟠 Criticised | **Unproven 'pressure' claim over the Mongolian fire**: Said there was pressure from both Japan and Mongolia to quieten the story of a nature-reserve fire linked in reports to a KDDI subsidiary's vehicle. Agora noted he gave no specifics or evidence. | Not resolved. Whether he visited the prime minister's office as announced: not confirmed. | [link](https://agora-web.jp/?p=544699) |
 | 24–27 Nov 2026 | 🟠 Disputed | **The SBI post**: Posted words demanding a kneeling apology, asked whether such words are acceptable today, and tagged SBI chairman Yoshitaka Kitao; then said he would consult Mongolia's embassy. The post does not say who said the words or when. | SBI's official statement on 27 Nov says its chairman never made such a remark. No reply from him was visible on his profile when I read it on 28 Nov. Unresolved. | [link](https://www.sbigroup.co.jp/news/2026/1127_16764.html) |
 | 2003 onward | 🔵 Was the target | **Told to go home**: After the 2003 hair-pull some fans told him to go back to Mongolia (Wikipedia, citing The Guardian). In 2010 Mongolian officials and press accused the association of pushing him out. | He stayed and won 22 more titles after 2003. | [link](https://en.wikipedia.org/wiki/Asash%C5%8Dry%C5%AB_Akinori) |
+| 2008 onward | 🟠 Criticised in Mongolia | **The State Circus building**: Mongolian commentary says the national circus lost its home after the building became his: performers scattered or went abroad. A state-property official said in 2014 that the sale contract required it to be used as a circus. In October 2021 the culture minister urged that the building work be finished and said a revised contract was being discussed. | Not resolved as of the October 2023 article. That article also blames his brother, the former mayor, for promising a new building. | [link](https://niitlel.mn/%D1%86%D0%B8%D1%80%D0%BA%D0%B8%D0%B9%D0%B3-%D2%AF%D0%B3%D2%AF%D0%B9-%D1%85%D0%B8%D0%B9%D1%81%D1%8D%D0%BD-%D0%B0%D1%81%D0%B0%D1%88/) |
+| 2020 – 2024 | 🟠 Reported | **State money in his family's bank**: Mongolian news headlines link the National Investment Bank to large deposits of state funds that were slow to come back: 114.4 billion tugrik tied to his brother in December 2021, a 14 billion tugrik central-bank loan due in March 2022, and talk in April 2023 of two banks at risk of failing. (Headlines and teasers only; the articles were not opened.) | A headline of 17 Oct 2024 says the bank cleared a 66.6 billion tugrik debt. The registry still shows a valid banking licence. He is no longer a listed shareholder. | [link](https://news.mn/sedev/%D2%AE%D0%BD%D0%B4%D1%8D%D1%81%D0%BD%D0%B8%D0%B9-%D1%85%D3%A9%D1%80%D3%A9%D0%BD%D0%B3%D3%A9-%D0%BE%D1%80%D1%83%D1%83%D0%BB%D0%B0%D0%BB%D1%82%D1%8B%D0%BD-%D0%B1%D0%B0%D0%BD%D0%BA/) |
+| Feb 2024 – 2025 | 🔵 Family, reported | **Distance from his nephew Hoshoryu**: Tokyo Sports reports he skipped Hoshoryu's ozeki party (Feb 2024) and his yokozuna party (22 Jun 2025, about 1,100 guests), and quotes the nephew's stablemaster as saying the two had become a bit distant. | They spoke by phone at the promotion in January 2025 and he attended the shrine ceremony. Whether they have made up since: not confirmed. | [link](https://www.tokyo-sports.co.jp/articles/-/352070) |
 
 ## 🔎 8. Deep dives
 
@@ -255,7 +263,8 @@ In soccer or baseball an agent finds clubs and negotiates pay. Sumo has nothing 
 #### Who was who
 | Person | Role | What sources say | How sure | Source |
 |---|---|---|---|---|
-| Takasago stablemaster (former ozeki Asashio) | Recruiter, boss, the nearest thing to an agent | Took him in 1998. Widely seen as too soft on him; punished alongside him in 2007 with the same 30% pay cut; went with him to the board in 2010. | ✅ confirmed | [link](https://japantimes.co.jp/sports/2007/08/02/sumo/asashoryu-suspended-from-next-two-grand-tournaments) |
+| Takasago stablemaster (former ozeki Asashio) | Recruiter, boss, the nearest thing to an agent | Took him in 1998. Widely seen as too soft on him; punished alongside him in 2007 with the same 30% pay cut; went with him to the board in 2010. He has his own page on this site. | ✅ confirmed | [link](https://anishimori123.github.io/News/agents/takasago-asashio.html) |
+| Yujiro Asano (Toyo Concern) | Patron (tanimachi) | Described by Gendai Business as his well-known patron who handled settlement talks after the violence incident. | 🟡 single source | [link](https://gendai.media/articles/-/155016) |
 | Akihiro Ichimiya | Personal manager (named in 2010) | First said he was the man who was hit in January 2010, then withdrew that on his blog and said he would resign when the matter was settled. Whether he did: not confirmed. | 🟡 single source (J-CAST) | [link](https://www.j-cast.com/2010/02/02059326.html) |
 | Management office for adverts and TV | Not confirmed | No company is named in anything opened. He did appear in adverts and TV shows. | ⚪ not confirmed | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 | Toshikazu Kondo, hairdresser Tokoju, TV fortune-teller Kazuko Hosoki | Patrons he reportedly called his Japanese father and mother | Listed on Japanese Wikipedia only; not checked at a first-hand source. | ⚪ unverified | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
@@ -308,13 +317,13 @@ Fifteen days make a tournament. The wrestler with the most wins takes the title;
 | Takanohana | 0–2 |  | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 
 ### 💼 8.4 After retirement: business, public roles and how he lives now
-Short version: he went home and became a businessman. Almost everything known about the businesses comes from one Forbes Asia article of October 2012, so it is REPORTED and 14 years old; what he owns today is not confirmed. The name 'ASA Group' that some sites use was not confirmed by any page opened. His public roles are better documented.
+Short version: he went home and became a businessman. The 2012 picture comes from one Forbes Asia article. The 2026 picture, from Mongolia's public company registry, is different: he is no longer a listed shareholder of the bank he founded, and the company behind the circus building now lists a Japanese investor (SBI's subsidiary) and its chief executive as shareholders. The name 'ASA Group' that some sites use was not confirmed by any page opened.
 
 #### Businesses
 | What | What sources say | How sure | Source |
 |---|---|---|---|
 | Family holding company, Ulaanbaatar | Founded in 2003 while he was still wrestling; he leads it. | REPORTED (Forbes Asia 2012) | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
-| National Investment Bank of Mongolia | Started in 2006; he held 56% in 2012; his brother Sumiyabazar was chairman. | REPORTED (2012). Status today: not confirmed | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
+| National Investment Bank of Mongolia | Started in 2006; he held 56% in 2012; his brother Sumiyabazar was chairman. See the 'today' table below for what changed. | REPORTED (2012). Status today: not confirmed | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
 | National Securities (a stock brokerage) | Owned by him. | REPORTED (2012) | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
 | Mining | Several licences (coal, rare earths and others) and a small stake in a listed copper-gold company. | REPORTED (2012) | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
 | Property | Land in central Ulaanbaatar, the Dream Land resort near Kharkhorin, a hospital project near the airport (a plan in 2012). | REPORTED (2012) | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
@@ -323,6 +332,17 @@ Short version: he went home and became a businessman. Almost everything known ab
 | Chanko restaurant in Japan | A restaurant venture using his name ended in a dispute in 2010 and closed in 2011 (Japanese Wikipedia). | Unverified | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 | Net worth | US$50 to 75 million, which Forbes itself called hard to verify because the assets are mostly unlisted. | ESTIMATE (Forbes Asia, 2012) | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
 | Buckwheat exports, hotels, trading | Often repeated online. Nothing found. | Not confirmed |  |
+
+#### The bank and the circus building today (checked 28 Nov 2026)
+| Question | What the record shows | How sure | Source |
+|---|---|---|---|
+| Is the bank still licensed? | Yes, on the public registry: the banking licence issued 17 Oct 2006 is listed as valid, and a new central-bank permit was added in July 2023. Registry last updated 21 Apr 2026. | REGISTRY (opendatalab.mn, read through the desktop browser) | [link](https://opendatalab.mn/search/2693771) |
+| Is he still an owner? | Not on the registry. He appears as a shareholder in the 2019 and 2022 entries, both now marked removed. The current list, dated 7 Aug 2023, has six names without him: his brother Sumiyabazar, M. Otgontsetseg, a Singapore citizen, the Japanese company Fulltime System Co., Ltd, UB Diversified Ltd, and one more Mongolian citizen. | REGISTRY | [link](https://opendatalab.mn/search/2693771) |
+| Who controls it? | The registry names M. Otgontsetseg as the ultimate owner (registered 30 Sep 2022). She is also named by coki as chief executive of Royal Plaza, the circus-building company. Her relationship to him, if any, is not confirmed here. | REGISTRY + one secondary source | [link](https://opendatalab.mn/search/2693771) |
+| Was the bank in trouble? | Reported so. A 2020 Mongolian article, citing unnamed sources, said state bodies had more than 120 billion tugrik in two weak banks including his, and that he and other owners had large unpaid loans from their own bank. Later headlines mention a central-bank loan, a repaid state debt and a 66.6 billion tugrik debt cleared in 2024. | REPORTED, partly anonymous: see the rumours table | [link](https://ergelt.mn/news/70/single/1956) |
+| Did Japanese money come in? | In January 2021 Mongolian sites reported that an unnamed Japanese businessman had agreed to buy the bank and that the logo and management had changed. By 2023 a Japanese company, Fulltime System, is on the shareholder list. | REPORTED + REGISTRY | [link](https://www.arslan.mn/economy/bank/623036.shtml) |
+| Who owns the circus building now? | The building company is Royal Plaza. SBI Holdings announced an investment in it on 17 May 2022. coki, citing the registry, says he was once a shareholder and that the April 2026 list shows SBI's Singapore subsidiary and the chief executive. | OFFICIAL for the SBI investment (release title on SBI's site); REPORTED for the shareholder list | [link](https://www.sbigroup.co.jp/news/2022/05.html) |
+| Is it still a circus? | Critics in Mongolia say no: that the national circus has had no proper home since the sale, while the building hosts offices and restaurants. | REPORTED (opinion piece, Oct 2023) | [link](https://niitlel.mn/%D1%86%D0%B8%D1%80%D0%BA%D0%B8%D0%B9%D0%B3-%D2%AF%D0%B3%D2%AF%D0%B9-%D1%85%D0%B8%D0%B9%D1%81%D1%8D%D0%BD-%D0%B0%D1%81%D0%B0%D1%88/) |
 
 #### Public roles
 | When | Role | Detail | Source |
@@ -342,8 +362,57 @@ Short version: he went home and became a businessman. Almost everything known ab
 - A cause: he says he has pressed Japan's government to recover soldiers' remains in eastern Mongolia (his own claim). ([source](https://www.j-cast.com/2026/10/28518756.html?p=all))
 - What comes next (my analysis): with his nephew a yokozuna and 368,000 followers, his voice in Japanese sumo talk is louder than at any time since 2010. The SBI row is the thing to watch.
 
-### 📰 8.5 This week: the SBI post, step by step
-Nobody outside knows yet what happened between him and SBI. Only three things are solid: what he posted, what SBI answered, and that the two sides have a business link through the circus building. Everything else is guessing, including most of the reader comments.
+### 🤝 8.5 Businessmen and politicians around him
+He has always had rich and powerful friends. In sumo these are called tanimachi: patrons who feed, fund and entertain a wrestler. After sumo the same habit became business and politics. 'How sure' follows the site's marks: ✅ confirmed, 🟡 single source or reported, ⚪ unverified.
+
+#### Who, and what connects them
+| Person | Who they are | Link to him | How sure | Source |
+|---|---|---|---|---|
+| Yoshitaka Kitao | Chairman and president of SBI Holdings (Japan) | SBI invested in Royal Plaza, the company behind the circus building, in 2022; he signed the cooperation agreement. Now the target of the Nov 2026 post. | ✅ investment; the row is unresolved | [link](https://coki.jp/article/column/98254/) |
+| Yujiro Asano | President of Toyo Concern (pachinko and other businesses) | Described as a famous patron of his; reported to have run the settlement talks after 'the violence incident'. In 2025 he became co-representative director of Hakuho's new company. | 🟡 one magazine site | [link](https://gendai.media/articles/-/155016) |
+| Takafumi Horie | Japanese internet entrepreneur | Arranged the 2017 Abema special. | 🟡 single source | [link](https://times.abema.tv/articles/-/3465891) |
+| Seiji Nishimura and Toru Kenjo | Head of the Nishitan Clinic chain; president of the publisher Gentosha | He and Kenjo visited Nishimura's home in April 2025; Nishimura posted the photo. | ✅ photo reported | [link](https://www.tokyo-sports.co.jp/articles/-/341650) |
+| Isao Iijima | Adviser to Japan's cabinet, former aide to prime ministers | Published a talk with him in 2015 and wrote that he wanted to help him. The title promises the reason he became close to Prime Minister Abe (paywalled). | 🟡 opening lines only | [link](https://president.jp/articles/-/16389) |
+| Shinzo Abe | Prime minister of Japan (to 2020) | Thanked him in 2018 for disaster fundraising in Japan when he came as Mongolia's envoy. | 🟡 via coki | [link](https://coki.jp/article/column/98254/) |
+| Khaltmaagiin Battulga | Businessman, former judo chief, President of Mongolia 2017–2021 | Made him special envoy for Japan in August 2017. | ✅ decree reported | [link](https://ikon.mn/n/12nz) |
+| James Passin | American fund manager (Firebird) | Named as a business partner in Mongolia in 2012. | 🟡 single source | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
+| Fulltime System Co., Ltd | Japanese company | On the bank's shareholder list since August 2023. Whether it is the 'Japanese businessman' of the 2021 reports: not confirmed. | ✅ registry | [link](https://opendatalab.mn/search/2693771) |
+| A stable patron (unnamed) | Supporter of Takasago stable | Bet him a large diamond that he would not become yokozuna within five years. He did it in four. | 🟡 Number | [link](https://number.bunshun.jp/articles/-/833504) |
+| Sumiyabazar (his brother) | Politician; minister, then Mayor of Ulaanbaatar 2020–2023 | Co-owner and long-time chairman of the bank; blamed with him over the circus. | ✅ registry and reports | [link](https://opendatalab.mn/search/2693771) |
+
+#### What this adds up to (my analysis)
+- His network is personal, not corporate: patrons from his wrestling days, a president who was a fellow fighter, internet-age businessmen who like big characters.
+- Japanese money runs through both of his best-known assets: the bank (a Japanese shareholder) and the circus building (SBI).
+- The risk in this style is visible this week: when a relationship sours, it sours in public, on X.
+
+### 🧠 8.6 Personality: what the people closest to him say
+Section 1 gives the public picture. This chapter collects first-hand accounts: his attendants (younger wrestlers who serve a senior), a TV reporter who followed him for eight years, his stablemaster, and writers who studied him. The same man shows up in all of them: warm and generous up close, fiercely proud, quick to anger, and bad at backing down.
+
+#### Trait by trait
+| Trait | Evidence | Who says it | Source |
+|---|---|---|---|
+| Generous with money and time | When a younger Mongolian wrestler could not fight for worry over his mother's heart condition, he told him to bring her to Japan for surgery and covered the cost. | Reporter Reiko Yokono, in her 2010 book | [link](https://books.bunshun.jp/articles/-/2117) |
+| Looked after his juniors | When drinking with patrons he would ask them to give pocket money to an attendant who had won that day. After retiring he flew from Mongolia on a tight schedule to a former attendant's wedding in Hawaii. | Number, 2019 | [link](https://number.bunshun.jp/articles/-/833504) |
+| A 'good-natured big brother' | His attendants say he treated them like family; a wrestler from Takanohana's stable said that after ten years his own yokozuna still did not call attendants by name. | Former attendants, Number 2019 | [link](https://number.bunshun.jp/articles/-/833504) |
+| A prankster | Threw a fully dressed reporter into the sea on a winter tour and poured water over people after practice. She says she could not dislike him. | Reiko Yokono | [link](https://books.bunshun.jp/articles/-/2117) |
+| Liked inside sumo | Wrestlers, referees and ring attendants, Japanese as well as Mongolian, came to the reporter to tell her his better side. | Reiko Yokono | [link](https://books.bunshun.jp/articles/-/2117) |
+| Enormous ambition, said out loud | On joining he declared he would be yokozuna within five years, and took a patron's bet on it. | Number, 2019 | [link](https://number.bunshun.jp/articles/-/833504) |
+| Felt the weight | Days after promotion he said a yokozuna is expected to win every time. His attendants say he was troubled in his first year or two at the top. | Time Asia 2003; Number | [link](https://web.archive.org/web/20080503093925/http://www.time.com/time/asia/2003/heroes/dolgorsuren_dagvadorj.html) |
+| Competitive and emotional | His stablemaster called him the pupil who gave him the most trouble: fiercely competitive and ruled by feeling, but devoted to training. | Takasago, via Japanese Wikipedia | [link](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)) |
+| Felt he was fighting alone | He said nobody had taught him the rules he was accused of breaking. | Reiko Yokono | [link](https://books.bunshun.jp/articles/-/2117) |
+| Like a one-man company president | A sumo writer compares him to a founder who breaks things and moves fast: he changed sumo with speed, did damage with his freedom, and had depth underneath. | Katsuhiro Nishio, 2025 book excerpt | [link](https://president.jp/articles/-/100629) |
+| Trying to control himself | By 2019 he had not drunk alcohol for more than five years, after trouble at drinking parties in Mongolia. He said he would stay dry until 50 and then open the bottles he has collected. | Number, 2019 | [link](https://number.bunshun.jp/articles/-/833504) |
+| Relationships that break | His stablemaster said in later years he would delete his messages unread, and in 2020 answered 'no comment' when asked if he would raise him again. His nephew's stablemaster says uncle and nephew have grown distant. | Japanese Wikipedia; Daily Sports; Tokyo Sports | [link](https://www.daily.co.jp/general/2020/11/04/0013838309.shtml) |
+| Still a teacher by instinct | He phones and posts advice to current wrestlers, not only his nephew. | Tokyo Sports headlines, 2025–2026 | [link](https://www.tokyo-sports.co.jp/list/persons/%E6%9C%9D%E9%9D%92%E9%BE%8D) |
+
+#### The honest summary (my analysis)
+- The warmth and the temper are the same trait: he acts on feeling at once, whether the feeling is kindness or anger.
+- People below him (attendants, juniors) speak of him with love. People above him (stablemaster, association, council) found him impossible. That pattern continues in business: loyal patrons, then a public row with a powerful partner.
+- He has tried to change the thing that hurt him most, alcohol. That is to his credit and is easy to miss.
+- Caution: the kindest stories come from a sympathetic reporter's book and from his own attendants. The harshest come from people he embarrassed. Both are true to their tellers.
+
+### 📰 8.7 This week: the SBI post, step by step
+Nobody outside knows yet what happened. Four things are solid: what he posted, what SBI answered, that SBI invested in the company behind his old circus building in 2022, and that he has since dropped off the shareholder lists of both that company and his bank. I looked again on 28 Nov 2026: no new post was visible on his profile, no Mongolian news report on the row turned up in two searches, and no Japanese outlet has explained the background.
 
 #### Timeline (Japan time)
 | When | What | Source |
@@ -355,12 +424,18 @@ Nobody outside knows yet what happened between him and SBI. Only three things ar
 | 28 Nov 2026 | Sponichi, Oricon, Nikkan Sports and others report the statement. No answer from him is visible on his profile. | [link](https://www.oricon.co.jp/news/2495961/full/) |
 
 #### What is not known
-- Who said the words, to whom, and when. His post does not say. ([source](https://coki.jp/article/column/98254/))
-- Whether there is a dispute over the Royal Plaza investment. coki reports none. ([source](https://coki.jp/article/column/98254/))
+- Who said the words, to whom, and when. His post does not say. Sankei Sports read it as him quoting words thrown at him, not words he was saying himself. ([source](https://topics.smt.docomo.ne.jp/article/sanspo/entertainment/sanspo-_entertainment_geino_SX2ZUHB7XVE6PF45F3C5QQHTQ4))
+- Whether there is a dispute over the Royal Plaza investment. No source reports one. ([source](https://coki.jp/article/column/98254/))
 - Whether he was misled by a fake account, as several readers guessed. No evidence either way.
 - Whether the embassy was consulted or replied.
 
-### 🗯️ 8.6 Rumours and unofficial reports (NOT facts)
+#### My reading (not a fact)
+- The only known link between the two men is business: SBI's 2022 investment in Royal Plaza. A business disagreement is the most natural guess, but it is only a guess. ([source](https://coki.jp/article/column/98254/))
+- His phrase about being 'a foreigner and a Mongolian citizen' and going to the embassy suggests he felt insulted as a Mongolian, not just as a partner. ([source](https://x.com/Asashoryu))
+- SBI's statement denies the words but says nothing about whether the two sides have a dispute. ([source](https://www.sbigroup.co.jp/news/2026/1127_16764.html))
+- What to watch: his X account, any statement from Mongolia's embassy in Tokyo, the news site ikon.mn, and whether SBI or Royal Plaza says more. ([source](https://news.yahoo.co.jp/articles/31dce5de7df9f999125de31fcc74ea9c286ce1cd))
+
+### 🗯️ 8.8 Rumours and unofficial reports (NOT facts)
 Weekly magazines, single insiders and old tabloid lines. None of these is established. They are here so you know what was said and how well it stands up. Nothing in this table is used anywhere else on the page as a fact.
 
 #### Claims and checks
@@ -373,15 +448,36 @@ Weekly magazines, single insiders and old tabloid lines. None of these is establ
 | The 2010 blow was accidental and the injured man asked for him to stay in sumo. | A sympathetic book by Reiko Yokono, relayed by a columnist | For: a settlement was reached. Against: the reported broken nose and the police referral. | [link](https://www.jprime.jp/articles/-/11424) |
 | He hid about 100 million yen of income from tax in 2003 to 2005. | Japanese Wikipedia, citing the Nikkei | The Nikkei article could not be found in two searches. Unverified. | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 | SBI's chairman told him to kneel and apologise. | Implied by his own X post, 24 Nov 2026 | Against: SBI's official denial. For: nothing public yet. Open. | [link](https://www.sbigroup.co.jp/news/2026/1127_16764.html) |
+| He and other owners took large loans from their own bank that went unpaid (12 billion tugrik in his case), while state bodies kept more than 120 billion tugrik in two weak banks. | Mongolian site ergelt.mn, 20 Oct 2020, citing unnamed sources and an anti-corruption inquiry | For: later headlines on news.mn about state funds, a central-bank loan and debts being cleared. Against: anonymous sourcing; no court finding seen; the bank kept its licence. | [link](https://ergelt.mn/news/70/single/1956) |
+| A Japanese businessman was buying the whole bank and it would become 100% Japanese-owned. | Mongolian sites, January 2021 | Partly borne out: a Japanese company is on the 2023 shareholder list. But the bank is not 100% Japanese-owned on the registry. | [link](https://www.arslan.mn/economy/bank/623036.shtml) |
 
-### 🔒 8.7 Sources I could not open (for you to check by hand)
+### 🇲🇳 8.9 Good references on Mongolia
+To understand him it helps to understand his country: three million people between Russia and China, one of the emptiest lands on earth, socialist until 1990, then a hard jump to a market economy in the years he was a boy, and since the 2000s a mining economy with repeated banking troubles. These are solid places to read more. All links were seen working in my searches on 28 Nov 2026.
+
+#### Where to read
+| Source | Language | What it is good for | Source |
+|---|---|---|---|
+| World Bank: Mongolia | English | Current economy, reports, plain summaries. | [link](https://www.worldbank.org/en/country/mongolia) |
+| CIA World Factbook: Mongolia (country summary) | English | One-page facts: people, government, economy. | [link](https://www.cia.gov/the-world-factbook/countries/mongolia/summaries) |
+| JICA: Mongolia business environment guide, 2025 edition | Japanese | Written for Japanese companies: laws, tax, how business works there, Japanese firms already in Mongolia. | [link](https://www.jica.go.jp/overseas/mongolia/sjp04ove1698/__icsFiles/afieldfile/2025/07/07/Businessclimate2025.pdf) |
+| Institute for International Monetary Affairs: the state of Mongolia's banking sector (2014) | Japanese | Why Mongolian banks grow fast and fail often; useful background for his bank's story. | [link](https://www.iima.or.jp/Docs/newsletter/2014/NL2014No_17_j.pdf) |
+| Financial Services Agency / Daiwa: basic survey of Mongolia's financial system (2014) | Japanese | The regulators (the central bank and the financial commission) explained. | [link](https://www.fsa.go.jp/common/about/research/20140709-1/01.pdf) |
+| Bank of Mongolia statistics | Mongolian | Official money and banking numbers, monthly. | [link](https://stat.mongolbank.mn/finance) |
+| Open Data Lab Mongolia | Mongolian | Public company registry: shareholders, licences, directors. This is where the bank's ownership on this page comes from. | [link](https://opendatalab.mn/) |
+| news.mn (English edition) | English | Mongolian daily news in English. | [link](https://news.mn/en/) |
+| ikon.mn | Mongolian | Large Mongolian news site; reported his 2017 envoy post and the 2022 SBI signing. | [link](https://ikon.mn/) |
+| nippon.com: how Mongolian wrestlers came to sumo | Japanese | The 1992 pioneers and everything that followed. | [link](https://www.nippon.com/ja/japan-topics/g02263/) |
+
+#### Three things to know before reading Mongolian news about him
+- Mongolian names: the first word is the father's name, the second is the person's own. He is Dagvadorj, son of Dolgorsüren. News sites write 'D. Dagvadorj' or 'Asa D. Dagvadorj'.
+- Many Mongolian news sites mix reporting with unnamed sources and strong opinion. Treat a single site as a lead, not as proof.
+- Amounts are in tugrik (MNT). Very roughly, 1 billion tugrik was about 300,000 to 400,000 US dollars in the early 2020s (my rough figure; check the rate for any exact sum).
+
+### 🔒 8.10 Sources I could not open (for you to check by hand)
 These pages were blocked, behind a paywall, or seen only as a headline. If you open one and paste what you find, I will add it under 'Checked by the owner'.
 
 #### Could not open
-- Sumo Reference, his full bout-by-bout record (blocked for my tools). Would confirm every number in the tables. Try searching the site for Asashoryu. ([source](https://sumodb.sumogames.de/))
-- Time Asia 2003 'Asian Heroes' profile (Internet Archive is blocked). Expected: father, brothers, childhood. ([source](https://web.archive.org/web/20080503093925/http://www.time.com/time/asia/2003/heroes/dolgorsuren_dagvadorj.html))
-- Mainichi, 11 Feb 2010, on the 120 million yen payment (Internet Archive blocked). ([source](https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html))
-- Number, Oct 2010, his first long interview after retiring (paywall). ([source](https://number.bunshun.jp/premier/articles/10314))
+- Number, Oct 2010 interview: the owner confirms it needs a login (28 Nov 2026). Still unread. ([source](https://number.bunshun.jp/premier/articles/10314))
 - Number 2022 series, later pages and part 3 (not read): school temper stories and re-evaluation. ([source](https://number.bunshun.jp/articles/-/854676))
 - Number, Feb 2009 (paywall): may describe the January 2009 celebration with raised arms. ([source](https://number.bunshun.jp/articles/-/10420))
 - Sportiva on Hoshoryu, pages 2 and 3 (not read): his uncle's part in the move to Japan. ([source](https://sportiva.shueisha.co.jp/clm/othersports/other/2021/09/19/post_54/?page=2))
@@ -391,9 +487,20 @@ These pages were blocked, behind a paywall, or seen only as a headline. If you o
 - J-CAST and a press release on the 2009 Fanta advert (headlines only). ([source](https://www.j-cast.com/trend/2009/05/28042045.html))
 - Nikkan Sports, 24 Nov 2026, first report of the SBI post (seen as a headline only). ([source](https://www.nikkansports.com/))
 - Yahoo! News Japan article and comments on the SBI statement: opened through your desktop browser on 28 Nov, but it will disappear within weeks. ([source](https://news.yahoo.co.jp/articles/bdbe4b5b5b681235afe6281111316aba07761370))
+- National Investment Bank's 2024 annual report (blocked for my tools). Would show shareholders with percentages, profit or loss and the auditor's opinion. ([source](https://www.nibank.mn/rpt/2024.pdf))
+- isee.mn on the bank's branches closing (error). ([source](http://www.isee.mn/n/39380))
+- xemnel.com on health-insurance money in the bank (error). ([source](https://xemnel.com/archives/11991))
+- news.mn articles on the bank (only headlines seen): Japanese investors, Jan 2021. ([source](https://news.mn/r/2394854/))
+- news.mn: the 66.6 billion tugrik debt cleared, Oct 2024 (headline only). ([source](https://news.mn/r/2758733/))
+- SBI's 17 May 2022 release on Royal Plaza (the list page shows the title; the PDF itself was not opened). ([source](https://www.sbigroup.co.jp/news/2022/05.html))
+- President Online, 2015: Iijima's talk with him, on why he became close to Prime Minister Abe (paywall). ([source](https://president.jp/articles/-/16389))
+- Bungei Shunju: the stablemaster's 2020 farewell interview (paywall). ([source](https://bunshun.jp/bungeishunju/articles/h7266))
 
 #### Checked by the owner
-- Nothing yet (page created 28 Nov 2026).
+- 28 Nov 2026: Sumo Reference. The owner looked and found no page for him, so the statistics stay on Wikipedia's two editions for now. ([source](https://sumodb.sumogames.de/))
+- 28 Nov 2026: Time Asia, 2003 'Asian Heroes' profile by Jim Frederick (read in full by the owner). It confirms a wrestling family (father and two brothers high-ranking Mongolian wrestlers), that he came at 16, the 24-tournament record to a first title, and his line that a yokozuna is not allowed to lose. It also notes his poor first tournament as yokozuna (10 wins, 5 losses). ([source](https://web.archive.org/web/20080503093925/http://www.time.com/time/asia/2003/heroes/dolgorsuren_dagvadorj.html))
+- 28 Nov 2026: Mainichi Daily News, 11 Feb 2010 (read in full by the owner). The board decided the payment on Wednesday 10 Feb but would not disclose it; a source gave 120 million yen, cut from about 150 million; plus about 37 million and about 180 million yen of prize money; second largest ever after Takanohana's 130 million. ([source](https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html))
+- 28 Nov 2026: Number's October 2010 interview needs a login; not read. ([source](https://number.bunshun.jp/premier/articles/10314))
 
 ## 💰 9. Money: contracts, salary, sponsors
 Sumo pay is simple and mostly public as a system: a fixed monthly salary by rank, a prize for each title, and cash envelopes from sponsors for each bout won. What is NOT public is any one wrestler's total. So the yearly figures below are my arithmetic from the pay scale (ESTIMATE), not reported numbers. Is it high? For Japan in the 2000s a yokozuna's fixed pay of about 40 million yen a year was far below top baseball players, who earned several hundred million yen; his real income depended on winning (prizes and envelopes), which he did more than anyone.
@@ -409,7 +516,7 @@ Sumo pay is simple and mostly public as a system: a fixed monthly salary by rank
 | Each bout won with sponsors | – | 60,000 yen per envelope in his era; about 30,000 yen in cash to the winner, the rest held back for tax and fees | **OFFICIAL** | [Japanese Wikipedia on kensho](https://ja.wikipedia.org/wiki/懸賞_(相撲)) |
 | Every tournament | – | Rank bonus (mochikyukin): each title adds 30 points, a perfect title 50; points × 4,000 yen are paid every tournament. His 25 titles alone would be worth over 3 million yen per tournament by the end | **ESTIMATE** | [Rule from Japanese Wikipedia; sum is mine](https://ja.wikipedia.org/wiki/力士褒賞金) |
 | Aug – Nov 2007 | Takasago | 30% salary cut for four months: about 3.4 million yen lost, plus no prizes or envelopes for two tournaments | **OFFICIAL** | [Japan Times (the yen value is my arithmetic)](https://japantimes.co.jp/sports/2007/08/02/sumo/asashoryu-suspended-from-next-two-grand-tournaments) |
-| Feb 2010 | Takasago | Retirement: 36.85 million yen under the rules + 120 million yen special merit payment + his saved envelope money = over 340 million yen | **REPORTED** | [Nikkan Gendai, 2017](https://www.nikkan-gendai.com/articles/view/sports/218566) |
+| Feb 2010 | Takasago | Retirement: 120 million yen merit payment (first worked out at about 150 million, then cut because of the alleged assault and the 2007 suspension) + about 37 million yen for rank and length of career + about 180 million yen of his own prize money held back for him. About 337 million yen in all | **REPORTED** | [Mainichi, 11 Feb 2010 (read in full by the owner)](https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html) |
 | 2012 | – | Net worth US$50 to 75 million | **ESTIMATE** | [Forbes Asia](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
 
 ### Why his pay changed, year by year
@@ -427,7 +534,7 @@ Three sumo rules explain this table. First, there is no salary at all below jury
 | 2007 | ⬇️ Down sharply | Two titles, then the suspension: 30% pay cut for four months and two tournaments with no prize money at all. | OFFICIAL | [link](https://japantimes.co.jp/sports/2007/08/02/sumo/asashoryu-suspended-from-next-two-grand-tournaments) |
 | 2008 | ⬇️ Lowest year as yokozuna | One title; injuries. Sponsors had cooled: only 2 envelopes on his first bout back in Jan 2008. | ESTIMATE | [link](https://ja.wikipedia.org/wiki/懸賞_(相撲)) |
 | 2009 | ⬆️ Up a little | Two titles (20 million yen) and full attendance. | ESTIMATE | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
-| Feb 2010 | ⬆️ One large payment, then zero | Retirement package reported at over 340 million yen, including a 120 million yen merit payment decided by the board. A tabloid called it very lenient given why he left. Because he never took Japanese citizenship he could not stay on as a salaried sumo elder. | REPORTED | [link](https://www.nikkan-gendai.com/articles/view/sports/218566) |
+| Feb 2010 | ⬆️ One large payment, then zero | The board decided the payment on 10 Feb 2010 but would not say the amount; a source close to the association gave Mainichi the figures. The merit payment was first calculated at about 150 million yen from his 25 titles, then cut to 120 million because of the alleged assault and the 2007 suspension. It was still the second largest ever, after Takanohana's 130 million. About 180 million of the total was his own prize money. Because he never took Japanese citizenship he could not stay on as a salaried sumo elder. | REPORTED | [link](https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html) |
 
 ### Contracts and transfers
 | Date | Event | Source |
@@ -445,6 +552,7 @@ Three sumo rules explain this table. First, there is no salary at all below jury
 | AbemaTV special 'Push Asashoryu out and win 10 million yen' | 31 Dec 2017 | Confirmed that it aired. His fee: not public | [link](https://times.abema.tv/articles/-/3465891) |
 | Ceremonial apron donors and corporate backers | 2001–2010 | Not found | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 
+- Is 120 million yen high? It was the second-largest merit payment in sumo history at the time (Takanohana 130 million; Chiyonofuji and Akebono 100 million each), even after a 30 million yen cut. Source: Mainichi, 11 Feb 2010, read in full by the owner.
 - No amount is public for any advert, TV fee or supporters' gift.
 - The exact official salary figures for 2001 to 2010 were confirmed only as 'about' numbers (Spaia). The yearly chart is my own sum: monthly salary by rank, two bonus months, 10 million yen per title, minus the 2007 cut.
 - The chart leaves out sponsor envelopes and the rank bonus, which for him were large. So real income in 2004 to 2006 was well above the bars.
@@ -485,7 +593,18 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - Yahoo! News Japan removes articles within weeks, so this link will stop working.
 
 ## ❓ 12. Not verified / sources disagree
-- Every statistic on this page rests on Wikipedia (English and Japanese, which agree, and the sums add up). None is yet checked against Sumo Reference or the sumo association's site, which my tools could not open.
+- Every statistic on this page rests on Wikipedia (English and Japanese, which agree, and the sums add up). The owner found no page for him on Sumo Reference (28 Nov 2026), so no independent check exists yet; the sumo association's own records are the next place to look.
+- The retirement payment: the association never published it. The figures come from one source close to the association, quoted by Mainichi.
+- Whether the name 'ASA Group' is correct for his holding company, and what he personally owns today. The registry shows he left the bank's shareholder list, but not whether he sold, transferred or still controls shares through others.
+- M. Otgontsetseg's relationship to him, and why she is listed as the bank's ultimate owner and as Royal Plaza's chief executive.
+- The size of SBI's 2022 investment in Royal Plaza, the current shareholder list (seen only through coki), and whether any dispute exists.
+- Whether Fulltime System is the 'Japanese businessman' of the January 2021 reports, and what share it holds.
+- The 2020 allegations about insider loans and state deposits at the bank (anonymous sources), and what the anti-corruption inquiry concluded.
+- The year the circus building became his (2007 or 2008), the price, and the exact contract terms.
+- Yujiro Asano's role in the 2010 settlement (one magazine site; no year given there).
+- Whether he and Hoshoryu have reconciled since mid-2025.
+- Whether he is still not drinking (the report is from 2019).
+- No Mongolian news report on the SBI row was found in two searches on 28 Nov 2026.
 - The January 2009 celebration with raised fists after the playoff win (the 'guts pose') and any official warning for it. Widely remembered, but no page I opened describes it.
 - The final result of the libel suit against the magazine's publisher after the March 2009 ruling, and his personal share of the award (Japanese Wikipedia says 11 million yen; the 42.9 million yen figure is the total).
 - The exact wording and reasoning of the prosecutors' December 2010 decision (seen as a timeline heading: prosecution suspended).
@@ -499,9 +618,6 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - Which tournaments his six special prizes came from, and all head-to-head figures (one machine-read source).
 - The 21-tournament 'sole yokozuna' span (Jan 2004 to May 2007) is my own count.
 - The exact official salary figures for his era, his rank-bonus total, his yearly envelope totals and his career earnings: not found.
-- The 120 million yen merit payment and the 340 million yen total: reported by one tabloid-style daily; the association does not publish the amount.
-- Whether the name 'ASA Group' is correct for his holding company, and whether he still owns the bank, the brokerage and the mining licences listed in 2012.
-- Whether he is still a shareholder in Royal Plaza, the size of SBI's 2022 investment, and whether any dispute exists (one secondary source).
 - Start and end years as wrestling federation president, Olympic results under him, and his role (if any) in the 2016 Rio coaches' protest.
 - Whether his 2017 special-envoy post was renewed after its one-year term.
 - Any management office in Japan, his manager after 2010, and the names of lawyers who acted for him.
@@ -511,7 +627,6 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - What actually lies behind the 24 Nov 2026 SBI post, and whether the embassy was consulted.
 - Hoshoryu's first step into Japan and how much his uncle arranged it (the relevant pages were not read).
 - Instagram account @asashoryu68: named by J-CAST, not opened.
-- Agent-style pages not yet made: the Takasago stablemaster (former ozeki Asashio) and Meitoku Gijuku's coach Hamamura are the two people who most deserve their own pages.
 
 ## 🎥 Appendix: videos and interviews
 No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.
