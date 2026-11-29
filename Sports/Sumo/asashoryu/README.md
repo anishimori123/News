@@ -454,10 +454,10 @@ Section 1 gives the public picture. This chapter collects first-hand accounts: h
 - Caution: the kindest stories come from a sympathetic reporter's book and from his own attendants. The harshest come from people he embarrassed. Both are true to their tellers.
 
 ### 🩹 8.8 Injuries
-For a man who fought about 840 professional bouts he was hurt remarkably little. He missed 76 days in his career, but 30 of those were the 2007 suspension, so injury cost him 46 days: parts of four tournaments and one whole one. Nearly all of it was the same weak point, his elbows, and nearly all of it came in one bad stretch in 2008. He never had a career-ending injury; he left sumo for other reasons. Only injuries reported from his wrestling career are listed; nothing private.
+First, what 'days missed' means. A sumo tournament lasts 15 days and a top wrestler fights one bout each day, six tournaments a year. If he is hurt and stays out, each day he does not fight is counted as one day missed. Over his whole career (January 1999 to January 2010) he was scheduled for about 918 fight days. He fought 842 of them and missed 76. Of those 76, 30 were the two tournaments of his 2007 suspension, which was a punishment, not an injury. That leaves 46 fight days missed because of injury, about 5 in every 100. So he was hurt remarkably little. Nearly all of it was the same weak point, his elbows, and nearly all of it came in one bad stretch in 2008. He never had a career-ending injury; he left sumo for other reasons. Only injuries reported from his wrestling career are listed; nothing private.
 
 #### Injury by injury
-| When | What | Days missed | What happened next | Source |
+| When | What | Fight days missed | What happened next | Source |
 |---|---|---|---|---|
 | Jul 2003 | Bruised neck. He pulled out from day 10 of the tournament in which he had been disqualified for the hair pull. | 5 | Back in September and won the title. | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 | May 2006 | Right elbow. Pulled out after three days (1 win, 2 losses). | 12 | Warned by the chairman for turning up in the dressing room during his absence to collect signatures for a Mongolia tour. Won the next three tournaments. | [link](http://asasyoryu.yoihanashi.net/2007/08/post_7.html) |

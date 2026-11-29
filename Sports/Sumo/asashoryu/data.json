@@ -2378,7 +2378,7 @@
   {
    "emoji": "🩹",
    "title": "Injuries",
-   "intro": "For a man who fought about 840 professional bouts he was hurt remarkably little. He missed 76 days in his career, but 30 of those were the 2007 suspension, so injury cost him 46 days: parts of four tournaments and one whole one. Nearly all of it was the same weak point, his elbows, and nearly all of it came in one bad stretch in 2008. He never had a career-ending injury; he left sumo for other reasons. Only injuries reported from his wrestling career are listed; nothing private.",
+   "intro": "First, what 'days missed' means. A sumo tournament lasts 15 days and a top wrestler fights one bout each day, six tournaments a year. If he is hurt and stays out, each day he does not fight is counted as one day missed. Over his whole career (January 1999 to January 2010) he was scheduled for about 918 fight days. He fought 842 of them and missed 76. Of those 76, 30 were the two tournaments of his 2007 suspension, which was a punishment, not an injury. That leaves 46 fight days missed because of injury, about 5 in every 100. So he was hurt remarkably little. Nearly all of it was the same weak point, his elbows, and nearly all of it came in one bad stretch in 2008. He never had a career-ending injury; he left sumo for other reasons. Only injuries reported from his wrestling career are listed; nothing private.",
    "parts": [
     {
      "heading": "Injury by injury",
@@ -2386,7 +2386,7 @@
      "headers": [
       "When",
       "What",
-      "Days missed",
+      "Fight days missed",
       "What happened next"
      ],
      "rows": [
