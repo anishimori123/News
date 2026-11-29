@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.31** | 2026-11-28 |  | Asashoryu page: new chapter adding up what he earned, about 1.2 billion yen from sumo by my estimate, plus what is and is not known about adverts and income after sumo. | 16 | 75,450 | about 15 minutes (no helpers) |
 | **v0.4.30** | 2026-11-28 |  | Asashoryu page: new chapter on how he has stayed fit and strong since retiring (no alcohol, steady training, about 35 kg lost on purpose, eight wins in one night at 37). | 16 | 74,472 | about 10 minutes (no helpers) |
 | **v0.4.29** | 2026-11-28 |  | Asashoryu page updated with four sources the owner read by hand: the bank's 2024 annual report (he is not a shareholder), the 2021 news.mn article, his older X posts and the President Online paywall check. | 16 | 73,690 | about 15 minutes (no helpers) |
 | **v0.4.28** | 2026-11-28 | 🆕 **🏯 Takasago stablemaster (former ozeki Asashio)** | Asashoryu deeper dig: his bank and circus building today, the businessmen around him, a personality chapter, Mongolia references, the owner's hand-checked sources, plus a new page for his stablemaster Takasago. | 16 | 72,562 | about 40 minutes (no helpers) |
@@ -68,6 +69,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.31 — 2026-11-28
+**Summary:** Asashoryu page: new chapter adding up what he earned, about 1.2 billion yen from sumo by my estimate, plus what is and is not known about adverts and income after sumo.  
+**Pages on site:** 16  
+**Words on site:** 75450  
+**Time spent:** about 15 minutes (no helpers)
+
+**What changed**
+- New deep dive "How much did he earn? The whole picture": every piece of sumo pay added up with a "how sure" mark, his best and worst years, and money outside the ring.
+- The Fanta advert (2009, as the character Fan-taro) is now confirmed from J-CAST; no fee was ever reported.
+- Two new rows in the rumours table: the unsourced "1 billion yen a year" websites and a 2010 tabloid forecast.
+
+**Why**
+- The owner asked for his earnings during and after sumo and any advertising payments, as for the other athletes.
 
 ## v0.4.30 — 2026-11-28
 **Summary:** Asashoryu page: new chapter on how he has stayed fit and strong since retiring (no alcohol, steady training, about 35 kg lost on purpose, eight wins in one night at 37).  

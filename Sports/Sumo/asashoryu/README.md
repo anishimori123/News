@@ -317,7 +317,45 @@ Fifteen days make a tournament. The wrestler with the most wins takes the title;
 | Musashimaru | 4–5 |  | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 | Takanohana | 0–2 |  | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 
-### 💼 8.4 After retirement: business, public roles and how he lives now
+### 🧮 8.4 How much did he earn? The whole picture
+Sumo has no contracts, so there is no 'signed for X' number like in baseball or soccer. Pay comes in pieces. Below I add the pieces up. Only the retirement figures were reported by a newspaper; every other total is my own arithmetic from the pay rules and his results, so the grand total is an ESTIMATE and could easily be wrong by a few hundred million yen. All figures are before tax. Bottom line: about 1.2 billion yen from sumo itself over 11 years. That is a lot for sumo and small next to top baseball players of the same years, who could earn several hundred million yen in a single season.
+
+#### From sumo, 1999 to 2010
+| Piece | Amount (million yen) | How I got it | How sure | Source |
+|---|---|---|---|---|
+| Monthly salary and twice-yearly bonuses, 2000–2010 | about 330 | Rank pay for each month he held each rank, plus two bonus months a year, minus the 2007 cut. | ESTIMATE (my arithmetic from the published scale) | [link](https://spaia.jp/column/sumo/1508) |
+| Championship prizes | 250 | 25 titles at 10 million yen each. | Solid (rule × results) | [link](https://spaia.jp/column/sumo/1508) |
+| Sponsor envelopes, held back for him | about 180 | Paid out when he retired. | REPORTED (Mainichi, Feb 2010) | [link](https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html) |
+| Sponsor envelopes, cash in hand on the ring | about 200 | If 180 million was the held-back part, about 7,000 envelopes passed through his hands; the winner takes about 30,000 yen in cash from each. | ESTIMATE (rough) | [link](https://ja.wikipedia.org/wiki/懸賞_(相撲)) |
+| Rank bonus paid every tournament (mochikyukin) | about 100 | Each title adds to a points total that pays out six times a year. By the end his was worth over 3 million yen a tournament. | ESTIMATE (rough) | [link](https://ja.wikipedia.org/wiki/力士褒賞金) |
+| Retirement: merit payment | 120 | Decided by the board, 10 Feb 2010. Second largest ever. | REPORTED (Mainichi) | [link](https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html) |
+| Retirement: allowance for rank and years | about 37 | Fixed by the rules. | REPORTED (Mainichi) | [link](https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html) |
+| TOTAL from sumo | about 1,200 | Sum of the rows above. | ESTIMATE | [link](https://spaia.jp/column/sumo/1508) |
+
+#### In his best years
+| Year | Estimated income from sumo (million yen) | What drove it | Source |
+|---|---|---|---|
+| 2005 | roughly 150 to 180 | Six titles (60), salary and bonuses (about 40), the rank bonus, and the most sponsor envelopes of anyone. A 2010 tabloid item put his usual yearly income at about 120. | [link](https://minkara.carview.co.jp/smart/userid/361287/blog/16807623/) |
+| 2008 | roughly 70 to 80 | One title, injuries, and far fewer envelopes after the suspension. | [link](https://ja.wikipedia.org/wiki/懸賞_(相撲)) |
+
+#### Outside the ring and after sumo
+| Source of money | What is known | How sure | Source |
+|---|---|---|---|
+| Gifts from patrons | Never public. Sumo people say it can exceed official pay for a yokozuna; one patron promised him a large diamond for reaching the top rank. | Unknown amount | [link](https://number.bunshun.jp/articles/-/833504) |
+| Adverts while active | Coca-Cola Japan's Fanta: he played the schoolboy character 'Fan-taro' in a series of TV adverts, with new ones on air in June 2009. No fee was ever reported. | ✅ advert confirmed (J-CAST); fee unknown | [link](https://www.j-cast.com/trend/2009/05/28042045.html) |
+| TV fees while active | Guest spots on variety and business shows. No fees reported. Japanese Wikipedia says the tax office found about 100 million yen of undeclared TV and advert income for 2003 to 2005, which would suggest that scale of side income; I could not find the newspaper article. | ⚪ unverified | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
+| Retirement ceremony, Oct 2010 | A sold-out arena event whose takings go to the wrestler. A 2010 tabloid item predicted more than 300 million yen. No actual figure found. | ⚪ tabloid forecast only | [link](https://minkara.carview.co.jp/smart/userid/361287/blog/16807623/) |
+| AbemaTV special, 2017 | He kept the 10 million yen prize by winning all eight bouts. His appearance fee is not public. | Fee unknown | [link](https://www.daily.co.jp/general/2018/01/01/0010862730.shtml) |
+| Business in Mongolia | Forbes Asia estimated his net worth at US$50 to 75 million in 2012 and called it hard to verify. | ESTIMATE (2012) | [link](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/) |
+| Business today | Unknown. He is not a shareholder in the bank's 2024 report, and the bank itself looks weak. No dependable figure for his income or wealth in 2026 exists. | Not known | [link](https://www.nibank.mn/rpt/2024.pdf) |
+
+#### Things to keep in mind
+- Japanese websites that say he now earns 1 billion yen a year and is worth 10 billion yen give no source. I list that under rumours. ([source](https://richness4.com/asashouryu-sigoto-nensyuu/))
+- Japan taxes high incomes heavily; what he kept from the 1.2 billion was much less.
+- He began investing in Mongolia in 2003, while still wrestling. His sumo money was the seed for the bank, the land and the circus building. ([source](https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/))
+- Compared with the other athletes on this site: Teruaki Sato's reported contract is 120 million US dollars for six years. Asashoryu's whole sumo career paid, by my estimate, less than one of those six years. ([source](https://anishimori123.github.io/News/sports/baseball/teruaki-sato.html))
+
+### 💼 8.5 After retirement: business, public roles and how he lives now
 Short version: he went home and became a businessman. The 2012 picture comes from one Forbes Asia article. The 2026 picture, from Mongolia's public company registry, is different: he is no longer a listed shareholder of the bank he founded, and the company behind the circus building now lists a Japanese investor (SBI's subsidiary) and its chief executive as shareholders. The name 'ASA Group' that some sites use was not confirmed by any page opened.
 
 #### Businesses
@@ -364,7 +402,7 @@ Short version: he went home and became a businessman. The 2012 picture comes fro
 - A cause: he says he has pressed Japan's government to recover soldiers' remains in eastern Mongolia (his own claim). ([source](https://www.j-cast.com/2026/10/28518756.html?p=all))
 - What comes next (my analysis): with his nephew a yokozuna and 368,000 followers, his voice in Japanese sumo talk is louder than at any time since 2010. The SBI row is the thing to watch.
 
-### 🤝 8.5 Businessmen and politicians around him
+### 🤝 8.6 Businessmen and politicians around him
 He has always had rich and powerful friends. In sumo these are called tanimachi: patrons who feed, fund and entertain a wrestler. After sumo the same habit became business and politics. 'How sure' follows the site's marks: ✅ confirmed, 🟡 single source or reported, ⚪ unverified.
 
 #### Who, and what connects them
@@ -389,7 +427,7 @@ He has always had rich and powerful friends. In sumo these are called tanimachi:
 - Japanese money runs through both of his best-known assets: the bank (a Japanese shareholder) and the circus building (SBI).
 - The risk in this style is visible this week: when a relationship sours, it sours in public, on X.
 
-### 🧠 8.6 Personality: what the people closest to him say
+### 🧠 8.7 Personality: what the people closest to him say
 Section 1 gives the public picture. This chapter collects first-hand accounts: his attendants (younger wrestlers who serve a senior), a TV reporter who followed him for eight years, his stablemaster, and writers who studied him. The same man shows up in all of them: warm and generous up close, fiercely proud, quick to anger, and bad at backing down.
 
 #### Trait by trait
@@ -415,7 +453,7 @@ Section 1 gives the public picture. This chapter collects first-hand accounts: h
 - He has tried to change the thing that hurt him most, alcohol. That is to his credit and is easy to miss.
 - Caution: the kindest stories come from a sympathetic reporter's book and from his own attendants. The harshest come from people he embarrassed. Both are true to their tellers.
 
-### 💪 8.7 Still fit and strong after sumo: how?
+### 💪 8.8 Still fit and strong after sumo: how?
 Short answer: the opposite of what most former wrestlers do. Many stay heavy and their health suffers. He did three things, all shown in his own posts and in reports: he stopped drinking, he kept training (running and weights), and he took off about 35 kg on purpose. The clearest proof of his strength is the 2017 TV special, when at 37, seven years after retiring, he beat eight challengers in one night. What is NOT known: his actual training plan and diet. No source describes them, so nothing here is a routine you could copy.
 
 #### The evidence, in order
@@ -439,7 +477,7 @@ Short answer: the opposite of what most former wrestlers do. Many stay heavy and
 - Stopping alcohol came first, years before the weight loss. My reading is that everything else followed from that. ([source](https://number.bunshun.jp/articles/-/833504))
 - Caution: weights and dates come from his own posts as reported by sports papers. The body-fat figures and workout lists on fan sites have no source and are left out.
 
-### 📰 8.8 This week: the SBI post, step by step
+### 📰 8.9 This week: the SBI post, step by step
 Nobody outside knows yet what happened. Four things are solid: what he posted, what SBI answered, that SBI invested in the company behind his old circus building in 2022, and that he has since dropped off the shareholder lists of both that company and his bank. I looked again on 28 Nov 2026: no new post was visible on his profile, no Mongolian news report on the row turned up in two searches, and no Japanese outlet has explained the background.
 
 #### Timeline (Japan time)
@@ -464,7 +502,7 @@ Nobody outside knows yet what happened. Four things are solid: what he posted, w
 - SBI's statement denies the words but says nothing about whether the two sides have a dispute. ([source](https://www.sbigroup.co.jp/news/2026/1127_16764.html))
 - What to watch: his X account, any statement from Mongolia's embassy in Tokyo, the news site ikon.mn, and whether SBI or Royal Plaza says more. ([source](https://news.yahoo.co.jp/articles/31dce5de7df9f999125de31fcc74ea9c286ce1cd))
 
-### 🗯️ 8.9 Rumours and unofficial reports (NOT facts)
+### 🗯️ 8.10 Rumours and unofficial reports (NOT facts)
 Weekly magazines, single insiders and old tabloid lines. None of these is established. They are here so you know what was said and how well it stands up. Nothing in this table is used anywhere else on the page as a fact.
 
 #### Claims and checks
@@ -479,8 +517,10 @@ Weekly magazines, single insiders and old tabloid lines. None of these is establ
 | SBI's chairman told him to kneel and apologise. | Implied by his own X post, 24 Nov 2026 | Against: SBI's official denial. For: nothing public yet. Open. | [link](https://www.sbigroup.co.jp/news/2026/1127_16764.html) |
 | He and other owners took large loans from their own bank that went unpaid (12 billion tugrik in his case), while state bodies kept more than 120 billion tugrik in two weak banks. | Mongolian site ergelt.mn, 20 Oct 2020, citing unnamed sources and an anti-corruption inquiry | For: later headlines on news.mn about state funds, a central-bank loan and debts being cleared. Against: anonymous sourcing; no court finding seen; the bank kept its licence. | [link](https://ergelt.mn/news/70/single/1956) |
 | A Japanese businessman was buying the whole bank and it would become 100% Japanese-owned. | news.mn (23 Jan 2021) and other Mongolian sites | Not borne out as stated. The bank's 2024 report shows one Japanese company with 10.00%; the largest holders are a Mongolian citizen (41.14%) and a Singapore citizen (29.92%). What did happen: he left the shareholder list. | [link](https://news.mn/r/2394854/) |
+| He now earns about 1 billion yen a year and is worth more than 10 billion yen. | Several Japanese celebrity-money websites, 2024 to 2026 | No source is given on any of them. Against: the only careful estimate (Forbes, 2012) was far lower and hedged; he has left the bank's shareholder list; the bank's own figures look weak. Treat as unfounded. | [link](https://richness4.com/asashouryu-sigoto-nensyuu/) |
+| Retiring would bring him about 1 billion yen in all: the association's payment, more than 300 million from the retirement ceremony, a tell-all book and a fighting debut. | A tabloid item of February 2010, copied on a blog | Partly wrong already: the book and the fighting career never happened. The ceremony's takings were never published. | [link](https://minkara.carview.co.jp/smart/userid/361287/blog/16807623/) |
 
-### 🇲🇳 8.10 Good references on Mongolia
+### 🇲🇳 8.11 Good references on Mongolia
 To understand him it helps to understand his country: three million people between Russia and China, one of the emptiest lands on earth, socialist until 1990, then a hard jump to a market economy in the years he was a boy, and since the 2000s a mining economy with repeated banking troubles. These are solid places to read more. All links were seen working in my searches on 28 Nov 2026.
 
 #### Where to read
@@ -502,7 +542,7 @@ To understand him it helps to understand his country: three million people betwe
 - Many Mongolian news sites mix reporting with unnamed sources and strong opinion. Treat a single site as a lead, not as proof.
 - Amounts are in tugrik (MNT). Very roughly, 1 billion tugrik was about 300,000 to 400,000 US dollars in the early 2020s (my rough figure; check the rate for any exact sum).
 
-### 🔒 8.11 Sources I could not open (for you to check by hand)
+### 🔒 8.12 Sources I could not open (for you to check by hand)
 These pages were blocked, behind a paywall, or seen only as a headline. If you open one and paste what you find, I will add it under 'Checked by the owner'.
 
 #### Could not open
@@ -576,11 +616,12 @@ Three sumo rules explain this table. First, there is no salary at all below jury
 ### Sponsors, advertising and other public income
 | What | When | Status | Source |
 |---|---|---|---|
-| Fanta (Coca-Cola Japan) advert as the character 'Fan-taro' | about 2009 | Japanese Wikipedia only; the campaign pages were not opened. Value and who arranged it: not confirmed | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
+| Fanta (Coca-Cola Japan): TV adverts as the schoolboy character 'Fan-taro' | 2009 (a series; new adverts aired in June 2009) | Confirmed by J-CAST. Fee and who arranged it: not reported | [link](https://www.j-cast.com/trend/2009/05/28042045.html) |
 | TV appearances: NHK's New Year's Eve song show as a judge (2002), variety and business shows | 2002–2010 | Japanese Wikipedia only. Fees not public | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 | AbemaTV special 'Push Asashoryu out and win 10 million yen' | 31 Dec 2017 | Confirmed: aired 31 Dec 2017, he won all eight bouts. His fee: not public | [link](https://www.daily.co.jp/general/2018/01/01/0010862730.shtml) |
 | Ceremonial apron donors and corporate backers | 2001–2010 | Not found | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 
+- For one table that adds everything up (about 1.2 billion yen from sumo, my estimate), see the deep dive 'How much did he earn? The whole picture'.
 - Is 120 million yen high? It was the second-largest merit payment in sumo history at the time (Takanohana 130 million; Chiyonofuji and Akebono 100 million each), even after a 30 million yen cut. Source: Mainichi, 11 Feb 2010, read in full by the owner.
 - No amount is public for any advert, TV fee or supporters' gift.
 - The exact official salary figures for 2001 to 2010 were confirmed only as 'about' numbers (Spaia). The yearly chart is my own sum: monthly salary by rank, two bonus months, 10 million yen per title, minus the 2007 cut.
@@ -668,6 +709,9 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - The size of SBI's 2022 investment in Royal Plaza and the share it bought: the official release gives neither. The current shareholder list is known only through coki. Whether any dispute exists: not known.
 - His training routine and diet after retirement: no source describes them. Weights (150, 142, 118.6, 118 kg) are his own posted figures.
 - His weight when he retired: the sumo association's profile says 154 kg (per Daily Sports); Wikipedia says about 148 kg in 2010.
+- My career-earnings total (about 1.2 billion yen) is arithmetic, not a reported figure. The weakest parts are the cash from sponsor envelopes and the rank bonus.
+- Any fee for the Fanta adverts, TV appearances, the 2010 retirement ceremony or the 2017 Abema special.
+- His income and wealth today. No dependable figure exists.
 
 ## 🎥 Appendix: videos and interviews
 No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.

@@ -1609,6 +1609,213 @@
    ]
   },
   {
+   "emoji": "🧮",
+   "title": "How much did he earn? The whole picture",
+   "intro": "Sumo has no contracts, so there is no 'signed for X' number like in baseball or soccer. Pay comes in pieces. Below I add the pieces up. Only the retirement figures were reported by a newspaper; every other total is my own arithmetic from the pay rules and his results, so the grand total is an ESTIMATE and could easily be wrong by a few hundred million yen. All figures are before tax. Bottom line: about 1.2 billion yen from sumo itself over 11 years. That is a lot for sumo and small next to top baseball players of the same years, who could earn several hundred million yen in a single season.",
+   "parts": [
+    {
+     "heading": "From sumo, 1999 to 2010",
+     "kind": "table",
+     "headers": [
+      "Piece",
+      "Amount (million yen)",
+      "How I got it",
+      "How sure"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Monthly salary and twice-yearly bonuses, 2000–2010",
+        "about 330",
+        "Rank pay for each month he held each rank, plus two bonus months a year, minus the 2007 cut.",
+        "ESTIMATE (my arithmetic from the published scale)"
+       ],
+       "url": "https://spaia.jp/column/sumo/1508"
+      },
+      {
+       "cells": [
+        "Championship prizes",
+        "250",
+        "25 titles at 10 million yen each.",
+        "Solid (rule × results)"
+       ],
+       "url": "https://spaia.jp/column/sumo/1508"
+      },
+      {
+       "cells": [
+        "Sponsor envelopes, held back for him",
+        "about 180",
+        "Paid out when he retired.",
+        "REPORTED (Mainichi, Feb 2010)"
+       ],
+       "url": "https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html"
+      },
+      {
+       "cells": [
+        "Sponsor envelopes, cash in hand on the ring",
+        "about 200",
+        "If 180 million was the held-back part, about 7,000 envelopes passed through his hands; the winner takes about 30,000 yen in cash from each.",
+        "ESTIMATE (rough)"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/懸賞_(相撲)"
+      },
+      {
+       "cells": [
+        "Rank bonus paid every tournament (mochikyukin)",
+        "about 100",
+        "Each title adds to a points total that pays out six times a year. By the end his was worth over 3 million yen a tournament.",
+        "ESTIMATE (rough)"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/力士褒賞金"
+      },
+      {
+       "cells": [
+        "Retirement: merit payment",
+        "120",
+        "Decided by the board, 10 Feb 2010. Second largest ever.",
+        "REPORTED (Mainichi)"
+       ],
+       "url": "https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html"
+      },
+      {
+       "cells": [
+        "Retirement: allowance for rank and years",
+        "about 37",
+        "Fixed by the rules.",
+        "REPORTED (Mainichi)"
+       ],
+       "url": "https://web.archive.org/web/20100213205818/http://mdn.mainichi.jp/mdnnews/news/20100211p2a00m0sp006000c.html"
+      },
+      {
+       "cells": [
+        "TOTAL from sumo",
+        "about 1,200",
+        "Sum of the rows above.",
+        "ESTIMATE"
+       ],
+       "url": "https://spaia.jp/column/sumo/1508"
+      }
+     ]
+    },
+    {
+     "heading": "In his best years",
+     "kind": "table",
+     "headers": [
+      "Year",
+      "Estimated income from sumo (million yen)",
+      "What drove it"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "2005",
+        "roughly 150 to 180",
+        "Six titles (60), salary and bonuses (about 40), the rank bonus, and the most sponsor envelopes of anyone. A 2010 tabloid item put his usual yearly income at about 120."
+       ],
+       "url": "https://minkara.carview.co.jp/smart/userid/361287/blog/16807623/"
+      },
+      {
+       "cells": [
+        "2008",
+        "roughly 70 to 80",
+        "One title, injuries, and far fewer envelopes after the suspension."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/懸賞_(相撲)"
+      }
+     ]
+    },
+    {
+     "heading": "Outside the ring and after sumo",
+     "kind": "table",
+     "headers": [
+      "Source of money",
+      "What is known",
+      "How sure"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Gifts from patrons",
+        "Never public. Sumo people say it can exceed official pay for a yokozuna; one patron promised him a large diamond for reaching the top rank.",
+        "Unknown amount"
+       ],
+       "url": "https://number.bunshun.jp/articles/-/833504"
+      },
+      {
+       "cells": [
+        "Adverts while active",
+        "Coca-Cola Japan's Fanta: he played the schoolboy character 'Fan-taro' in a series of TV adverts, with new ones on air in June 2009. No fee was ever reported.",
+        "✅ advert confirmed (J-CAST); fee unknown"
+       ],
+       "url": "https://www.j-cast.com/trend/2009/05/28042045.html"
+      },
+      {
+       "cells": [
+        "TV fees while active",
+        "Guest spots on variety and business shows. No fees reported. Japanese Wikipedia says the tax office found about 100 million yen of undeclared TV and advert income for 2003 to 2005, which would suggest that scale of side income; I could not find the newspaper article.",
+        "⚪ unverified"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Retirement ceremony, Oct 2010",
+        "A sold-out arena event whose takings go to the wrestler. A 2010 tabloid item predicted more than 300 million yen. No actual figure found.",
+        "⚪ tabloid forecast only"
+       ],
+       "url": "https://minkara.carview.co.jp/smart/userid/361287/blog/16807623/"
+      },
+      {
+       "cells": [
+        "AbemaTV special, 2017",
+        "He kept the 10 million yen prize by winning all eight bouts. His appearance fee is not public.",
+        "Fee unknown"
+       ],
+       "url": "https://www.daily.co.jp/general/2018/01/01/0010862730.shtml"
+      },
+      {
+       "cells": [
+        "Business in Mongolia",
+        "Forbes Asia estimated his net worth at US$50 to 75 million in 2012 and called it hard to verify.",
+        "ESTIMATE (2012)"
+       ],
+       "url": "https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/"
+      },
+      {
+       "cells": [
+        "Business today",
+        "Unknown. He is not a shareholder in the bank's 2024 report, and the bank itself looks weak. No dependable figure for his income or wealth in 2026 exists.",
+        "Not known"
+       ],
+       "url": "https://www.nibank.mn/rpt/2024.pdf"
+      }
+     ]
+    },
+    {
+     "heading": "Things to keep in mind",
+     "kind": "list",
+     "rows": [
+      [
+       "Japanese websites that say he now earns 1 billion yen a year and is worth 10 billion yen give no source. I list that under rumours.",
+       "https://richness4.com/asashouryu-sigoto-nensyuu/"
+      ],
+      [
+       "Japan taxes high incomes heavily; what he kept from the 1.2 billion was much less.",
+       ""
+      ],
+      [
+       "He began investing in Mongolia in 2003, while still wrestling. His sumo money was the seed for the bank, the land and the circus building.",
+       "https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/"
+      ],
+      [
+       "Compared with the other athletes on this site: Teruaki Sato's reported contract is 120 million US dollars for six years. Asashoryu's whole sumo career paid, by my estimate, less than one of those six years.",
+       "https://anishimori123.github.io/News/sports/baseball/teruaki-sato.html"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "emoji": "💼",
    "title": "After retirement: business, public roles and how he lives now",
    "intro": "Short version: he went home and became a businessman. The 2012 picture comes from one Forbes Asia article. The 2026 picture, from Mongolia's public company registry, is different: he is no longer a listed shareholder of the bank he founded, and the company behind the circus building now lists a Japanese investor (SBI's subsidiary) and its chief executive as shareholders. The name 'ASA Group' that some sites use was not confirmed by any page opened.",
@@ -2477,6 +2684,22 @@
         "Not borne out as stated. The bank's 2024 report shows one Japanese company with 10.00%; the largest holders are a Mongolian citizen (41.14%) and a Singapore citizen (29.92%). What did happen: he left the shareholder list."
        ],
        "url": "https://news.mn/r/2394854/"
+      },
+      {
+       "cells": [
+        "He now earns about 1 billion yen a year and is worth more than 10 billion yen.",
+        "Several Japanese celebrity-money websites, 2024 to 2026",
+        "No source is given on any of them. Against: the only careful estimate (Forbes, 2012) was far lower and hedged; he has left the bank's shareholder list; the bank's own figures look weak. Treat as unfounded."
+       ],
+       "url": "https://richness4.com/asashouryu-sigoto-nensyuu/"
+      },
+      {
+       "cells": [
+        "Retiring would bring him about 1 billion yen in all: the association's payment, more than 300 million from the retirement ceremony, a tell-all book and a fighting debut.",
+        "A tabloid item of February 2010, copied on a blog",
+        "Partly wrong already: the book and the fighting career never happened. The ceremony's takings were never published."
+       ],
+       "url": "https://minkara.carview.co.jp/smart/userid/361287/blog/16807623/"
       }
      ]
     }
@@ -2952,10 +3175,10 @@
   ],
   "endorsements": [
    {
-    "what": "Fanta (Coca-Cola Japan) advert as the character 'Fan-taro'",
-    "when": "about 2009",
-    "status": "Japanese Wikipedia only; the campaign pages were not opened. Value and who arranged it: not confirmed",
-    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+    "what": "Fanta (Coca-Cola Japan): TV adverts as the schoolboy character 'Fan-taro'",
+    "when": "2009 (a series; new adverts aired in June 2009)",
+    "status": "Confirmed by J-CAST. Fee and who arranged it: not reported",
+    "url": "https://www.j-cast.com/trend/2009/05/28042045.html"
    },
    {
     "what": "TV appearances: NHK's New Year's Eve song show as a judge (2002), variety and business shows",
@@ -2977,6 +3200,7 @@
    }
   ],
   "notes": [
+   "For one table that adds everything up (about 1.2 billion yen from sumo, my estimate), see the deep dive 'How much did he earn? The whole picture'.",
    "Is 120 million yen high? It was the second-largest merit payment in sumo history at the time (Takanohana 130 million; Chiyonofuji and Akebono 100 million each), even after a 30 million yen cut. Source: Mainichi, 11 Feb 2010, read in full by the owner.",
    "No amount is public for any advert, TV fee or supporters' gift.",
    "The exact official salary figures for 2001 to 2010 were confirmed only as 'about' numbers (Spaia). The yearly chart is my own sum: monthly salary by rank, two bonus months, 10 million yen per title, minus the 2007 cut.",
@@ -3162,7 +3386,10 @@
   "What his Mongolian-language posts say exactly: X's automatic translation is rough and mislabels the language.",
   "The size of SBI's 2022 investment in Royal Plaza and the share it bought: the official release gives neither. The current shareholder list is known only through coki. Whether any dispute exists: not known.",
   "His training routine and diet after retirement: no source describes them. Weights (150, 142, 118.6, 118 kg) are his own posted figures.",
-  "His weight when he retired: the sumo association's profile says 154 kg (per Daily Sports); Wikipedia says about 148 kg in 2010."
+  "His weight when he retired: the sumo association's profile says 154 kg (per Daily Sports); Wikipedia says about 148 kg in 2010.",
+  "My career-earnings total (about 1.2 billion yen) is arithmetic, not a reported figure. The weakest parts are the cash from sponsor envelopes and the rank bonus.",
+  "Any fee for the Fanta adverts, TV appearances, the 2010 retirement ceremony or the 2017 Abema special.",
+  "His income and wealth today. No dependable figure exists."
  ],
  "videos": {
   "intro": "No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.",
