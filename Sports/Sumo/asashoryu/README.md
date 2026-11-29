@@ -114,7 +114,7 @@ _Source: the tournament tables on English and Japanese Wikipedia, which agree wi
 | Aug 2017 | 36 | 🇲🇳 | President Battulga names him a special envoy for cooperation with Japan. |
 | 31 Dec 2017 | 37 | 🇯🇵 | Live AbemaTV special in Japan: eight challengers try to push him out of a ring for 10 million yen. |
 | Jan 2021 | 40 | 🇲🇳 | Mongolian sites report that a Japanese businessman has agreed to invest in and buy his bank, where he held about 57%. |
-| May 2022 | 41 | 🇲🇳 | SBI Holdings of Japan announces an investment in Royal Plaza, the company behind the renamed circus building (reported by coki; amount not disclosed). |
+| May 2022 | 41 | 🇲🇳 | SBI Holdings of Japan announces that its Singapore subsidiary has invested in Royal Plaza, the company behind the old state circus building where 'ASA Circus' shows are staged (official release; amount not disclosed; he is not named in it). |
 | 2 Nov 2023 | 43 | 🇯🇵 | His former stablemaster Takasago (ex-ozeki Asashio) dies at 67. The two were estranged in the stablemaster's last years. |
 | Feb 2024 | 43 | 🇯🇵 | He is absent from his nephew Hoshoryu's ozeki promotion party; Tokyo Sports dates the coolness between them from here. |
 | Jan 2025 | 44 | 🇯🇵 | His nephew Hoshoryu is promoted to yokozuna (the 74th). He attends the family's celebrations in Tokyo. |
@@ -338,12 +338,12 @@ Short version: he went home and became a businessman. The 2012 picture comes fro
 |---|---|---|---|
 | Is the bank still licensed? | Yes, on the public registry: the banking licence issued 17 Oct 2006 is listed as valid, and a new central-bank permit was added in July 2023. Registry last updated 21 Apr 2026. | REGISTRY (opendatalab.mn, read through the desktop browser) | [link](https://opendatalab.mn/search/2693771) |
 | Is he still an owner? | No. The bank's own 2024 annual report lists six shareholders and he is not one: M. Otgontsetseg 41.14%, Koh Siak Khee (Singapore) 29.92%, his brother D. Sumiyabazar 11.20%, the Japanese company Fulltime System Co., Ltd 10.00%, S. Damdinbazar 4.00%, UB Diversified Ltd 3.74% (these add up to 100%). The public registry agrees: his 2019 and 2022 entries are marked removed. | OFFICIAL (the bank's 2024 annual report, read by the owner) + REGISTRY | [link](https://www.nibank.mn/rpt/2024.pdf) |
-| Who controls it? | M. Otgontsetseg is the largest shareholder with 41.14% and the registry names her as ultimate owner (registered 30 Sep 2022). coki also names her as chief executive of Royal Plaza, the circus-building company. Her relationship to him, if any, is not confirmed here. | OFFICIAL + REGISTRY + one secondary source | [link](https://opendatalab.mn/search/2693771) |
+| Who controls it? | M. Otgontsetseg is the largest shareholder with 41.14% and the registry names her as ultimate owner (registered 30 Sep 2022). SBI's 2022 release names the same person as chief executive of Royal Plaza, the circus-building company. So one person heads both of the businesses he is best known for. Her relationship to him, if any, is not confirmed here. | OFFICIAL (bank report and SBI release) + REGISTRY | [link](https://opendatalab.mn/search/2693771) |
 | Was the bank in trouble? | Reported so. A 2020 Mongolian article, citing unnamed sources, said state bodies had more than 120 billion tugrik in two weak banks including his, and that he and other owners had large unpaid loans from their own bank. Later headlines mention a central-bank loan, a repaid state debt and a 66.6 billion tugrik debt cleared in 2024. | REPORTED, partly anonymous: see the rumours table | [link](https://ergelt.mn/news/70/single/1956) |
 | How healthy is the bank? | From the 2024 report as pasted by the owner (figures in million tugrik, layout partly garbled): deposits about 162,318, almost unchanged; owners' equity 13,989, up 2.3%; loan book 28,700, down from 32,484; loans classed as non-performing 26,162, down from 29,635; loans net of reserves only about 2,646; net fixed assets 108,201. My reading: about nine-tenths of the loan book is classed as bad and already written down, so this is a bank that takes deposits and holds buildings but does very little lending. The report also names two subsidiaries (National Securities and National Investment Management) and says the old logo was retired in August 2024. | OFFICIAL figures; the interpretation is my reading and the totals need a second look at the PDF | [link](https://www.nibank.mn/rpt/2024.pdf) |
 | Did Japanese money come in? | Partly. On 23 Jan 2021 news.mn reported that a Japanese businessman had agreed to buy the bank, that he then held 57% and his brother's side 21.7%, and that it would soon be 100% Japanese-funded. The 2024 report shows something smaller: one Japanese company with 10%. | REPORTED (news.mn, read in full by the owner) + OFFICIAL | [link](https://news.mn/r/2394854/) |
-| Who owns the circus building now? | The building company is Royal Plaza. SBI Holdings announced an investment in it on 17 May 2022. coki, citing the registry, says he was once a shareholder and that the April 2026 list shows SBI's Singapore subsidiary and the chief executive. | OFFICIAL for the SBI investment (release title on SBI's site); REPORTED for the shareholder list | [link](https://www.sbigroup.co.jp/news/2022/05.html) |
-| Is it still a circus? | Critics in Mongolia say no: that the national circus has had no proper home since the sale, while the building hosts offices and restaurants. | REPORTED (opinion piece, Oct 2023) | [link](https://niitlel.mn/%D1%86%D0%B8%D1%80%D0%BA%D0%B8%D0%B9%D0%B3-%D2%AF%D0%B3%D2%AF%D0%B9-%D1%85%D0%B8%D0%B9%D1%81%D1%8D%D0%BD-%D0%B0%D1%81%D0%B0%D1%88/) |
+| Who owns the circus building now? | The building company is Royal Plaza LLC, founded in Ulaanbaatar in February 2007. SBI's release of 17 May 2022 says its Singapore subsidiary, SBI Ventures Asset, invested in it; that Royal Plaza bought the former state circus theatre and runs it as one of Mongolia's largest complexes, with 'ASA Circus' shows plus offices and restaurants; and that the money is to upgrade the circus hall and the whole complex. The release names M. Otgontsetseg as chief executive. It gives no amount and no ownership share, and it does not mention him at all. coki, citing the registry, says he was once a shareholder and that the April 2026 list shows SBI's subsidiary and the chief executive. | OFFICIAL for the investment (SBI release, read in full by the owner); REPORTED for the shareholder list | [link](https://www.sbigroup.co.jp/news/2022/05.html) |
+| Is it still a circus? | Two views. SBI's 2022 release says the complex stages circus events with artists from Mongolia and abroad. Critics in Mongolia say the national circus has had no proper home since the sale, while the building hosts offices and restaurants. | OFFICIAL (company's description) against REPORTED (opinion piece, Oct 2023) | [link](https://niitlel.mn/%D1%86%D0%B8%D1%80%D0%BA%D0%B8%D0%B9%D0%B3-%D2%AF%D0%B3%D2%AF%D0%B9-%D1%85%D0%B8%D0%B9%D1%81%D1%8D%D0%BD-%D0%B0%D1%81%D0%B0%D1%88/) |
 
 #### Public roles
 | When | Role | Detail | Source |
@@ -369,7 +369,8 @@ He has always had rich and powerful friends. In sumo these are called tanimachi:
 #### Who, and what connects them
 | Person | Who they are | Link to him | How sure | Source |
 |---|---|---|---|---|
-| Yoshitaka Kitao | Chairman and president of SBI Holdings (Japan) | SBI invested in Royal Plaza, the company behind the circus building, in 2022; he signed the cooperation agreement. Now the target of the Nov 2026 post. | ✅ investment; the row is unresolved | [link](https://coki.jp/article/column/98254/) |
+| Yoshitaka Kitao | Chairman and president of SBI Holdings (Japan) | His group invested in Royal Plaza, the company behind the circus building, in May 2022 (official release; a Mongolian site says he signed the cooperation agreement). Now the target of the Nov 2026 post. | ✅ investment; the row is unresolved | [link](https://www.sbigroup.co.jp/news/2022/05.html) |
+| Ryosuke Hayashi | Head of SBI Ventures Asset (Singapore) | Named in SBI's release as representative of the subsidiary that made the Royal Plaza investment. | ✅ official release | [link](https://www.sbigroup.co.jp/news/2022/05.html) |
 | Yujiro Asano | President of Toyo Concern (pachinko and other businesses) | Described as a famous patron of his; reported to have run the settlement talks after 'the violence incident'. In 2025 he became co-representative director of Hakuho's new company. | 🟡 one magazine site | [link](https://gendai.media/articles/-/155016) |
 | Takafumi Horie | Japanese internet entrepreneur | Arranged the 2017 Abema special. | 🟡 single source | [link](https://times.abema.tv/articles/-/3465891) |
 | Seiji Nishimura and Toru Kenjo | Head of the Nishitan Clinic chain; president of the publisher Gentosha | He and Kenjo visited Nishimura's home in April 2025; Nishimura posted the photo. | ✅ photo reported | [link](https://www.tokyo-sports.co.jp/articles/-/341650) |
@@ -419,7 +420,7 @@ Nobody outside knows yet what happened. Four things are solid: what he posted, w
 #### Timeline (Japan time)
 | When | What | Source |
 |---|---|---|
-| 17 May 2022 | SBI announces an investment in Royal Plaza through a Singapore subsidiary (per coki, citing SBI and ikon.mn). | [link](https://coki.jp/article/column/98254/) |
+| 17 May 2022 | SBI Holdings announces that its Singapore subsidiary has invested in Royal Plaza LLC, the company that bought the former state circus theatre. Reasons given: Mongolia's young population, its position next to inland China and Central Asia, and the 50th anniversary of Japan–Mongolia relations. No amount is given and his name does not appear. | [link](https://www.sbigroup.co.jp/news/2022/05.html) |
 | 24 Nov 2026, 6:41 pm | He posts words demanding a kneeling apology, asks whether such words are acceptable in this day and age, and tags SBI chairman Yoshitaka Kitao. No quotation marks, no explanation of who said it. | [link](https://coki.jp/article/column/98254/) |
 | 24 Nov 2026, about 9 pm | He posts that, as a foreigner and a Mongolian citizen, he will formally consult Mongolia's embassy in Japan to check the meaning and intent of the words. | [link](https://x.com/Asashoryu) |
 | 27 Nov 2026 | SBI publishes a statement: its chairman made no such remark. | [link](https://www.sbigroup.co.jp/news/2026/1127_16764.html) |
@@ -433,6 +434,7 @@ Nobody outside knows yet what happened. Four things are solid: what he posted, w
 
 #### My reading (not a fact)
 - The only known link between the two men is business: SBI's 2022 investment in Royal Plaza. A business disagreement is the most natural guess, but it is only a guess. ([source](https://coki.jp/article/column/98254/))
+- SBI's 2022 release never mentions him, even though the shows carry his 'ASA' name. On paper SBI's partner is the company and its chief executive, not him. If there is a dispute, his formal standing in it is unclear. ([source](https://www.sbigroup.co.jp/news/2022/05.html))
 - His phrase about being 'a foreigner and a Mongolian citizen' and going to the embassy suggests he felt insulted as a Mongolian, not just as a partner. ([source](https://x.com/Asashoryu))
 - SBI's statement denies the words but says nothing about whether the two sides have a dispute. ([source](https://www.sbigroup.co.jp/news/2026/1127_16764.html))
 - What to watch: his X account, any statement from Mongolia's embassy in Tokyo, the news site ikon.mn, and whether SBI or Royal Plaza says more. ([source](https://news.yahoo.co.jp/articles/31dce5de7df9f999125de31fcc74ea9c286ce1cd))
@@ -490,7 +492,6 @@ These pages were blocked, behind a paywall, or seen only as a headline. If you o
 - Nikkan Sports, 24 Nov 2026, first report of the SBI post (seen as a headline only). ([source](https://www.nikkansports.com/))
 - Yahoo! News Japan article and comments on the SBI statement: opened through your desktop browser on 28 Nov, but it will disappear within weeks. ([source](https://news.yahoo.co.jp/articles/bdbe4b5b5b681235afe6281111316aba07761370))
 - news.mn: the 66.6 billion tugrik debt cleared, Oct 2024 (headline only). ([source](https://news.mn/r/2758733/))
-- SBI's 17 May 2022 release on Royal Plaza (the list page shows the title; the PDF itself was not opened). ([source](https://www.sbigroup.co.jp/news/2022/05.html))
 - Bungei Shunju: the stablemaster's 2020 farewell interview (paywall). ([source](https://bunshun.jp/bungeishunju/articles/h7266))
 
 #### Checked by the owner
@@ -502,6 +503,7 @@ These pages were blocked, behind a paywall, or seen only as a headline. If you o
 - 28 Nov 2026: news.mn, 23 Jan 2021, by A. Zul (read in full by the owner). A Japanese businessman had agreed to invest in and buy the bank; management and logo had changed; he then held 57% and his brother's side 21.7%; it was said to become 100% Japanese-funded. The businessman is not named. ([source](https://news.mn/r/2394854/))
 - 28 Nov 2026: President Online, Oct 2015. The owner confirms it is a members-only article; only Iijima's opening (he stopped drinking; Iijima wants to help him) is free. ([source](https://president.jp/articles/-/16389))
 - 28 Nov 2026: his X profile, signed-in view pasted by the owner: posts from 8 Sep to 22 Oct 2026, now summarised under 'In his own words'. ([source](https://x.com/Asashoryu))
+- 28 Nov 2026: SBI Holdings' release of 17 May 2022 on Royal Plaza (read in full by the owner). Royal Plaza LLC, founded February 2007; chief executive M. Otgontsetseg; bought the former state circus theatre; 'ASA Circus' events, offices and restaurants; investor SBI Ventures Asset Pte. Ltd. of Singapore; no amount, no share, no mention of Asashoryu. ([source](https://www.sbigroup.co.jp/news/2022/05.html))
 - 28 Nov 2026: the owner judged the other blocked Mongolian sites (isee.mn, xemnel.com) not useful; dropped from the list.
 
 ## 💰 9. Money: contracts, salary, sponsors
@@ -607,7 +609,6 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - The retirement payment: the association never published it. The figures come from one source close to the association, quoted by Mainichi.
 - Whether the name 'ASA Group' is correct for his holding company, and what he personally owns today. The registry shows he left the bank's shareholder list, but not whether he sold, transferred or still controls shares through others.
 - M. Otgontsetseg's relationship to him, and why she is listed as the bank's ultimate owner and as Royal Plaza's chief executive.
-- The size of SBI's 2022 investment in Royal Plaza, the current shareholder list (seen only through coki), and whether any dispute exists.
 - The 2020 allegations about insider loans and state deposits at the bank (anonymous sources), and what the anti-corruption inquiry concluded.
 - The year the circus building became his (2007 or 2008), the price, and the exact contract terms.
 - Yujiro Asano's role in the 2010 settlement (one magazine site; no year given there).
@@ -640,6 +641,7 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - The bank's audited totals for 2024 (the pasted figures do not add up cleanly), and my reading that most of its loan book is classed as bad.
 - Whether his two 24 Nov 2026 posts about SBI are still on his profile. They were visible to my tools on 28 Nov; the owner's signed-in view the same day began at 22 Oct.
 - What his Mongolian-language posts say exactly: X's automatic translation is rough and mislabels the language.
+- The size of SBI's 2022 investment in Royal Plaza and the share it bought: the official release gives neither. The current shareholder list is known only through coki. Whether any dispute exists: not known.
 
 ## 🎥 Appendix: videos and interviews
 No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.

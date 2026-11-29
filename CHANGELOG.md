@@ -7,7 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
-| **v0.4.29** | 2026-11-28 |  | Asashoryu page updated with four sources the owner read by hand: the bank's 2024 annual report (he is not a shareholder), the 2021 news.mn article, his older X posts and the President Online paywall check. | 16 | 73,400 | about 15 minutes (no helpers) |
+| **v0.4.29** | 2026-11-28 |  | Asashoryu page updated with four sources the owner read by hand: the bank's 2024 annual report (he is not a shareholder), the 2021 news.mn article, his older X posts and the President Online paywall check. | 16 | 73,690 | about 15 minutes (no helpers) |
 | **v0.4.28** | 2026-11-28 | 🆕 **🏯 Takasago stablemaster (former ozeki Asashio)** | Asashoryu deeper dig: his bank and circus building today, the businessmen around him, a personality chapter, Mongolia references, the owner's hand-checked sources, plus a new page for his stablemaster Takasago. | 16 | 72,562 | about 40 minutes (no helpers) |
 | **v0.4.27** | 2026-11-28 | 🆕 **🤼 Asashoryu Akinori** | New sport and person: Asashoryu (sumo), the first Mongolian yokozuna, from his childhood in Ulaanbaatar to his businesses today and this week's SBI news. | 15 | 67,723 | about 60 minutes (5 research helpers running in parallel) |
 | **v0.4.26** | 2026-11-27 |  | The "Add your own photo: see README" line is removed from the name-and-number boxes. | 14 | 57,726 | about 5 minutes |
@@ -71,15 +71,16 @@ How to add an entry: put it directly below this line, newest first. Start with `
 ## v0.4.29 — 2026-11-28
 **Summary:** Asashoryu page updated with four sources the owner read by hand: the bank's 2024 annual report (he is not a shareholder), the 2021 news.mn article, his older X posts and the President Online paywall check.  
 **Pages on site:** 16  
-**Words on site:** 73400  
+**Words on site:** 73690  
 **Time spent:** about 15 minutes (no helpers)
 
 **What changed**
 - Bank ownership is now OFFICIAL: the 2024 annual report lists six shareholders with percentages and he is not among them. The largest is M. Otgontsetseg with 41.14%; a Japanese company holds 10.00%.
 - New row "How healthy is the bank?" with the report's headline figures and my reading (most of the loan book is classed as bad), clearly labelled.
+- SBI's 2022 release on Royal Plaza is now the OFFICIAL source for the circus-building investment: no amount, no share, and no mention of him.
 - The 2021 claim that the bank would become 100% Japanese-owned is marked as not borne out.
 - "In his own words" gains eight rows from the owner's signed-in view of his X account (8 Sep to 22 Oct 2026), with a warning about machine translation.
-- "Checked by the owner" gains five entries; five links leave the could-not-open list.
+- "Checked by the owner" gains six entries; six links leave the could-not-open list.
 
 **Why**
 - The owner opened the blocked sources himself and pasted what he found.
