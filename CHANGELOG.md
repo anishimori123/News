@@ -7,7 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
-| **v0.4.34** | 2026-11-28 |  | Asashoryu and Takasago pages: ten of Wikipedia's sources opened and read first-hand, replacing "via Wikipedia" with the original articles where possible. | 16 | 79,541 | about 20 minutes (no helpers) |
+| **v0.4.34** | 2026-11-28 |  | Asashoryu and Takasago pages: ten of Wikipedia's sources opened and read first-hand, replacing "via Wikipedia" with the original articles where possible. | 16 | 79,948 | about 20 minutes (no helpers) |
 | **v0.4.33** | 2026-11-28 |  | Asashoryu and Takasago pages updated from Japanese Wikipedia's full article, which the owner read and pasted: family, why he left school, more injuries, eight advertisers, the tax report, incidents in Mongolia, and the break with his stablemaster. | 16 | 78,680 | about 25 minutes (no helpers) |
 | **v0.4.32** | 2026-11-28 |  | Asashoryu page: new chapter on his injuries (46 days lost to injury in 11 years, almost all elbow trouble in 2008). | 16 | 76,090 | about 10 minutes (no helpers) |
 | **v0.4.31** | 2026-11-28 |  | Asashoryu page: new chapter adding up what he earned, about 1.2 billion yen from sumo by my estimate, plus what is and is not known about adverts and income after sumo. | 16 | 75,450 | about 15 minutes (no helpers) |
@@ -76,7 +76,7 @@ How to add an entry: put it directly below this line, newest first. Start with `
 ## v0.4.34 — 2026-11-28
 **Summary:** Asashoryu and Takasago pages: ten of Wikipedia's sources opened and read first-hand, replacing "via Wikipedia" with the original articles where possible.  
 **Pages on site:** 16  
-**Words on site:** 79541  
+**Words on site:** 79948  
 **Time spent:** about 20 minutes (no helpers)
 
 **What changed**
@@ -84,6 +84,7 @@ How to add an entry: put it directly below this line, newest first. Start with `
 - Personality: four new rows from first-hand sources (a former attendant, a fellow recruit, his own words on 2007, his Twitter habits); his 2020 words on his stablemaster now come from Sports Hochi directly.
 - Takasago page: the 2024 farewell gathering and the 2020 interview now come from the original articles, with more detail.
 - Fitness: a February 2022 row (clothes from 5XL to 2XL).
+- Second batch (owner approving each page): the attendant's full interview (wolf meat, the god in the dressing-room wall, envelopes of money on the night of his first title), the August 2012 arrest report (which fixes the year as 2012), zakzak on 2021 and 2025, and his words after Makiko Uchidate's death.
 - Sumo Reference: his page exists (number 878) but the site was down on 28 Nov; noted for a retry.
 - A new list says which of Wikipedia's sources were read, which need the owner's approval one page at a time, and which cannot be opened.
 
