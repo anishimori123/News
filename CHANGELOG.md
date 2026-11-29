@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.30** | 2026-11-28 |  | Asashoryu page: new chapter on how he has stayed fit and strong since retiring (no alcohol, steady training, about 35 kg lost on purpose, eight wins in one night at 37). | 16 | 74,472 | about 10 minutes (no helpers) |
 | **v0.4.29** | 2026-11-28 |  | Asashoryu page updated with four sources the owner read by hand: the bank's 2024 annual report (he is not a shareholder), the 2021 news.mn article, his older X posts and the President Online paywall check. | 16 | 73,690 | about 15 minutes (no helpers) |
 | **v0.4.28** | 2026-11-28 | 🆕 **🏯 Takasago stablemaster (former ozeki Asashio)** | Asashoryu deeper dig: his bank and circus building today, the businessmen around him, a personality chapter, Mongolia references, the owner's hand-checked sources, plus a new page for his stablemaster Takasago. | 16 | 72,562 | about 40 minutes (no helpers) |
 | **v0.4.27** | 2026-11-28 | 🆕 **🤼 Asashoryu Akinori** | New sport and person: Asashoryu (sumo), the first Mongolian yokozuna, from his childhood in Ulaanbaatar to his businesses today and this week's SBI news. | 15 | 67,723 | about 60 minutes (5 research helpers running in parallel) |
@@ -67,6 +68,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.30 — 2026-11-28
+**Summary:** Asashoryu page: new chapter on how he has stayed fit and strong since retiring (no alcohol, steady training, about 35 kg lost on purpose, eight wins in one night at 37).  
+**Pages on site:** 16  
+**Words on site:** 74472  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- New deep dive "Still fit and strong after sumo: how?" with a dated evidence table (154 kg as a wrestler, 142 to 150 kg in 2022, 118.6 kg in March 2024, 118 kg in November 2025) and my analysis.
+- The 2017 Abema special is now confirmed from Daily Sports: 31 Dec 2017, eight wins out of eight.
+- Says plainly that his training plan and diet are not documented anywhere.
+
+**Why**
+- The owner asked how he is still fit and powerful after retirement.
 
 ## v0.4.29 — 2026-11-28
 **Summary:** Asashoryu page updated with four sources the owner read by hand: the bank's 2024 annual report (he is not a shareholder), the 2021 news.mn article, his older X posts and the President Online paywall check.  

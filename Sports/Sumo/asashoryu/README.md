@@ -112,11 +112,12 @@ _Source: the tournament tables on English and Japanese Wikipedia, which agree wi
 | 2012 | 32 | 🇲🇳 | Forbes Asia profiles him as a businessman in Ulaanbaatar: a family holding company with a bank, a brokerage, land, a resort and mining licences. |
 | 2013 | 33 | 🇲🇳 | Joins Mongolia's Democratic Party (May, per Wikipedia). By October he is president of the Mongolian Freestyle Wrestling Federation. |
 | Aug 2017 | 36 | 🇲🇳 | President Battulga names him a special envoy for cooperation with Japan. |
-| 31 Dec 2017 | 37 | 🇯🇵 | Live AbemaTV special in Japan: eight challengers try to push him out of a ring for 10 million yen. |
+| 31 Dec 2017 | 37 | 🇯🇵 | Live AbemaTV special in Japan: eight challengers try to push him out of a ring for 10 million yen. He beats all eight, including Bob Sapp and former ozeki Kotomitsuki, and says it is the last sumo of his life. |
 | Jan 2021 | 40 | 🇲🇳 | Mongolian sites report that a Japanese businessman has agreed to invest in and buy his bank, where he held about 57%. |
 | May 2022 | 41 | 🇲🇳 | SBI Holdings of Japan announces that its Singapore subsidiary has invested in Royal Plaza, the company behind the old state circus building where 'ASA Circus' shows are staged (official release; amount not disclosed; he is not named in it). |
 | 2 Nov 2023 | 43 | 🇯🇵 | His former stablemaster Takasago (ex-ozeki Asashio) dies at 67. The two were estranged in the stablemaster's last years. |
 | Feb 2024 | 43 | 🇯🇵 | He is absent from his nephew Hoshoryu's ozeki promotion party; Tokyo Sports dates the coolness between them from here. |
+| Mar 2024 | 43 | 🇲🇳 | Posts that he weighs 118.6 kg, about 35 kg less than as a wrestler, after a deliberate effort to slim down. |
 | Jan 2025 | 44 | 🇯🇵 | His nephew Hoshoryu is promoted to yokozuna (the 74th). He attends the family's celebrations in Tokyo. |
 | Jan 2026 | 45 | 🇯🇵 | Posts on X that the top ranks of the January tournament are weak; Japanese media report it. |
 | Oct 2026 | 46 | 🇲🇳 | Posts daily about a large fire in a nature reserve in eastern Mongolia that reports linked to a vehicle of a KDDI subsidiary. |
@@ -414,7 +415,31 @@ Section 1 gives the public picture. This chapter collects first-hand accounts: h
 - He has tried to change the thing that hurt him most, alcohol. That is to his credit and is easy to miss.
 - Caution: the kindest stories come from a sympathetic reporter's book and from his own attendants. The harshest come from people he embarrassed. Both are true to their tellers.
 
-### 📰 8.7 This week: the SBI post, step by step
+### 💪 8.7 Still fit and strong after sumo: how?
+Short answer: the opposite of what most former wrestlers do. Many stay heavy and their health suffers. He did three things, all shown in his own posts and in reports: he stopped drinking, he kept training (running and weights), and he took off about 35 kg on purpose. The clearest proof of his strength is the 2017 TV special, when at 37, seven years after retiring, he beat eight challengers in one night. What is NOT known: his actual training plan and diet. No source describes them, so nothing here is a routine you could copy.
+
+#### The evidence, in order
+| When | What | Why it matters | Source |
+|---|---|---|---|
+| Feb 2010 | Retires at 29. His official weight as a wrestler was 154 kg. | Most yokozuna retire in their thirties with worn-out bodies. He left young and uninjured enough to keep training. | [link](https://www.daily.co.jp/general/2024/03/09/0017412295.shtml) |
+| About 2013 onward | Stops drinking alcohol; by 2019 he had gone more than five years, and said he would stay dry until 50. | Removes a large source of calories and the cause of his worst troubles. | [link](https://number.bunshun.jp/articles/-/833504) |
+| May 2017 | Produces a fighting event in Ulaanbaatar. | He stays inside the world of combat sport as an organiser. | [link](https://number.bunshun.jp/articles/-/836562) |
+| Summer–Dec 2017 | Prepares for the Abema special. Businessman Takafumi Horie says his body is ready and his arms are two or three sizes bigger than in the summer. | He built himself back up for one night, which means months of real training at 37. | [link](https://times.abema.tv/articles/-/3465891) |
+| 31 Dec 2017 | Beats all eight challengers: five chosen from the public (among them a former Foreign Legion soldier and an American football player), an Olympic judo silver medallist, the fighter Bob Sapp (thrown in seconds) and former ozeki Kotomitsuki (forced down in a long bout). | Before the show only 7.5% of people polled expected him to win all eight. He said afterwards that this was the last sumo of his life. | [link](https://www.daily.co.jp/general/2018/01/01/0010862730.shtml) |
+| Dec 2021 | Posts that he ran 7 km, 4.5 km of it without stopping; fans remark how slim he looks. | Running is hard on a big man's knees; doing it shows how much lighter he already was. | [link](https://nlab.itmedia.co.jp/cont/articles/3329361/) |
+| 2022 | Later shows videos of himself that year at 142 to 150 kg, dancing and training. | So the weight had come back up before the big cut. | [link](https://www.daily.co.jp/general/2025/11/17/0019717587.shtml) |
+| 9 Mar 2024 | Posts a scale reading of 118.6 kg, under his target of 120. Says it is hard but he is happy, health matters, and that he simply wanted to break the body of a former wrestler. Tells worried fans he is not ill. | About 35 kg below his wrestling weight, and done deliberately. | [link](https://www.daily.co.jp/general/2024/03/09/0017412295.shtml) |
+| 17 Nov 2025 | Posts 'Now 118 kg': about 30 kg lost over three years, and kept off for more than a year and a half. | Keeping weight off is harder than losing it. | [link](https://www.daily.co.jp/general/2025/11/17/0019717587.shtml) |
+| Today | His X profile lists sauna as his hobby. | A small detail, but it is the one habit he chooses to advertise. | [link](https://x.com/Asashoryu) |
+
+#### Why it worked (my analysis)
+- He started from an unusual body. Even as a yokozuna he was light and quick, about 129 kg in 2001, with famous arm and back strength. That kind of athletic base lasts longer than sheer bulk.
+- He retired at 29, about the age many wrestlers peak, so he had not yet taken the last five years of damage.
+- He treats fitness as a contest with himself. His own words were about a challenge in his mind, not about illness or looks. This is the same competitive streak described in the personality chapter, pointed at a healthy target. ([source](https://www.daily.co.jp/general/2024/03/09/0017412295.shtml))
+- Stopping alcohol came first, years before the weight loss. My reading is that everything else followed from that. ([source](https://number.bunshun.jp/articles/-/833504))
+- Caution: weights and dates come from his own posts as reported by sports papers. The body-fat figures and workout lists on fan sites have no source and are left out.
+
+### 📰 8.8 This week: the SBI post, step by step
 Nobody outside knows yet what happened. Four things are solid: what he posted, what SBI answered, that SBI invested in the company behind his old circus building in 2022, and that he has since dropped off the shareholder lists of both that company and his bank. I looked again on 28 Nov 2026: no new post was visible on his profile, no Mongolian news report on the row turned up in two searches, and no Japanese outlet has explained the background.
 
 #### Timeline (Japan time)
@@ -439,7 +464,7 @@ Nobody outside knows yet what happened. Four things are solid: what he posted, w
 - SBI's statement denies the words but says nothing about whether the two sides have a dispute. ([source](https://www.sbigroup.co.jp/news/2026/1127_16764.html))
 - What to watch: his X account, any statement from Mongolia's embassy in Tokyo, the news site ikon.mn, and whether SBI or Royal Plaza says more. ([source](https://news.yahoo.co.jp/articles/31dce5de7df9f999125de31fcc74ea9c286ce1cd))
 
-### 🗯️ 8.8 Rumours and unofficial reports (NOT facts)
+### 🗯️ 8.9 Rumours and unofficial reports (NOT facts)
 Weekly magazines, single insiders and old tabloid lines. None of these is established. They are here so you know what was said and how well it stands up. Nothing in this table is used anywhere else on the page as a fact.
 
 #### Claims and checks
@@ -455,7 +480,7 @@ Weekly magazines, single insiders and old tabloid lines. None of these is establ
 | He and other owners took large loans from their own bank that went unpaid (12 billion tugrik in his case), while state bodies kept more than 120 billion tugrik in two weak banks. | Mongolian site ergelt.mn, 20 Oct 2020, citing unnamed sources and an anti-corruption inquiry | For: later headlines on news.mn about state funds, a central-bank loan and debts being cleared. Against: anonymous sourcing; no court finding seen; the bank kept its licence. | [link](https://ergelt.mn/news/70/single/1956) |
 | A Japanese businessman was buying the whole bank and it would become 100% Japanese-owned. | news.mn (23 Jan 2021) and other Mongolian sites | Not borne out as stated. The bank's 2024 report shows one Japanese company with 10.00%; the largest holders are a Mongolian citizen (41.14%) and a Singapore citizen (29.92%). What did happen: he left the shareholder list. | [link](https://news.mn/r/2394854/) |
 
-### 🇲🇳 8.9 Good references on Mongolia
+### 🇲🇳 8.10 Good references on Mongolia
 To understand him it helps to understand his country: three million people between Russia and China, one of the emptiest lands on earth, socialist until 1990, then a hard jump to a market economy in the years he was a boy, and since the 2000s a mining economy with repeated banking troubles. These are solid places to read more. All links were seen working in my searches on 28 Nov 2026.
 
 #### Where to read
@@ -477,7 +502,7 @@ To understand him it helps to understand his country: three million people betwe
 - Many Mongolian news sites mix reporting with unnamed sources and strong opinion. Treat a single site as a lead, not as proof.
 - Amounts are in tugrik (MNT). Very roughly, 1 billion tugrik was about 300,000 to 400,000 US dollars in the early 2020s (my rough figure; check the rate for any exact sum).
 
-### 🔒 8.10 Sources I could not open (for you to check by hand)
+### 🔒 8.11 Sources I could not open (for you to check by hand)
 These pages were blocked, behind a paywall, or seen only as a headline. If you open one and paste what you find, I will add it under 'Checked by the owner'.
 
 #### Could not open
@@ -553,7 +578,7 @@ Three sumo rules explain this table. First, there is no salary at all below jury
 |---|---|---|---|
 | Fanta (Coca-Cola Japan) advert as the character 'Fan-taro' | about 2009 | Japanese Wikipedia only; the campaign pages were not opened. Value and who arranged it: not confirmed | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 | TV appearances: NHK's New Year's Eve song show as a judge (2002), variety and business shows | 2002–2010 | Japanese Wikipedia only. Fees not public | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
-| AbemaTV special 'Push Asashoryu out and win 10 million yen' | 31 Dec 2017 | Confirmed that it aired. His fee: not public | [link](https://times.abema.tv/articles/-/3465891) |
+| AbemaTV special 'Push Asashoryu out and win 10 million yen' | 31 Dec 2017 | Confirmed: aired 31 Dec 2017, he won all eight bouts. His fee: not public | [link](https://www.daily.co.jp/general/2018/01/01/0010862730.shtml) |
 | Ceremonial apron donors and corporate backers | 2001–2010 | Not found | [link](https://ja.wikipedia.org/wiki/朝青龍明徳) |
 
 - Is 120 million yen high? It was the second-largest merit payment in sumo history at the time (Takanohana 130 million; Chiyonofuji and Akebono 100 million each), even after a 30 million yen cut. Source: Mainichi, 11 Feb 2010, read in full by the owner.
@@ -632,7 +657,6 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - Whether his 2017 special-envoy post was renewed after its one-year term.
 - Any management office in Japan, his manager after 2010, and the names of lawyers who acted for him.
 - The patrons and supporters' chair named on Japanese Wikipedia, and the 2009 Fanta advert.
-- The date of the Abema special (31 Dec 2017 is inferred from 'Sunday 31 December'), its result and its audience.
 - Whether he visited the Japanese prime minister's office about the fire, as he announced on 26 Oct 2026.
 - What actually lies behind the 24 Nov 2026 SBI post, and whether the embassy was consulted.
 - Hoshoryu's first step into Japan and how much his uncle arranged it (the relevant pages were not read).
@@ -642,6 +666,8 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - Whether his two 24 Nov 2026 posts about SBI are still on his profile. They were visible to my tools on 28 Nov; the owner's signed-in view the same day began at 22 Oct.
 - What his Mongolian-language posts say exactly: X's automatic translation is rough and mislabels the language.
 - The size of SBI's 2022 investment in Royal Plaza and the share it bought: the official release gives neither. The current shareholder list is known only through coki. Whether any dispute exists: not known.
+- His training routine and diet after retirement: no source describes them. Weights (150, 142, 118.6, 118 kg) are his own posted figures.
+- His weight when he retired: the sumo association's profile says 154 kg (per Daily Sports); Wikipedia says about 148 kg in 2010.
 
 ## 🎥 Appendix: videos and interviews
 No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.
@@ -649,6 +675,7 @@ No direct video link could be confirmed: the helper's searches returned no offic
 | Type | Title | By | Language | Why watch | Link |
 |---|---|---|---|---|---|
 | 📺 TV special (article) | 朝青龍を押し出したら1000万円 (Push Asashoryu out and win 10 million yen) | ABEMA Times | Japanese | Report on his 2017 return to a ring, with photos. | [ABEMA Times](https://times.abema.tv/articles/-/3465891) |
+| 📺 TV special (report) | 朝青龍、琴光喜も下し8戦全勝 万感「相撲は人生最後」 (Asashoryu beats Kotomitsuki too for eight straight wins: 'this is the last sumo of my life') | Daily Sports, 1 Jan 2018 | Japanese | The result of the 2017 special, bout by bout. | [Daily Sports](https://www.daily.co.jp/general/2018/01/01/0010862730.shtml) |
 | 📖 Long read | How Asashoryu became the 'invincible villain' yokozuna (part 1 of 3) | Number Web, 27 Sep 2022 | Japanese | School days, the 2001 exhibition with Takanohana. | [Number Web](https://number.bunshun.jp/articles/-/854674) |
 | 🎤 Interview (text) | A message to high-school students from Asashoryu | js88 schools site, May 2005 | Japanese | His own account of coming to Japan. | [js88](https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14) |
 
