@@ -84,7 +84,7 @@
   ],
   [
    "Body",
-   "184 cm, 154 kg at his heaviest as a wrestler (about 118 kg since 2024). Left-handed."
+   "184 cm and 154 kg in the Japan Sumo Association's official profile (about 118 kg since 2024). Left-handed."
   ],
   [
    "Active",
@@ -92,7 +92,7 @@
   ],
   [
    "Record",
-   "669 wins, 173 losses, 76 absences in 67 tournaments. Top division only: 596 wins, 153 losses, 76 absences."
+   "669 wins, 173 losses, 76 absences in 67 tournaments. Top division only: 596 wins, 153 losses, 76 absences. Official figures from the Japan Sumo Association."
   ],
   [
    "Titles",
@@ -273,7 +273,7 @@
    "rank": "Yokozuna"
   }
  ],
- "seasons_note": "Source: the tournament tables on English and Japanese Wikipedia, which agree with each other; the yearly sums are my addition and they match the career totals (669 wins, 173 losses, 76 absences, 25 titles). The specialist database Sumo Reference could not be opened by my tools, so these numbers are not yet checked against it. A tournament lasts 15 days; wrestlers in the top two divisions fight once a day, lower-division wrestlers fight 7 times. 'Absent' counts days missed through injury or suspension. 2002 is split in two rows because the stable changed its name in February 2002.",
+ "seasons_note": "Career totals are OFFICIAL: the Japan Sumo Association's own profile of the 68th yokozuna gives 669 wins, 173 losses and 76 absences in 67 tournaments, 596-153-76 in 55 top-division tournaments, and 25 top-division championships (read 28 Nov 2026). The year-by-year split comes from the tournament tables on English and Japanese Wikipedia, which agree with each other; the yearly sums are my addition and they match those official totals exactly. A tournament lasts 15 days; wrestlers in the top two divisions fight once a day, lower-division wrestlers fight 7 times. 'Absent' counts fight days missed through injury or suspension. 2002 is split in two rows because the stable changed its name in February 2002.",
  "timeline": [
   {
    "year": "1980",
@@ -873,6 +873,15 @@
    "english": "(same)",
    "why": "The first disqualification of a yokozuna.",
    "url": "https://www.cbsnews.com/news/sumo-hair-puller-shocks-japan"
+  },
+  {
+   "date": "(profile)",
+   "lang": "🇯🇵 Japanese",
+   "source": "Japan Sumo Association (official)",
+   "original": "第68代横綱 朝青龍 明徳",
+   "english": "The 68th yokozuna, Asashoryu Akinori",
+   "why": "The official record: the source for the career numbers on this page.",
+   "url": "https://www.sumo.or.jp/Yokozuna/profile/68/"
   }
  ],
  "roots": [
@@ -3313,12 +3322,8 @@
      "kind": "list",
      "rows": [
       [
-       "Sumo Reference does have a page for him (number 878). On 28 Nov 2026 the whole site answered 'service unavailable', which is why the owner found nothing. Try again another day; it should show every bout of his career.",
+       "Sumo Reference does have a page for him (number 878). On 28 Nov 2026 the whole site answered 'service unavailable' for my tools and for the owner. Try again another day; it should show every bout of his career and settle the head-to-head records.",
        "https://sumodb.sumogames.de/Rikishi.aspx?r=878&l=j"
-      ],
-      [
-       "The sumo association's own profile of the 68th yokozuna (link found on Wikipedia; not opened yet).",
-       "https://www.sumo.or.jp/Yokozuna/profile/68/"
       ],
       [
        "Number, Oct 2010 interview: the owner confirms it needs a login (28 Nov 2026). Still unread.",
@@ -3441,6 +3446,10 @@
       [
        "28 Nov 2026: J-CAST, 4 Feb 2010, 'the reason he could not quit' (pasted by the owner). Only page 1 came through, and it is about a politician; the part about him is on page 2.",
        "http://www.j-cast.com/tv/2010/02/04059483.html"
+      ],
+      [
+       "28 Nov 2026: the Japan Sumo Association's official profile of the 68th yokozuna, opened by my tools through the desktop browser. It confirms the career record, 25 titles, three of each special prize, one gold star, 184 cm and 154 kg, and the month of each promotion.",
+       "https://www.sumo.or.jp/Yokozuna/profile/68/"
       ],
       [
        "28 Nov 2026: the owner judged the other blocked Mongolian sites (isee.mn, xemnel.com) not useful; dropped from the list.",
@@ -3907,7 +3916,7 @@
   ]
  },
  "unverified": [
-  "Every statistic on this page rests on Wikipedia (English and Japanese, which agree, and the sums add up). The owner found no page for him on Sumo Reference (28 Nov 2026), so no independent check exists yet; the sumo association's own records are the next place to look.",
+  "Career totals, title count, special prizes, height, weight and the dates of each promotion are now confirmed on the Japan Sumo Association's official profile. Still resting on Wikipedia alone: the year-by-year and tournament-by-tournament split (the sums match the official totals) and the head-to-head records. Sumo Reference, which would settle those, was down on 28 Nov 2026 for both the owner and my tools.",
   "The retirement payment: the association never published it. The figures come from one source close to the association, quoted by Mainichi.",
   "Whether the name 'ASA Group' is correct for his holding company, and what he personally owns today. The registry shows he left the bank's shareholder list, but not whether he sold, transferred or still controls shares through others.",
   "M. Otgontsetseg's relationship to him, and why she is listed as the bank's ultimate owner and as Royal Plaza's chief executive.",
@@ -3935,7 +3944,6 @@
   "What his Mongolian-language posts say exactly: X's automatic translation is rough and mislabels the language.",
   "The size of SBI's 2022 investment in Royal Plaza and the share it bought: the official release gives neither. The current shareholder list is known only through coki. Whether any dispute exists: not known.",
   "His training routine and diet after retirement: no source describes them. Weights (150, 142, 118.6, 118 kg) are his own posted figures.",
-  "His weight when he retired: the sumo association's profile says 154 kg (per Daily Sports); Wikipedia says about 148 kg in 2010.",
   "My career-earnings total (about 1.2 billion yen) is arithmetic, not a reported figure. The weakest parts are the cash from sponsor envelopes and the rank bonus.",
   "Any fee for the Fanta adverts, TV appearances, the 2010 retirement ceremony or the 2017 Abema special.",
   "His income and wealth today. No dependable figure exists.",

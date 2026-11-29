@@ -15,9 +15,9 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Born | 27 September 1980, Ulaanbaatar, Mongolia (age 46) |
 | Real name | Dolgorsürengiin Dagvadorj (Japanese: ドルゴルスレン・ダグワドルジ). Nickname in Japan: 'Dorji'. |
 | Rank | 68th yokozuna. A yokozuna is the grand champion, the top rank in sumo; it cannot be lost, the wrestler can only retire. |
-| Body | 184 cm, 154 kg at his heaviest as a wrestler (about 118 kg since 2024). Left-handed. |
+| Body | 184 cm and 154 kg in the Japan Sumo Association's official profile (about 118 kg since 2024). Left-handed. |
 | Active | January 1999 to 4 February 2010 (Wakamatsu stable, renamed Takasago stable in February 2002) |
-| Record | 669 wins, 173 losses, 76 absences in 67 tournaments. Top division only: 596 wins, 153 losses, 76 absences. |
+| Record | 669 wins, 173 losses, 76 absences in 67 tournaments. Top division only: 596 wins, 153 losses, 76 absences. Official figures from the Japan Sumo Association. |
 | Titles | 25 top-division championships (Nov 2002 to Jan 2010), five of them with a perfect 15 wins and 0 losses |
 | Gateway to Japan | Meitoku Gijuku High School in Kochi. Its principal and its sumo coach went to Mongolia, watched him win a wrestling selection tournament in 1997 and invited him. |
 | Agent | Sumo has no player agents. A wrestler belongs to a stable and its stablemaster. His stablemaster was Takasago (the former champion-rank wrestler Asashio). A personal manager, Akihiro Ichimiya, is named in 2010 reports. A management office for adverts: not confirmed. See the stablemaster's own page on this site. |
@@ -78,7 +78,7 @@ He defends Mongolian wrestlers loudly and says what he thinks about today's sumo
 | 🇯🇵 | Takasago stable (same stable, new name) | Japan | Japan Sumo Association (sekiwake, ozeki, yokozuna) | Mar 2002 – Jan 2010 | 535 | 25 |
 |  | **Total** |  |  |  | **669** | **25** |
 
-_Source: the tournament tables on English and Japanese Wikipedia, which agree with each other; the yearly sums are my addition and they match the career totals (669 wins, 173 losses, 76 absences, 25 titles). The specialist database Sumo Reference could not be opened by my tools, so these numbers are not yet checked against it. A tournament lasts 15 days; wrestlers in the top two divisions fight once a day, lower-division wrestlers fight 7 times. 'Absent' counts days missed through injury or suspension. 2002 is split in two rows because the stable changed its name in February 2002._
+_Career totals are OFFICIAL: the Japan Sumo Association's own profile of the 68th yokozuna gives 669 wins, 173 losses and 76 absences in 67 tournaments, 596-153-76 in 55 top-division tournaments, and 25 top-division championships (read 28 Nov 2026). The year-by-year split comes from the tournament tables on English and Japanese Wikipedia, which agree with each other; the yearly sums are my addition and they match those official totals exactly. A tournament lasts 15 days; wrestlers in the top two divisions fight once a day, lower-division wrestlers fight 7 times. 'Absent' counts fight days missed through injury or suspension. 2002 is split in two rows because the stable changed its name in February 2002._
 
 ## 🗓️ 3. Year-by-year timeline
 | Year | Age |  | What happened |
@@ -178,6 +178,7 @@ _Source: the tournament tables on English and Japanese Wikipedia, which agree wi
 | 2010-02-06 | 🇺🇸 English | [Quick rise, meteoric fall mark career of troubled yokozuna](https://www.japantimes.co.jp/news/2010/02/06/national/quick-rise-meteoric-fall-mark-career-of-troubled-yokozuna) (The Japan Times) | (same) | Balanced summary written the week he retired. |
 | 2010-02-04 | 🇯🇵 Japanese | [朝青龍、引退を表明](https://www.afpbb.com/articles/-/2690783) (AFPBB News) | Asashoryu announces his retirement | The retirement day itself. |
 | 2003-07-11 | 🇺🇸 English | [Sumo Hair Puller Shocks Japan](https://www.cbsnews.com/news/sumo-hair-puller-shocks-japan) (AP (via CBS News)) | (same) | The first disqualification of a yokozuna. |
+| (profile) | 🇯🇵 Japanese | [第68代横綱 朝青龍 明徳](https://www.sumo.or.jp/Yokozuna/profile/68/) (Japan Sumo Association (official)) | The 68th yokozuna, Asashoryu Akinori | The official record: the source for the career numbers on this page. |
 
 ## 🌱 6. Roots: where he comes from
 - **🏠 A family of fighters in Ulaanbaatar:** Born in the Mongolian capital in 1980. In a 2005 interview he described his father as a former high-ranked Mongolian wrestler and said he himself wanted to be a fighter from a young age. He credited his mother with teaching him to set a goal and keep working until he reached it. ([source](https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14))
@@ -622,8 +623,7 @@ To understand him it helps to understand his country: three million people betwe
 These pages were blocked, behind a paywall, or seen only as a headline. If you open one and paste what you find, I will add it under 'Checked by the owner'.
 
 #### Could not open
-- Sumo Reference does have a page for him (number 878). On 28 Nov 2026 the whole site answered 'service unavailable', which is why the owner found nothing. Try again another day; it should show every bout of his career. ([source](https://sumodb.sumogames.de/Rikishi.aspx?r=878&l=j))
-- The sumo association's own profile of the 68th yokozuna (link found on Wikipedia; not opened yet). ([source](https://www.sumo.or.jp/Yokozuna/profile/68/))
+- Sumo Reference does have a page for him (number 878). On 28 Nov 2026 the whole site answered 'service unavailable' for my tools and for the owner. Try again another day; it should show every bout of his career and settle the head-to-head records. ([source](https://sumodb.sumogames.de/Rikishi.aspx?r=878&l=j))
 - Number, Oct 2010 interview: the owner confirms it needs a login (28 Nov 2026). Still unread. ([source](https://number.bunshun.jp/premier/articles/10314))
 - Number 2022 series, later pages and part 3 (not read): school temper stories and re-evaluation. ([source](https://number.bunshun.jp/articles/-/854676))
 - Number, Feb 2009 (paywall): may describe the January 2009 celebration with raised arms. ([source](https://number.bunshun.jp/articles/-/10420))
@@ -655,6 +655,7 @@ These pages were blocked, behind a paywall, or seen only as a headline. If you o
 - 28 Nov 2026: J-CAST TV Watch, 5 Nov 2013 (archive copy), the party incident in Ulaanbaatar (pasted by the owner). ([source](https://web.archive.org/web/20140423115958/https://www.j-cast.com/tv/2013/11/05188079.html))
 - 28 Nov 2026: J-CAST TV Watch, 4 Oct 2010 (archive copy), the hair-cutting ceremony (pasted by the owner). 10,000 spectators; a reporter listed four possible futures for him: politics, business, fighting, entertainment. ([source](http://www.j-cast.com/tv/2010/10/04077358.html))
 - 28 Nov 2026: J-CAST, 4 Feb 2010, 'the reason he could not quit' (pasted by the owner). Only page 1 came through, and it is about a politician; the part about him is on page 2. ([source](http://www.j-cast.com/tv/2010/02/04059483.html))
+- 28 Nov 2026: the Japan Sumo Association's official profile of the 68th yokozuna, opened by my tools through the desktop browser. It confirms the career record, 25 titles, three of each special prize, one gold star, 184 cm and 154 kg, and the month of each promotion. ([source](https://www.sumo.or.jp/Yokozuna/profile/68/))
 - 28 Nov 2026: the owner judged the other blocked Mongolian sites (isee.mn, xemnel.com) not useful; dropped from the list.
 
 #### Japanese Wikipedia's 128 sources: what I opened myself (28 Nov 2026)
@@ -766,7 +767,7 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - Yahoo! News Japan removes articles within weeks, so this link will stop working.
 
 ## ❓ 12. Not verified / sources disagree
-- Every statistic on this page rests on Wikipedia (English and Japanese, which agree, and the sums add up). The owner found no page for him on Sumo Reference (28 Nov 2026), so no independent check exists yet; the sumo association's own records are the next place to look.
+- Career totals, title count, special prizes, height, weight and the dates of each promotion are now confirmed on the Japan Sumo Association's official profile. Still resting on Wikipedia alone: the year-by-year and tournament-by-tournament split (the sums match the official totals) and the head-to-head records. Sumo Reference, which would settle those, was down on 28 Nov 2026 for both the owner and my tools.
 - The retirement payment: the association never published it. The figures come from one source close to the association, quoted by Mainichi.
 - Whether the name 'ASA Group' is correct for his holding company, and what he personally owns today. The registry shows he left the bank's shareholder list, but not whether he sold, transferred or still controls shares through others.
 - M. Otgontsetseg's relationship to him, and why she is listed as the bank's ultimate owner and as Royal Plaza's chief executive.
@@ -794,7 +795,6 @@ _Read on 2026-11-28. The top 30 of 41 top-level reader comments in 'recommended'
 - What his Mongolian-language posts say exactly: X's automatic translation is rough and mislabels the language.
 - The size of SBI's 2022 investment in Royal Plaza and the share it bought: the official release gives neither. The current shareholder list is known only through coki. Whether any dispute exists: not known.
 - His training routine and diet after retirement: no source describes them. Weights (150, 142, 118.6, 118 kg) are his own posted figures.
-- His weight when he retired: the sumo association's profile says 154 kg (per Daily Sports); Wikipedia says about 148 kg in 2010.
 - My career-earnings total (about 1.2 billion yen) is arithmetic, not a reported figure. The weakest parts are the cash from sponsor envelopes and the rank bonus.
 - Any fee for the Fanta adverts, TV appearances, the 2010 retirement ceremony or the 2017 Abema special.
 - His income and wealth today. No dependable figure exists.
