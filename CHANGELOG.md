@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.33** | 2026-11-28 |  | Asashoryu and Takasago pages updated from Japanese Wikipedia's full article, which the owner read and pasted: family, why he left school, more injuries, eight advertisers, the tax report, incidents in Mongolia, and the break with his stablemaster. | 16 | 78,680 | about 25 minutes (no helpers) |
 | **v0.4.32** | 2026-11-28 |  | Asashoryu page: new chapter on his injuries (46 days lost to injury in 11 years, almost all elbow trouble in 2008). | 16 | 76,090 | about 10 minutes (no helpers) |
 | **v0.4.31** | 2026-11-28 |  | Asashoryu page: new chapter adding up what he earned, about 1.2 billion yen from sumo by my estimate, plus what is and is not known about adverts and income after sumo. | 16 | 75,450 | about 15 minutes (no helpers) |
 | **v0.4.30** | 2026-11-28 |  | Asashoryu page: new chapter on how he has stayed fit and strong since retiring (no alcohol, steady training, about 35 kg lost on purpose, eight wins in one night at 37). | 16 | 74,472 | about 10 minutes (no helpers) |
@@ -70,6 +71,25 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.33 — 2026-11-28
+**Summary:** Asashoryu and Takasago pages updated from Japanese Wikipedia's full article, which the owner read and pasted: family, why he left school, more injuries, eight advertisers, the tax report, incidents in Mongolia, and the break with his stablemaster.  
+**Pages on site:** 16  
+**Words on site:** 78680  
+**Time spent:** about 25 minutes (no helpers)
+
+**What changed**
+- Roots: fourth of five children; why he left school early (an age rule); what he said on joining.
+- Controversies: nine new rows (tax report of July 2007, three "guts poses", slurs and rough practice, a 120 million yen fraud loss, a lawsuit over a missed event, the break with his stablemaster over the ceremony money, the 2012 and 2013 incidents in Mongolia, the association's coldness in 2025). The libel award now shows his own share, 11 million yen.
+- Injuries: five more rows (neck 2001, toe and calf 2003, rib and back 2009, an operation in 2024) and exact diagnoses for the elbows.
+- Money: eight advertisers listed, with the Fanta acting prize; side income sized from the tax report.
+- Personality: five new rows (sensitive and quick to cry, his words on his critic Makiko Uchidate and on his stablemaster, superstitions, tsunami relief).
+- Public roles: wrestling association 2013 to August 2016, Young Global Leader 2007, a 2017 film with Jack Ma.
+- Takasago page: how and why the two broke, and that they were never reconciled.
+- Every row taken from Wikipedia says so; ten items leave the "Not verified" list and six more specific ones replace them.
+
+**Why**
+- The owner pasted the full Japanese Wikipedia article after my tools could not open it.
 
 ## v0.4.32 — 2026-11-28
 **Summary:** Asashoryu page: new chapter on his injuries (46 days lost to injury in 11 years, almost all elbow trouble in 2008).  

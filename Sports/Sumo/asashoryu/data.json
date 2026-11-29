@@ -83,6 +83,10 @@
    "68th yokozuna. A yokozuna is the grand champion, the top rank in sumo; it cannot be lost, the wrestler can only retire."
   ],
   [
+   "Body",
+   "184 cm, 154 kg at his heaviest as a wrestler (about 118 kg since 2024). Left-handed."
+  ],
+  [
    "Active",
    "January 1999 to 4 February 2010 (Wakamatsu stable, renamed Takasago stable in February 2002)"
   ],
@@ -108,7 +112,7 @@
   ],
   [
    "After sumo",
-   "Family business group in Ulaanbaatar (bank, brokerage, property, mining, the former state circus building). He is not among the six shareholders in the bank's 2024 annual report. Also: head of Mongolia's freestyle wrestling federation (by 2013); special envoy of Mongolia's president for Japan (2017); producer of a fighting event in Ulaanbaatar (2017)."
+   "Family business group in Ulaanbaatar (bank, brokerage, property, mining, the former state circus building). He is not among the six shareholders in the bank's 2024 annual report. Also: head of Mongolia's wrestling association (2013 to August 2016); special envoy of Mongolia's president for Japan (2017); producer of a fighting event in Ulaanbaatar (2017)."
   ],
   [
    "Social media",
@@ -454,6 +458,13 @@
    "event": "Retirement ceremony (the cutting of the topknot) at the Kokugikan arena in Tokyo."
   },
   {
+   "year": "May 2011",
+   "age": 30,
+   "flag": "🇯🇵",
+   "tag": "life",
+   "event": "Visits a shelter in Minamisanriku, Miyagi, after the tsunami: hands out 450 T-shirts and towels and serves hot food to about 1,000 people himself."
+  },
+  {
    "year": "Dec 2010",
    "age": 30,
    "flag": "🇯🇵",
@@ -472,7 +483,14 @@
    "age": 33,
    "flag": "🇲🇳",
    "tag": "life",
-   "event": "Joins Mongolia's Democratic Party (May, per Wikipedia). By October he is president of the Mongolian Freestyle Wrestling Federation."
+   "event": "Joins Mongolia's Democratic Party (May, per Wikipedia) and becomes president of the Mongolian wrestling association, where he had been honorary president. In October a fight at a party in Ulaanbaatar makes the news; police call it an ordinary quarrel. Around this time he stops drinking."
+  },
+  {
+   "year": "Aug 2016",
+   "age": 35,
+   "flag": "🇲🇳",
+   "tag": "life",
+   "event": "Announces he is stepping down from the wrestling association after Mongolia wins no wrestling medal at the Rio Olympics."
   },
   {
    "year": "Aug 2017",
@@ -480,6 +498,13 @@
    "flag": "🇲🇳",
    "tag": "life",
    "event": "President Battulga names him a special envoy for cooperation with Japan."
+  },
+  {
+   "year": "Nov 2017",
+   "age": 37,
+   "flag": "🇲🇳",
+   "tag": "life",
+   "event": "Appears in the short Chinese martial-arts film 'Gong Shou Dao' alongside Alibaba founder Jack Ma, Jet Li and Donnie Yen."
   },
   {
    "year": "31 Dec 2017",
@@ -866,8 +891,8 @@
   {
    "emoji": "🤼",
    "title": "Brothers who also made their names",
-   "text": "Sumiyabazar wrestled at two Olympics, then went into politics (member of parliament, mining minister, Mayor of Ulaanbaatar 2020 to 2023). Serjbüdee wrestled in Japan as the pro wrestler 'Blue Wolf'. Sources disagree on whether there were three or four brothers.",
-   "url": "https://en.wikipedia.org/wiki/Dolgors%C3%BCrengiin_Sumyaabazar"
+   "text": "He is the fourth of five children: three older brothers and a younger sister. Sumiyabazar wrestled at two Olympics, then went into politics (member of parliament, mining minister, Mayor of Ulaanbaatar 2020 to 2023). Serjbüdee wrestled in Japan as the pro wrestler 'Blue Wolf'. A former attendant says wanting to get out from under three older brothers was what drove him.",
+   "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
   },
   {
    "emoji": "✈️",
@@ -880,6 +905,12 @@
    "title": "Raw fish, five bowls of rice and one phone call a week",
    "text": "No teacher spoke Mongolian. Raw fish was hard to eat. The club rule was five bowls of rice at dinner. He could phone home once a week, and a 1,000-yen card lasted about two minutes, so he wrote a letter every week. Each morning he faced north toward Mongolia before breakfast.",
    "url": "https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14"
+  },
+  {
+   "emoji": "🎒",
+   "title": "Why he left school early, and how bad the start was",
+   "text": "When the plane that brought him took off again he felt he wanted to go home at once. At first he lost even to a first-year junior-high boy. He left before graduating because of an age rule: he would have turned 19 in his final year and could no longer enter high-school tournaments, so he had to decide his future. His coach told the stablemaster he was a boy who simply never stopped training. The stablemaster said later he had wanted a lively kid to pull the stable along, and this one, though small, wore his fighting spirit openly. On joining he said his goals were Kyokushuzan and Chiyotaikai and that he wanted to make his father and mother happy. (Japanese Wikipedia, read in full by the owner)",
+   "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
   },
   {
    "emoji": "📝",
@@ -902,7 +933,7 @@
   {
    "emoji": "🐉",
    "title": "The name",
-   "text": "'Akinori' (明徳) is another way to read the name of his school, Meitoku. One account links 'shoryu' (blue dragon) to Seiryuji, a temple near the school. Sources differ on whether the principal or the stablemaster chose the name.",
+   "text": "'Akinori' (明徳) is another way to read the name of his school, Meitoku. 'Shoryu' (blue dragon) comes from Seiryuji, a temple in Tosa city, Kochi, that looked after him as a schoolboy. Sources differ on whether the principal or the stablemaster chose the name.",
    "url": "https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14"
   },
   {
@@ -929,9 +960,9 @@
    "url": "https://number.bunshun.jp/articles/-/865333"
   },
   {
-   "date": "2002 or 2003",
-   "event": "Marries a Mongolian woman he had known since his teens (the two Wikipedia editions give different years; a Tokyo reception was held in 2004).",
-   "url": "https://en.wikipedia.org/wiki/Asash%C5%8Dry%C5%AB_Akinori"
+   "date": "2003",
+   "event": "Marries a Mongolian woman; a daughter is born the same year (Japanese Wikipedia; the English edition says 2002).",
+   "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
   },
   {
    "date": "2003-09",
@@ -954,9 +985,19 @@
    "url": "https://en.wikipedia.org/wiki/Asash%C5%8Dry%C5%AB_Akinori"
   },
   {
+   "date": "2009-04",
+   "event": "Obtains permanent residency in Japan but does not take Japanese citizenship, which a wrestler needs to stay in sumo as an elder.",
+   "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+  },
+  {
    "date": "2017-08-03",
    "event": "Named special envoy of Mongolia's president for cooperation with Japan.",
    "url": "https://ikon.mn/n/12nz"
+  },
+  {
+   "date": "2020-07-16",
+   "event": "Announces on his own Twitter account that he is marrying again.",
+   "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
   },
   {
    "date": "2025-01",
@@ -965,7 +1006,7 @@
   }
  ],
  "controversies": {
-  "intro": "There is a lot here, and it is the reason his career ended early. Each row says what his part was and how it ended. Words like 'alleged' and 'reported' are used on purpose. A tax report and death threats were searched for on 28 Nov 2026 and not confirmed at a reliable source, so they are in 'Not verified' or left out. Searches for assault allegations or disputes with journalists in Mongolia after retirement found nothing (thin search, not an all-clear).",
+  "intro": "There is a lot here, and it is the reason his career ended early. Each row says what his part was and how it ended. Words like 'alleged' and 'reported' are used on purpose. Several rows added on 28 Nov 2026 come from Japanese Wikipedia, which the owner read in full; it cites Japanese newspapers that I have not opened one by one, so those rows say so.",
   "items": [
    {
     "date": "Jul 2003",
@@ -996,16 +1037,32 @@
     "kind": "🔵 Was the target",
     "title": "Match-fixing allegations by a weekly magazine",
     "what": "Shukan Gendai wrote that he bought wins for about 800,000 yen a bout. He denied it in a Tokyo court on 3 Oct 2008, described as the first courtroom testimony by a yokozuna.",
-    "outcome": "On 26 Mar 2009 the Tokyo District Court ordered the magazine's side to pay 42.9 million yen in total and called the reporting extremely sloppy. Appeal result: not confirmed by me.",
+    "outcome": "On 26 Mar 2009 the Tokyo District Court ordered the magazine's side to pay 42.9 million yen in total and called the reporting extremely sloppy; his own share was 11 million yen (Japanese Wikipedia, read in full by the owner). Appeal result: not confirmed by me.",
     "url": "https://www.j-cast.com/2009/04/01038671.html?p=all"
    },
    {
     "date": "Jul–Nov 2007",
     "kind": "🟠 Criticised and punished",
     "title": "The football match",
-    "what": "Withdrew from the summer regional tour with injuries, then was shown on TV playing in a charity football match in Mongolia with Hidetoshi Nakata.",
+    "what": "Withdrew from the summer regional tour with injuries, then was shown on TV playing in a charity football match in Mongolia with Hidetoshi Nakata. The elder who announced the punishment said the doctor's certificate ruled out faking and that the fault was careless behaviour that invited misunderstanding. Mongolia's embassy in Tokyo apologised to the association on 31 July, saying the match was a charity event of the Mongolian state and that it had pressed for his attendance through Japan's foreign ministry; people protested the punishment outside Japan's embassy in Ulaanbaatar. (Japanese Wikipedia, read in full by the owner)",
     "outcome": "1 Aug 2007: suspended for two tournaments (a first for a yokozuna), 30% pay cut for four months for him and his stablemaster, confined to home. Doctors appointed by the association diagnosed a stress-related condition; he was allowed to go to Mongolia, returned on 30 Nov, apologised, and fought again in Jan 2008.",
     "url": "https://japantimes.co.jp/sports/2007/08/02/sumo/asashoryu-suspended-from-next-two-grand-tournaments"
+   },
+   {
+    "date": "Jul 2007",
+    "kind": "🟠 Reported",
+    "title": "Tax: about 100 million yen not declared",
+    "what": "On 27 July 2007, in the middle of the football-match storm, the Nikkei and others reported that the Tokyo tax office had found about 100 million yen of income (TV and advert fees among it) left off his returns for the three years to 2005. (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "Back tax and penalty of about 30 million yen. 'Not declared' (申告漏れ) is the milder finding in Japan, not deliberate hiding. The newspaper article itself was not opened.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
+    "date": "Mar 2008 – Sep 2009",
+    "kind": "🟠 Criticised",
+    "title": "Three 'guts poses'",
+    "what": "Raised his arms in triumph on the ring after beating Hakuho for titles in March 2008, January 2009 and September 2009. In sumo the winner is expected to show no emotion. (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "Warned after the first; a strict warning through his stablemaster after the second; he apologised after the third. On 31 Dec 2017 he did it again, on purpose, after his last bout on TV.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
    },
    {
     "date": "Jan 2009",
@@ -1020,14 +1077,14 @@
     "kind": "🔴 Alleged offender",
     "title": "Alleged assault in Tokyo and retirement",
     "what": "About 4 a.m. during the January tournament he allegedly struck a man after drinking in the Nishi-Azabu district; the man reportedly suffered a broken nose. The first story was that he had hit his own manager; a weekly then reported the man was someone else. A settlement was reported on 31 Jan.",
-    "outcome": "Called before the board on 4 Feb and retired the same day, saying only he could take responsibility. In March he denied any violence at a press conference in Mongolia.",
+    "outcome": "Called before the board on 4 Feb and retired the same day, saying only he could take responsibility. In March he denied any violence at a press conference in Mongolia. The Yokozuna Deliberation Council delivered a written recommendation to retire, the first ever addressed to a yokozuna. Japanese Wikipedia, citing later newspaper reports, adds that the injured man was not an ordinary member of the public but a leader of a street gang, and that he was arrested in 2011 over a different assault.",
     "url": "https://www.afpbb.com/articles/-/2690783"
    },
    {
     "date": "Jul – Dec 2010",
     "kind": "🔴 Alleged offender",
     "title": "Police and prosecutors",
-    "what": "Tokyo police sent papers to prosecutors on suspicion of injury on 12 Jul 2010 without asking for an indictment, according to Daily Sports.",
+    "what": "Tokyo police sent papers to prosecutors on suspicion of injury in July 2010 (9 July per Japanese Wikipedia; reported on 12 July) without asking for an indictment, according to Daily Sports.",
     "outcome": "9 Dec 2010: prosecution suspended (起訴猶予), which means no trial. Detail of the decision not read by me beyond the timeline heading.",
     "url": "https://www.daily.co.jp/general/matome/2017/11/14/m_0000333.shtml?pg=3"
    },
@@ -1075,7 +1132,7 @@
     "date": "2003 onward",
     "kind": "🔵 Was the target",
     "title": "Told to go home",
-    "what": "After the 2003 hair-pull some fans told him to go back to Mongolia (Wikipedia, citing The Guardian). In 2010 Mongolian officials and press accused the association of pushing him out.",
+    "what": "After the 2003 hair-pull some fans told him to go back to Mongolia (Wikipedia, citing The Guardian). In 2010 Mongolian officials and press accused the association of pushing him out. In January 2009 someone posted a threat to kill him on an internet message board; the poster turned himself in and was arrested. Told about it afterwards, he laughed it off. (Japanese Wikipedia, read in full by the owner)",
     "outcome": "He stayed and won 22 more titles after 2003.",
     "url": "https://en.wikipedia.org/wiki/Asash%C5%8Dry%C5%AB_Akinori"
    },
@@ -1102,6 +1159,62 @@
     "what": "Tokyo Sports reports he skipped Hoshoryu's ozeki party (Feb 2024) and his yokozuna party (22 Jun 2025, about 1,100 guests), and quotes the nephew's stablemaster as saying the two had become a bit distant.",
     "outcome": "They spoke by phone at the promotion in January 2025 and he attended the shrine ceremony. Whether they have made up since: not confirmed.",
     "url": "https://www.tokyo-sports.co.jp/articles/-/352070"
+   },
+   {
+    "date": "2003 – 2014",
+    "kind": "🟠 Criticised",
+    "title": "Insults, slurs and rough practice",
+    "what": "A weekly reported in 2003 that he abused a Korean reporter with ethnic slurs over a story about his child's birth; in 2014 he used a slur about Koreans on Twitter over a boxing decision. In practice he hurt Takamisakari's shoulder with a throw (2003) and injured Toyonoshima (2007), and a stablemaster called the second 'practice full of malice'. He also swore at a photographer (2008) and a TV commentator (2009). (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "Stables refused visiting practice for a time. No formal punishment found.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
+    "date": "Oct 2009",
+    "kind": "🔵 Was the target",
+    "title": "Lost 120 million yen to a fraud",
+    "what": "A weekly magazine reported he had been tricked out of 120 million yen in a so-called 'M-fund' swindle, a classic Japanese confidence trick about secret funds. (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "Outcome not found.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
+    "date": "2009 – 2012",
+    "kind": "🟠 Sued",
+    "title": "The event he did not attend",
+    "what": "An event company sued him and a go-between over a pachinko-parlour appearance in August 2009 that he said he had never been told about; another stablemaster went to apologise to the parlours. (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "Nov 2011: first ruling, about 9.5 million yen against him and the go-between. He appealed; all sides settled in July 2012.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
+    "date": "Oct 2010 onward",
+    "kind": "🔵 Family of sumo",
+    "title": "Break with his stablemaster over the ceremony money",
+    "what": "After the retirement ceremony he and Takasago fell out completely over its takings. He was barred from the stable until Takasago retired in 2020 and was not allowed at his friend Asasekiryu's hair-cutting ceremony. (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "He walked back into the stable on 26 Nov 2021, after 11 years. At the stablemaster's farewell gathering in Feb 2024 he stayed about 30 minutes, not as an invited guest, and said he had tried many times to see him but never could.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
+    "date": "Aug 2012",
+    "kind": "🔴 Reported offender",
+    "title": "Struck the head of Mongolian state TV",
+    "what": "Reported to have hit the director of Mongolian national television in public at a village festival, after the director refused, during an election period, to put his brother Sumiyabazar on air. Arrested and held for two days; his brother signed for his release. (Japanese Wikipedia gives the year unclearly; its source is a Nikkan Sports report of 31 Aug 2012.)",
+    "outcome": "A civil suit by the director is mentioned; result not found.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
+    "date": "31 Oct 2013",
+    "kind": "🟠 Disputed",
+    "title": "Fight at a party in Ulaanbaatar",
+    "what": "Mongolian papers first wrote that he had stabbed a man at a Halloween party and fled the country. Other reports said he hit a man during a drunken argument and was cut on the face with a salad knife. (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "Police said it was an ordinary quarrel, that both sides had talked it over, that he had not fled and that no arrest was likely. This is the kind of 'trouble at drinking parties in Mongolia' after which he gave up alcohol.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
+    "date": "Jan 2025",
+    "kind": "🟠 Shut out",
+    "title": "Still unwelcome at the association",
+    "what": "When his nephew became yokozuna, a Japanese tabloid site reported that the association did not want him seated with the family at the shrine ceremony. (Japanese Wikipedia, read in full by the owner)",
+    "outcome": "He attended. Relations with the association remain cold.",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
    }
   ]
  },
@@ -1424,18 +1537,18 @@
       },
       {
        "cells": [
-        "Sep 2001",
+        "May and Sep 2001",
         "Musashimaru",
-        "Beat the yokozuna while ranked maegashira.",
-        "His only 'gold star'."
+        "In May, on the first day, with his parents invited from Mongolia and watching, he threw the yokozuna. At his retirement he named this the happiest moment of his career. In September he beat him again while ranked maegashira.",
+        "The September win is his only 'gold star'."
        ],
-       "url": "https://en.wikipedia.org/wiki/Asash%C5%8Dry%C5%AB_Akinori"
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       },
       {
        "cells": [
         "Sep 2002",
         "Takanohana",
-        "Lost by overarm throw.",
+        "Lost by overarm throw in a fierce bout, shouted in frustration on his way out and said afterwards he should have kicked the champion's injured leg.",
         "He never beat Takanohana in an official bout."
        ],
        "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
@@ -1537,6 +1650,14 @@
         "Hakuho",
         "12–13",
         "Playoffs: 3 wins, 1 loss."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Hakuho, when both were yokozuna",
+        "4–8",
+        ""
        ],
        "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       },
@@ -1744,16 +1865,24 @@
       {
        "cells": [
         "Adverts while active",
-        "Coca-Cola Japan's Fanta: he played the schoolboy character 'Fan-taro' in a series of TV adverts, with new ones on air in June 2009. No fee was ever reported.",
-        "✅ advert confirmed (J-CAST); fee unknown"
+        "More than one. Japanese Wikipedia lists eight advertisers: Japan Post, Procter & Gamble (Bold detergent), Fujitsu (laptops), Asahi (Wonda canned coffee), Suntory (Gatorade), the gift company Shaddy, NTT Docomo, and Coca-Cola's Fanta, whose 'Fan-taro' series won him an acting prize at Japan's main advertising awards in 2009. No fee was ever reported for any of them.",
+        "✅ Fanta confirmed (J-CAST); the rest from Japanese Wikipedia; fees unknown"
        ],
        "url": "https://www.j-cast.com/trend/2009/05/28042045.html"
       },
       {
        "cells": [
         "TV fees while active",
-        "Guest spots on variety and business shows. No fees reported. Japanese Wikipedia says the tax office found about 100 million yen of undeclared TV and advert income for 2003 to 2005, which would suggest that scale of side income; I could not find the newspaper article.",
-        "⚪ unverified"
+        "Guest spots on variety, travel and business shows. The only number is indirect: on 27 July 2007 the Nikkei and others reported that the tax office found about 100 million yen of TV and advert fees and other income undeclared over the three years to 2005, with about 30 million yen in back tax. So his side income was at least tens of millions of yen a year.",
+        "🟡 reported (via Japanese Wikipedia; newspaper not opened)"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Money lost",
+        "A weekly reported in Oct 2009 that a fraud cost him 120 million yen; a lawsuit over a missed event cost up to 9.5 million yen before it was settled in 2012; the libel suit against a magazine brought him 11 million yen.",
+        "🟡 reported (via Japanese Wikipedia)"
        ],
        "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       },
@@ -1997,6 +2126,14 @@
      "rows": [
       {
        "cells": [
+        "2007",
+        "Young Global Leader",
+        "Named by the World Economic Forum while still wrestling. (Japanese Wikipedia, read in full by the owner)"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
         "2009",
         "Hero of Labour of Mongolia",
         "Awarded while still wrestling."
@@ -2013,17 +2150,17 @@
       },
       {
        "cells": [
-        "By Oct 2013",
-        "President, Mongolian Freestyle Wrestling Federation",
-        "Japan's wrestling federation announced a commendation for him. Start and end years not confirmed (Wikipedia says 2013 to 2016)."
+        "2013 – Aug 2016",
+        "President, Mongolian wrestling association",
+        "Honorary president before 2013. In Sep 2014 he stood for the board of wrestling's world body and lost. He announced his resignation on 22 Aug 2016 after Mongolia won no wrestling medal at Rio. (Japanese Wikipedia, read in full by the owner)"
        ],
-       "url": "https://news.mn/en/?p=159202"
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       },
       {
        "cells": [
         "Aug 2016",
         "Rio Olympics coaches' protest",
-        "Two Mongolian coaches stripped in protest and the federation was fined. The report does not mention him; whether he was still president: not confirmed."
+        "Two Mongolian coaches stripped in protest at a decision and the federation was fined. He was still president; he resigned the next day."
        ],
        "url": "https://www.taipeitimes.com/News/sport/archives/2016/09/23/2003655751"
       },
@@ -2042,6 +2179,14 @@
         "Backs the Olympic team, scholarships and English books for schools (Forbes 2012)."
        ],
        "url": "https://www.forbes.com/sites/forbesasia/2012/10/24/an-ex-sumo-wrestler-returns-to-mongolia/"
+      },
+      {
+       "cells": [
+        "Nov 2017",
+        "Film actor",
+        "A part in the Chinese short film 'Gong Shou Dao' with Jack Ma, Jet Li and Donnie Yen. (Japanese Wikipedia, read in full by the owner)"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       }
      ]
     },
@@ -2208,6 +2353,24 @@
         "✅ official report"
        ],
        "url": "https://www.nibank.mn/rpt/2024.pdf"
+      },
+      {
+       "cells": [
+        "Jack Ma",
+        "Founder of Alibaba (China)",
+        "They appeared together in the 2017 film 'Gong Shou Dao'. Any business tie: not known.",
+        "🟡 Japanese Wikipedia"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Yoshiro Mori and Sükhbaataryn Batbold",
+        "Former prime minister of Japan; then prime minister of Mongolia",
+        "Both cut his topknot at the 2010 retirement ceremony, among about 380 guests.",
+        "🟡 Japanese Wikipedia"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       }
      ]
     },
@@ -2303,6 +2466,46 @@
       },
       {
        "cells": [
+        "Sensitive under the armour",
+        "In his 2008 book his stablemaster wrote that he cannot keep feelings inside, that when he falls he falls hard, that he is in truth delicate and pure, and that he cries often. After clinching his record seventh straight title he wept loudly in the corridor and said he had not known where he was. An attendant says he cried in front of them because he was trying his hardest and was not understood.",
+        "Stablemaster's book and attendants, via Japanese Wikipedia"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Holds less of a grudge than you would expect",
+        "His fiercest critic was the writer Makiko Uchidate of the Yokozuna Deliberation Council. In 2014 he said, smiling, that her harshness had made him stronger. When she died in December 2025 he called her the strongest of people and said he felt no dislike.",
+        "His own words to Japanese media, via Japanese Wikipedia"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "On his stablemaster, in his own words",
+        "In 2020 he said he had been a badly behaved child to his master and that it was 99.99 percent his own fault, but not 100, and that he wanted to tell him to his face that he was the one who had made his biggest dream come true.",
+        "Sports Hochi, Nov 2020, via Japanese Wikipedia"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Superstitious and devout",
+        "He never skipped the bow to the gods, win or lose. If a black cat crossed the road he made the driver turn round. Seeing a shooting star he would say it was someone else's star.",
+        "A former attendant, via Japanese Wikipedia"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Charity without cameras in mind",
+        "Two months after the 2011 tsunami he went to a shelter in Minamisanriku, handed out clothes and towels and served food to about 1,000 people himself.",
+        "Japanese Wikipedia"
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
         "Competitive and emotional",
         "His stablemaster called him the pupil who gave him the most trouble: fiercely competitive and ruled by feeling, but devoted to training.",
         "Takasago, via Japanese Wikipedia"
@@ -2392,6 +2595,24 @@
      "rows": [
       {
        "cells": [
+        "Jul 2001",
+        "Hurt his neck in practice before the tournament.",
+        "0",
+        "Lost his first three bouts and finished with 7 wins and 8 losses, his only losing record in the top two divisions."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Jan 2003",
+        "Dislocated the fourth toe of his left foot and strained a calf muscle in a loss on day 9.",
+        "0",
+        "Kept fighting, won the title with 14 wins and was promoted to yokozuna."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
         "Jul 2003",
         "Bruised neck. He pulled out from day 10 of the tournament in which he had been disqualified for the hair pull.",
         "5",
@@ -2402,11 +2623,11 @@
       {
        "cells": [
         "May 2006",
-        "Right elbow. Pulled out after three days (1 win, 2 losses).",
+        "Right elbow: damaged the ligament on the inside of the joint in a loss to Wakanosato on day 2. Out from day 3 (1 win, 2 losses).",
         "12",
         "Warned by the chairman for turning up in the dressing room during his absence to collect signatures for a Mongolia tour. Won the next three tournaments."
        ],
-       "url": "http://asasyoryu.yoihanashi.net/2007/08/post_7.html"
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       },
       {
        "cells": [
@@ -2420,7 +2641,7 @@
       {
        "cells": [
         "Jul 2008",
-        "Left elbow again, hurt when he was pushed down on day 5; he had also had a sore right ankle and little practice beforehand. Pulled out from day 6 (3 wins, 3 losses).",
+        "The same ligament in the left elbow, hurt when he was pushed down by Tochinonada on day 5; he had also had a sore right ankle and little practice beforehand. Out from day 6 (3 wins, 3 losses).",
         "9",
         "His first mid-tournament withdrawal since May 2006."
        ],
@@ -2429,11 +2650,11 @@
       {
        "cells": [
         "Sep 2008",
-        "Still not right: four losses by day 9, and the chairman advised him to stop. Pulled out (5 wins, 5 losses).",
+        "Left elbow again: four losses by day 9, and the chairman advised him to stop. Out from day 10 (5 wins, 5 losses).",
         "5",
         "Talk of retirement begins."
        ],
-       "url": "http://asasyoryu.yoihanashi.net/2007/08/post_7.html"
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       },
       {
        "cells": [
@@ -2452,6 +2673,33 @@
         "Won the title in a playoff."
        ],
        "url": "https://number.bunshun.jp/articles/-/10420"
+      },
+      {
+       "cells": [
+        "Mar 2009",
+        "Broken rib, from a loss to Harumafuji on day 10; found only after the tournament.",
+        "0",
+        "Lost four of his last six bouts and finished with 11 wins."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "May 2009",
+        "Hurt his lower back in a loss to Harumafuji on day 14.",
+        "0",
+        "Fought the last day and finished with 12 wins."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
+        "Apr 2024 (after sumo)",
+        "He was admitted to a Tokyo hospital and posted two weeks later that an operation had gone well. He did not say what the illness was, so nothing more is recorded here.",
+        "–",
+        "A month earlier he had told fans he was not ill; see the fitness chapter."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       }
      ]
     },
@@ -2462,6 +2710,10 @@
       [
        "One weak point: both elbows. That fits his style, which relied on grabbing the belt fast and throwing, and it is where the load goes.",
        ""
+      ],
+      [
+       "He often fought hurt. The toe, the rib and the back cost him no days at all, and he won a title on the dislocated toe.",
+       "https://ja.wikipedia.org/wiki/朝青龍明徳"
       ],
       [
        "His lightness protected him. Heavy wrestlers ruin their knees; no serious knee injury was found for him.",
@@ -2499,6 +2751,14 @@
      "rows": [
       {
        "cells": [
+        "As a wrestler",
+        "Unusually for his time he trained with weights in a gym. A sports paper reported in 2007 that he could curl a 52.5 kg dumbbell with one arm.",
+        "The strength was built deliberately, not only in the ring, which is why it lasted."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      },
+      {
+       "cells": [
         "Feb 2010",
         "Retires at 29. His official weight as a wrestler was 154 kg.",
         "Most yokozuna retire in their thirties with worn-out bodies. He left young and uninjured enough to keep training."
@@ -2528,6 +2788,14 @@
         "He built himself back up for one night, which means months of real training at 37."
        ],
        "url": "https://times.abema.tv/articles/-/3465891"
+      },
+      {
+       "cells": [
+        "Dec 2017",
+        "Before the special he is said to have gone to a stable and practised against Kaisei, then a top-division wrestler, winning 10 bouts of 14. Japanese Wikipedia itself calls this a story that is told.",
+        "If true, at 37 he was still a match for an active top-division man."
+       ],
+       "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
       },
       {
        "cells": [
@@ -2939,6 +3207,10 @@
      "kind": "list",
      "rows": [
       [
+       "Sumo Reference: Japanese Wikipedia's links section lists a page for him there ('朝青龍 明徳 - 相撲レファレンス'). If you click that link at the bottom of the Wikipedia page, it should open his full record.",
+       "https://ja.wikipedia.org/wiki/朝青龍明徳"
+      ],
+      [
        "Number, Oct 2010 interview: the owner confirms it needs a login (28 Nov 2026). Still unread.",
        "https://number.bunshun.jp/premier/articles/10314"
       ],
@@ -3027,6 +3299,10 @@
       [
        "28 Nov 2026: SBI Holdings' release of 17 May 2022 on Royal Plaza (read in full by the owner). Royal Plaza LLC, founded February 2007; chief executive M. Otgontsetseg; bought the former state circus theatre; 'ASA Circus' events, offices and restaurants; investor SBI Ventures Asset Pte. Ltd. of Singapore; no amount, no share, no mention of Asashoryu.",
        "https://www.sbigroup.co.jp/news/2022/05.html"
+      ],
+      [
+       "28 Nov 2026: Japanese Wikipedia's page on him (read in full and pasted by the owner). Used for: family (fourth of five children), why he left school, the three 'guts poses', the tax report, injuries match by match, his eight advertisers, incidents in Mongolia in 2012 and 2013, his wrestling-association years, the break with his stablemaster, and many records. Wikipedia is a summary of newspapers, not a first-hand source, so each such row on this page says where it comes from. Its links section shows that a Sumo Reference page for him does exist.",
+       "https://ja.wikipedia.org/wiki/朝青龍明徳"
       ],
       [
        "28 Nov 2026: the owner judged the other blocked Mongolian sites (isee.mn, xemnel.com) not useful; dropped from the list.",
@@ -3289,6 +3565,12 @@
     "url": "https://www.j-cast.com/trend/2009/05/28042045.html"
    },
    {
+    "what": "Seven other advertisers: Japan Post, P&G Bold, Fujitsu laptops, Asahi Wonda coffee, Suntory Gatorade, Shaddy gifts, NTT Docomo",
+    "when": "2000s (years not given)",
+    "status": "Listed on Japanese Wikipedia (read in full by the owner). Fees not public",
+    "url": "https://ja.wikipedia.org/wiki/朝青龍明徳"
+   },
+   {
     "what": "TV appearances: NHK's New Year's Eve song show as a judge (2002), variety and business shows",
     "when": "2002–2010",
     "status": "Japanese Wikipedia only. Fees not public",
@@ -3467,20 +3749,11 @@
   "Whether he and Hoshoryu have reconciled since mid-2025.",
   "Whether he is still not drinking (the report is from 2019).",
   "No Mongolian news report on the SBI row was found in two searches on 28 Nov 2026.",
-  "The January 2009 celebration with raised fists after the playoff win (the 'guts pose') and any official warning for it. Widely remembered, but no page I opened describes it.",
-  "The final result of the libel suit against the magazine's publisher after the March 2009 ruling, and his personal share of the award (Japanese Wikipedia says 11 million yen; the 42.9 million yen figure is the total).",
   "The exact wording and reasoning of the prosecutors' December 2010 decision (seen as a timeline heading: prosecution suspended).",
-  "The reported tax under-declaration of about 100 million yen for 2003 to 2005 (Japanese Wikipedia citing the Nikkei; the article was not found).",
   "The occupation of the man injured in January 2010 (sources differ) and the settlement amount (never reported).",
-  "His father's exact name and Mongolian wrestling title, the number of brothers (three or four), and whether he is the youngest.",
-  "His age on arrival in Japan (16 or 17; the month in 1997 is unknown), who paid for the scholarship, and why he left school before graduating.",
   "Who chose his ring name: the school principal (his own account) or the stablemaster (Wikipedia).",
-  "Marriage year (2002 or 2003).",
   "Dates of his promotion announcements to ozeki and yokozuna (commonly given as 24 Jul 2002 and 29 Jan 2003; not sourced here).",
-  "Which tournaments his six special prizes came from, and all head-to-head figures (one machine-read source).",
-  "The 21-tournament 'sole yokozuna' span (Jan 2004 to May 2007) is my own count.",
   "The exact official salary figures for his era, his rank-bonus total, his yearly envelope totals and his career earnings: not found.",
-  "Start and end years as wrestling federation president, Olympic results under him, and his role (if any) in the 2016 Rio coaches' protest.",
   "Whether his 2017 special-envoy post was renewed after its one-year term.",
   "Any management office in Japan, his manager after 2010, and the names of lawyers who acted for him.",
   "The patrons and supporters' chair named on Japanese Wikipedia, and the 2009 Fanta advert.",
@@ -3499,7 +3772,13 @@
   "Any fee for the Fanta adverts, TV appearances, the 2010 retirement ceremony or the 2017 Abema special.",
   "His income and wealth today. No dependable figure exists.",
   "Injury details come from Japanese Wikipedia, Jiji and a 2007 list of his troubles; no medical record is public. Whether any elbow was ever operated on: not found (his doctor said in 2007 that surgery was not expected).",
-  "The count of about 840 professional bouts is wins plus losses (669 + 173) from the same tables."
+  "The count of about 840 professional bouts is wins plus losses (669 + 173) from the same tables.",
+  "Many details added on 28 Nov 2026 rest on Japanese Wikipedia, which cites newspapers I have not opened: the guts-pose warnings, the tax report, the fraud loss, the 2012 and 2013 incidents in Mongolia, the eight advertisers, and the injury details.",
+  "The year he was reported to have struck the head of Mongolian state TV (Wikipedia's wording suggests 2011; its source is dated 31 Aug 2012), and how the civil suit ended.",
+  "The appeal result of the libel suit (his share at the first court was 11 million yen).",
+  "His father's exact name and Mongolian wrestling title; his exact age on arrival in Japan (16 or 17).",
+  "The practice session against Kaisei before the 2017 special: Wikipedia itself calls it a story.",
+  "What the April 2024 operation was for (he did not say; not pursued)."
  ],
  "videos": {
   "intro": "No direct video link could be confirmed: the helper's searches returned no official YouTube, NHK or sumo association video address. These three pages are the best substitutes; searching YouTube for 朝青龍 on the Japan Sumo Association's and ABEMA's official channels is the next step.",

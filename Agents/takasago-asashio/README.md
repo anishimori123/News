@@ -60,6 +60,7 @@ In place of an agent's client list. A wrestler is listed when a source names him
 
 ## 🚪 4. How he found Asashoryu
 - The door was a friendship. The sumo coach of Meitoku Gijuku High School, Toshiyuki Hamamura, had been his classmate at Kindai University, and recommended the boy as someone who never stopped training. ([source](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)))
+- Why the timing: the boy would have turned 19 in his last school year and an age rule barred him from high-school tournaments, so he needed somewhere to go. The stablemaster said later that he had wanted a lively kid to pull the stable along and that this one, though small, was exactly that. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
 - He saw the talent himself and invited him before graduation, in December 1998. ([source](https://number.bunshun.jp/articles/-/865333))
 - Asashoryu told him on joining that he wanted to rise fast and become yokozuna. ([source](https://school.js88.com/scl_h/onepoint-advice/sport?item=19&athlete=14))
 - A patron of the stable bet the newcomer a diamond that he could not do it in five years. He did it in four. ([source](https://number.bunshun.jp/articles/-/833504))
@@ -78,8 +79,15 @@ In place of an agent's client list. A wrestler is listed when a source names him
 - He also said his pupil had done so much that he could not be protected, and that it was his own doing. ([source](https://www.daily.co.jp/general/2020/11/04/0013838309.shtml))
 - He always praised the training: he called him the pupil who gave him the most trouble, fiercely competitive and emotional, but devoted to practice. ([source](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)))
 - A friend of 40 years remembered him as easy-going and generous; the magazine wrote that he was pushed around by a wild pupil but hard to dislike. ([source](https://bunshun.jp/denshiban/articles/b7301))
+- His own rule of thumb: some wrestlers grow when scolded and some are ruined by it, and Asashoryu was the second kind. That is why he kept shielding him, and Japanese Wikipedia says it backfired. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- In his 2008 book he described his pupil as unable to hide his feelings, and underneath as delicate, pure and quick to cry. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
 
 ## 💔 6. How it ended between them
+- The break came over money: the two fell out completely over the takings of the October 2010 retirement ceremony (Japanese Wikipedia, citing a tabloid site; read in full by the owner). ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- From then until the stablemaster retired in 2020, Asashoryu was barred from the stable, and he was not allowed to take part in Asasekiryu's hair-cutting ceremony. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- In November 2020 Asashoryu told a sports paper he had been a badly behaved child to his master, that it was 99.99 percent his own fault but not 100, and that he wanted to tell him to his face that he was the one who made his biggest dream come true. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- He went back into the stable on 26 Nov 2021, after 11 years, and encouraged the suspended Asanoyama. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
+- At the farewell gathering on 5 Feb 2024 he stayed about 30 minutes without meeting the family, and said he had tried many times as a pupil to see his sick master but never could. ([source](https://ja.wikipedia.org/wiki/朝青龍明徳))
 - In his last years he said he would delete his former pupil's messages without reading them (Japanese Wikipedia). ([source](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)))
 - Asked in November 2020 whether he would raise him again: 'no comment'. ([source](https://www.daily.co.jp/general/2020/11/04/0013838309.shtml))
 - Asashoryu did come to his farewell event, though not as an invited guest (Japanese Wikipedia). ([source](https://ja.wikipedia.org/wiki/朝潮太郎_(4代)))
@@ -97,6 +105,7 @@ In place of an agent's client list. A wrestler is listed when a source names him
 - The cause of death (small-intestine cancer): Japanese Wikipedia; the Bunshun obituary gives the date and age.
 - How much support money the stable received for raising a yokozuna: not researched.
 - His exact words about Asashoryu in his 2020 Bungei Shunju farewell interview (paywalled; the title says he too had wanted to be yokozuna).
-- Whether the two were reconciled before his death: not found.
 - A fetch tool summary named 'Asashoryu' as his successor and as the stable's last salaried wrestler in 2016. That was a misreading of Asasekiryu (朝赤龍), whose name differs by one character; the search preview of the same articles shows Asasekiryu.
+- They were not reconciled before his death, by Asashoryu's own account at the 2024 farewell gathering (via Japanese Wikipedia).
+- The dispute over the retirement ceremony's takings: one tabloid site via Japanese Wikipedia; no amounts known.
 
