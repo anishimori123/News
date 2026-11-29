@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.27** | 2026-11-28 | 🆕 **🤼 Asashoryu Akinori** | New sport and person: Asashoryu (sumo), the first Mongolian yokozuna, from his childhood in Ulaanbaatar to his businesses today and this week's SBI news. | 15 | 67,723 | about 60 minutes (5 research helpers running in parallel) |
 | **v0.4.26** | 2026-11-27 |  | The "Add your own photo: see README" line is removed from the name-and-number boxes. | 14 | 57,726 | about 5 minutes |
 | **v0.4.25** | 2026-11-27 |  | Every athlete now has a name-and-number box: NOMO 16, SATO 8 and YOSHIDA 4, each with a one-line note saying which number it is. | 14 | 57,726 | about 15 minutes |
 | **v0.4.24** | 2026-11-27 |  | Hideo Nomo's page now shows only his name and number, NOMO 16, in blue, with no shirt drawn. | 14 | 57,671 | about 5 minutes |
@@ -64,6 +65,27 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.27 — 2026-11-28
+**Summary:** New sport and person: Asashoryu (sumo), the first Mongolian yokozuna, from his childhood in Ulaanbaatar to his businesses today and this week's SBI news.  
+**New pages:** 🤼 Asashoryu Akinori  
+**Pages on site:** 15  
+**Words on site:** 67723  
+**Time spent:** about 60 minutes (5 research helpers running in parallel)
+
+**What changed**
+- New folder `Sports/Sumo/` and new page for Asashoryu Akinori (朝青龍 明徳): how the door to Japan opened (Meitoku Gijuku High School and the coach's link to the stable), his struggles, year-by-year record (669 wins, 25 titles; the sums are checked), famous matches, and every controversy with how it ended.
+- Money section explains sumo pay in simple words and why his pay changed each year. The yearly chart is my own arithmetic from the pay scale and is labelled ESTIMATE.
+- "The people around him" replaces the usual agent chapter, because sumo has no agents.
+- After retirement: businesses (mostly from Forbes Asia 2012, labelled REPORTED), public roles, and how he lives now.
+- This week's news: his X post of 24 Nov 2026 tagging SBI's chairman and SBI's official denial of 27 Nov.
+- "In his own words" from his X account and "What fans are saying" from 30 Yahoo! News Japan comments, both read through the desktop browser.
+- A rumours table (NOT facts) and a list of sources the tools could not open.
+- The home page icon for sumo is 🤼. The name box shows ASASHORYU 68 (the 68th yokozuna).
+- No new Agents pages this time; the Takasago stablemaster and the Meitoku coach are noted as ideas for later.
+
+**Why**
+- The owner asked for his full past before Japan, how he came, his struggles, his victories and famous matches, and what he does now.
 
 ## v0.4.26 — 2026-11-27
 **Summary:** The "Add your own photo: see README" line is removed from the name-and-number boxes.  

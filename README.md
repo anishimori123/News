@@ -12,6 +12,7 @@ Click a link to open the live page:
 - ⚽ Maya Yoshida: [open page](https://anishimori123.github.io/News/sports/soccer/maya-yoshida.html)
 - ⚾ Hideo Nomo: [open page](https://anishimori123.github.io/News/sports/baseball/hideo-nomo.html)
 - ⚾ Teruaki Sato: [open page](https://anishimori123.github.io/News/sports/baseball/teruaki-sato.html)
+- 🤼 Asashoryu: [open page](https://anishimori123.github.io/News/sports/sumo/asashoryu.html)
 - 🤝 Agents: [overview](https://anishimori123.github.io/News/agents/overview.html) · [Tetsuro Kiyooka](https://anishimori123.github.io/News/agents/tetsuro-kiyooka.html) · [Thomas Kroth](https://anishimori123.github.io/News/agents/thomas-kroth.html) · [Hai Berden](https://anishimori123.github.io/News/agents/hai-berden.html) · [Kees Ploegsma Jr.](https://anishimori123.github.io/News/agents/kees-ploegsma-jr.html) · [Don Nomura](https://anishimori123.github.io/News/agents/don-nomura.html) · [Wasserman](https://anishimori123.github.io/News/agents/wasserman.html) · [Bridging to the US](https://anishimori123.github.io/News/agents/bridging-to-the-us.html) · [VC Sports Group](https://anishimori123.github.io/News/agents/vc-sports-group.html) · [Shawn Novak](https://anishimori123.github.io/News/agents/shawn-novak.html) · [📚 Reading list](https://anishimori123.github.io/News/agents/reading-list.html)
 - 📈 History of changes: [CHANGELOG.md](CHANGELOG.md)
 - 👀 Who visits (only I can sign in): [website visitors on GoatCounter](https://anishimori-news.goatcounter.com/) · [repo visitors on GitHub](https://github.com/anishimori123/News/graphs/traffic) · [saved history](traffic/README.md)
@@ -50,6 +51,8 @@ The same pages are stored in this repo under the `docs/` folder.
 |---|---|---|---|
 | ⚽ Soccer | Maya Yoshida 吉田麻也 | [Profile](Sports/Soccer/maya-yoshida/README.md) | `docs/sports/soccer/maya-yoshida.html` |
 | ⚾ Baseball | Hideo Nomo 野茂英雄 | [Profile](Sports/Baseball/hideo-nomo/README.md) | `docs/sports/baseball/hideo-nomo.html` |
+| ⚾ Baseball | Teruaki Sato 佐藤輝明 | [Profile](Sports/Baseball/teruaki-sato/README.md) | `docs/sports/baseball/teruaki-sato.html` |
+| 🤼 Sumo | Asashoryu Akinori 朝青龍明徳 | [Profile](Sports/Sumo/asashoryu/README.md) | `docs/sports/sumo/asashoryu.html` |
 
 ## 🤝 Agents
 
