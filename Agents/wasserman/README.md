@@ -234,6 +234,8 @@ Facts as reported. No view is taken here on the people involved.
 - Bridging Japanese athletes to the US: the routes (posting, US college, minor leagues), who pays for daily-life support, and the Sasaki, Morii and Oda case studies. ([source](https://anishimori123.github.io/News/agents/bridging-to-the-us.html))
 - VC Sports Group: a rival agency; it took hitter Teruaki Sato to the Cubs in Nov 2026. ([source](https://anishimori123.github.io/News/agents/vc-sports-group.html))
 - Teruaki Sato: a Japanese star who did not choose this agency. ([source](https://anishimori123.github.io/News/sports/baseball/teruaki-sato.html))
+- Arn Tellem: brought his baseball practice to Wasserman in 2006; Hideki Matsui's agent. ([source](https://anishimori123.github.io/News/agents/arn-tellem.html))
+- Hideki Matsui: a Wasserman-era client who never changed agents. ([source](https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html))
 
 ## ❓ Not verified / sources disagree
 - Whether any Japanese national works as an agent inside the firm's baseball group.

@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.37** | 2026-11-29 | 🆕 **⚾ Hideki Matsui, ⚖️ Arn Tellem, 🚪 Jean Afterman** | New person: Hideki Matsui (baseball), from his Ishikawa childhood to Giants manager, with a full test of the fans' claim that the Yankees did not treat him right, plus pages for his agent Arn Tellem and the Yankees' Jean Afterman. | 19 | 106,258 | about 2 hours 15 minutes (17 research helpers in two rounds) |
 | **v0.4.36** | 2026-11-28 |  | Asashoryu and Takasago pages: seven more sources the owner opened by hand, including his own words at the 2010 retirement press conference. | 16 | 81,015 | about 15 minutes (no helpers) |
 | **v0.4.35** | 2026-11-28 |  | New "life at a glance" chart on Asashoryu's page: his 46 years as five coloured chapters to scale, with 32 milestones. | 16 | 79,948 | about 20 minutes (no helpers) |
 | **v0.4.34** | 2026-11-28 |  | Asashoryu and Takasago pages: ten of Wikipedia's sources opened and read first-hand, replacing "via Wikipedia" with the original articles where possible. | 16 | 79,948 | about 20 minutes (no helpers) |
@@ -74,6 +75,27 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.37 — 2026-11-29
+**Summary:** New person: Hideki Matsui (baseball), from his Ishikawa childhood to Giants manager, with a full test of the fans' claim that the Yankees did not treat him right, plus pages for his agent Arn Tellem and the Yankees' Jean Afterman.  
+**New pages:** ⚾ Hideki Matsui, ⚖️ Arn Tellem, 🚪 Jean Afterman  
+**Pages on site:** 19  
+**Words on site:** 106258  
+**Time spent:** about 2 hours 15 minutes (17 research helpers in two rounds)
+
+**What changed**
+- New athlete page `Sports/Baseball/hideki-matsui`: 20 seasons (332 + 175 = 507 home runs, totals checked), timeline with family dates, character chapter with evidence, roots, controversies, money with "why pay changed", own words from interviews (he has no confirmed social media), a life-at-a-glance chart, and thirteen deep dives.
+- Main deep dive: "Did the Yankees treat him right?" with a step-by-step table marked good/bad, evidence for both sides, what Japanese writers said in 2009, and whether Japanese stars avoid the Yankees because of him (not supported).
+- Other deep dives: how the door to America opened (the Yankees–Yomiuri partnership), agent and helpers, Nagashima and the 1,000-day plan, his new job as Giants manager (23 Oct 2026), the last three seasons, place in history, a labelled rumours table, and sources I could not open.
+- "What fans are saying": 20 Yahoo! News Japan comments and 3 replies on the Seiya Suzuki article. The Matsui complaint was a minority view there.
+- Second research round (6 more helpers) at the owner's request: a rebuilt Yankees chapter using Matsui's own 2021 essay and his agent's own 2009 article; new chapters on the Yankees after 2009, why he decided to manage in Japan, his charity (with the foundation's yearly accounts) and his training and where his power came from; family dates from newspapers only.
+- New pages `Agents/arn-tellem` and `Agents/jean-afterman`; links to them added on the Don Nomura, Wasserman and Bridging pages.
+- Roots and Character chapters rebuilt from all ten parts of Hiroko Akagi's FRaU series, which the owner read by hand: the five days on his first team, why he bats left, judo or baseball, his junior-high coaches, how he chose Seiryo, the 'Oi, Akuma' lesson, the night swings, the 'Godzilla' name, the five walks at-bat by at-bat, the 60th home run and the draft.
+- README, Sports/README, Agents/README and the auto-check list updated.
+
+**Why**
+- The owner asked for deep research on Matsui after reading a reader comment saying the Yankees never apologised for how they treated him.
+- Finding: the complaint is fair about December 2009 (left waiting six weeks after the World Series MVP) and weak about everything before and after. The two best sources (New York Times, Yomiuri 1 Jan 2010) could not be opened and are on the hand-check list.
 
 ## v0.4.36 — 2026-11-28
 **Summary:** Asashoryu and Takasago pages: seven more sources the owner opened by hand, including his own words at the 2010 retirement press conference.  

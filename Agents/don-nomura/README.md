@@ -164,6 +164,8 @@ My reading: this is the same 'local partner plus big foreign firm' pattern seen 
 - Wasserman (now THE·TEAM): the American agency he shared Darvish with. ([source](https://anishimori123.github.io/News/agents/wasserman.html))
 - Hideo Nomo: his first and most famous client. ([source](https://anishimori123.github.io/News/sports/baseball/hideo-nomo.html))
 - Reading list: Robert Whiting's books, including the 1999 book built on interviews with Nomura. ([source](https://anishimori123.github.io/News/agents/reading-list.html))
+- Arn Tellem: his American partner for Nomo (1995) and Darvish (2012), and Hideki Matsui's agent. ([source](https://anishimori123.github.io/News/agents/arn-tellem.html))
+- Jean Afterman: the lawyer on his team in the 1990s, later the Yankees executive who signed Matsui. ([source](https://anishimori123.github.io/News/agents/jean-afterman.html))
 
 ## ❓ Not verified / sources disagree
 - The exact phrase 'the most hated man in Japanese baseball': not found in a source. The nearest is the 'hated agent' subtitle of Whiting's book.

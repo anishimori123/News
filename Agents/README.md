@@ -16,6 +16,8 @@ The people behind the moves: football and baseball agents, and how Japanese play
 | 🌺 [Shawn Novak ショーン・ノバック](shawn-novak/README.md) | Baseball: the Hawaii-based agent of Teruaki Sato and Tomoyuki Sugano; timeline, clients, method, and a labelled table of rumours about his talks with Hanshin | 2026-11-27 |
 | 📚 [Reading list 読書リスト](reading-list/README.md) | Books behind the stories: Robert Whiting's baseball and Japan books, with Japanese editions, renamed titles and a 'Read?' column | 2026-11-27 |
 | 🏯 [Takasago stablemaster 高砂親方（元大関朝潮）](takasago-asashio/README.md) | Sumo: not an agent but the stablemaster who recruited Asashoryu in 1998, was punished for him twice and ended estranged from him | 2026-11-28 |
+| ⚖️ [Arn Tellem アーン・テレム](arn-tellem/README.md) | Baseball: Hideki Matsui's agent for all ten MLB seasons; partner of Don Nomura for Nomo and Darvish; now a Detroit Pistons executive | 2026-11-29 |
+| 🚪 [Jean Afterman ジーン・アフターマン](jean-afterman/README.md) | Not an agent now: the Yankees assistant GM who went to Tokyo for Matsui in 2002; earlier the lawyer beside Don Nomura | 2026-11-29 |
 
 Rules for this folder:
 - Professional role and public sources only.
