@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.43** | 2026-11-30 |  | Matsui page: new chapter "Ichiro and Matsui: from distance to friendship (2024 onward)". | 19 | 109,856 | about 10 minutes |
 | 🤖 **v0.4.42** | 2026-11-30 |  | Matsui page, Oda chapter: added what Darvish, Tanaka and Oda's coach say about going straight at 18, and the MLB rule changes (lockout, proposed international draft) that could block him. | 19 | 109,421 | about 15 minutes |
 | **v0.4.41** | 2026-11-30 |  | Hideki Matsui: new chapter on the Shoki Oda negotiation (number 55, the 90-page plan, the posting promise) and what Matsui has said about it; the Bridging page's Oda case brought up to 30 November. | 19 | 108,991 | about 20 minutes |
 | **v0.4.40** | 2026-11-30 |  | The left "Chapters" menu now also lists each deep dive (8.1, 8.2 ...) as its own jump link, on every athlete page with four or more deep dives. | 19 | 107,205 | about 10 minutes |
@@ -80,6 +81,18 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.43 — 2026-11-30
+**Summary:** Matsui page: new chapter "Ichiro and Matsui: from distance to friendship (2024 onward)".  
+**Pages on site:** 19  
+**Words on site:** 109856  
+**Time spent:** about 10 minutes
+
+**What changed**
+- Dated table from their school days to 2026, both men's own words from 2024 and 2025, and a short analysis. Notes that no Ichiro comment on Matsui's manager job or on Oda was found.
+
+**Why**
+- The owner asked to add their relationship after 2024.
 
 ## v0.4.42 — 2026-11-30
 **Summary:** Matsui page, Oda chapter: added what Darvish, Tanaka and Oda's coach say about going straight at 18, and the MLB rule changes (lockout, proposed international draft) that could block him.  

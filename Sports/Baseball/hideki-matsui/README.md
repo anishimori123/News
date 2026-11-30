@@ -495,7 +495,26 @@ Shigeo Nagashima was the most loved player in Japanese baseball history and the 
 - That Nagashima judged the swing by its sound, and coached him by telephone in New York: not on any page I opened. Not confirmed.
 - 'The promise meant becoming Giants manager': never stated by Matsui. In October 2026 he withdrew the remark and left people to draw their own conclusions. ([source](https://www.daily.co.jp/baseball/2026/10/24/0020961024.shtml))
 
-### 🏠 8.7 Why he decided to manage in Japan, 14 years after retiring
+### 🤝 8.7 Ichiro and Matsui: from distance to friendship (2024 onward)
+For most of their careers the two biggest Japanese hitters of their generation were described as rivals who did not get along. Neither man ever confirmed that. Since September 2024 they have played together, eaten and drunk together, and both say the distance is gone.
+
+#### Step by step
+| When | What happened | How sure | Source |
+|---|---|---|---|
+| Teens | Ichiro is one school year older. Their junior-high teams nearly met in a tournament. Their high schools (Aikodai Meiden and Seiryo) played practice games, and Ichiro tells of finding the younger Matsui already in the dormitory bath before him. | ✅ both men, on television | [link](https://news.biglobe.ne.jp/entertainment/1224/spn_241224_5929115614.html) |
+| 2001–2012 | Ichiro goes to the majors in 2001, Matsui two years later. They never wear the same uniform. Ichiro wins two World Baseball Classics without Matsui; Matsui wins a World Series and its MVP, which Ichiro never reached. A story grows that they do not get along. | ✅ facts / 🟡 the story | [link](https://news.biglobe.ne.jp/entertainment/1224/spn_241224_5929115614.html) |
+| Sept 2024 | At Ichiro's invitation Matsui plays for the first time in Ichiro's yearly game against a girls' high-school select team. It is the first time they share a uniform, and their first meeting in about ten years. | ✅ | [link](https://topics.smt.docomo.ne.jp/article/tbs/sports/tbs-1633256) |
+| Dec 2024 | In a television programme Matsui says the two simply kept missing each other; Ichiro agrees they were close and yet apart. | ✅ their own words | [link](https://news.biglobe.ne.jp/entertainment/1224/spn_241224_5929115614.html) |
+| Sept 2025 | Ichiro: after the 2024 game they talked, ate and drank, the stuck feeling washed away, and time with Matsui is pleasant. Matsui: there had been distance; during their playing days the press wrote what it liked; he feels the tie from their school days was always there. Ichiro names him his team's regular centre fielder for the next game. | ✅ their own words | [link](https://full-count.jp/2025/09/05/post1820518/) |
+| 2025 | They appear together on a baseball video game's official YouTube channel, joking about old opponents. | ✅ | [link](https://news.yahoo.co.jp/articles/ceac5bde9562b16b76689972febda010367f82a9) |
+| Oct–Nov 2026 | I found no public comment from Ichiro on Matsui becoming Giants manager or on the Shoki Oda case (searched 30 November 2026). | none found | [link](https://full-count.jp/2025/09/05/post1820518/) |
+
+#### What it tells us (my analysis)
+- The 'bad relationship' was mostly a media frame around two very different stars. Both now describe it as timing and distance, not dislike.
+- Ichiro made the first move, and Matsui accepted. That fits Matsui's pattern: he rarely pushes, and he says yes when asked.
+- Who he is closest to is not on record. Japanese media most often name Yoshinobu Takahashi in Japan and Derek Jeter in America; Matsui himself has never ranked his friends. ([source](https://www.theplayerstribune.com/jp/posts/dear-jeter-hideki-matsui-baseball))
+
+### 🏠 8.8 Why he decided to manage in Japan, 14 years after retiring
 Short version, in his own words on the day: love for the Giants in the end outweighed everything, and he could not have come without his family's backing. For thirteen years he had turned the subject away. What changed, as far as sources show, was three things in sixteen months: his mentor Nagashima died, the Giants fell into a crisis when their manager resigned in mid-season, and the two younger men who might have had the job first had both already had it. He has never said the third reason himself; that part is my reading.
 
 #### Thirteen years of 'not now'
@@ -539,7 +558,7 @@ Short version, in his own words on the day: love for the Giants in the end outwe
 - Whether he or Takahashi proposed their partnership; a Number headline says the truth is 'the opposite' of what people assume. ([source](https://number.bunshun.jp/articles/-/872673))
 - Whether his family stays in New York during the season.
 
-### 🧢 8.8 Giants manager: how it happened, what he has done, what comes next
+### 🧢 8.9 Giants manager: how it happened, what he has done, what comes next
 This is what he is doing now. The Giants job normally goes to a former ace or cleanup hitter of the club, and his name had come up for more than ten years. It opened suddenly in 2026.
 
 #### How it happened
@@ -595,7 +614,7 @@ This is what he is doing now. The Giants job normally goes to a former ace or cl
 - His Yankees post: Sports Hochi still gave his title as special adviser to the Yankees' general manager on the day he was appointed. Whether he has since resigned, paused or kept it is not confirmed. ([source](https://hochi.news/articles/20261023-OHT1T51182.html))
 - Open questions: can a first-time manager win without a proven strategist beside him; will Oda sign; how does he split life between Tokyo and a family in New York; what happens to his children's-baseball foundation.
 
-### 🎯 8.9 The Oda negotiation: can he sign a boy who wants to skip Japan?
+### 🎯 8.10 The Oda negotiation: can he sign a boy who wants to skip Japan?
 Shoki Oda is an 18-year-old pitcher from Yokohama High School who throws 157 km/h and said on 15 October 2026 that he will go straight to America. The Giants drafted him first a week later anyway, the day before Matsui was presented as manager. Matsui did not choose the pick and says it surprised him. His own line has been steady: the boy's feelings come first, he will not turn up uninvited, and he will go if the club asks. Then, from New York, he made the one move that only he could make: he asked that Oda be offered number 55. This chapter will be updated as it develops. The Giants hold the right to negotiate until 31 March 2027.
 
 #### Step by step
@@ -667,7 +686,7 @@ Shoki Oda is an 18-year-old pitcher from Yokohama High School who throws 157 km/
 - What the new MLB labour agreement says about international amateurs. ([source](https://www.ronspo.com/articles/2026/2026111301/))
 - Whether Oda picks an MLB club, a US college, or asks the Giants for more time. The Bridging page on this site follows his side. ([source](https://anishimori123.github.io/News/agents/bridging-to-the-us.html))
 
-### 🩼 8.10 The last three seasons and the retirement (2010–2012)
+### 🩼 8.11 The last three seasons and the retirement (2010–2012)
 After New York he played for three clubs in three years, each for less money and a smaller role. The knees decided it.
 
 #### Step by step
@@ -688,7 +707,7 @@ After New York he played for three clubs in three years, each for less money and
 - Derek Jeter: 'I will always consider Hideki one of my favorites.' ([source](https://www.mlb.com/yankees/news/yankees-react-to-matsuis-retirement/c-40797632))
 - Whether Japanese clubs made him offers in 2012: not confirmed. A J-CAST article the day before asked whether a return to Japan was impossible; I saw only its headline. ([source](https://www.j-cast.com/2012/12/27159909.html))
 
-### 📊 8.11 His place in history
+### 📊 8.12 His place in history
 What he held, what has been passed, and how he stands next to Ichiro and the hitters who came after.
 
 #### Records
@@ -713,7 +732,7 @@ What he held, what has been passed, and how he stands next to Ichiro and the hit
 - July 2026, as a TV commentator at the All-Star Game: asked for advice to Munetaka Murakami, he said he had none, since Murakami's 20 home runs already beat his own first MLB year, and joked that Murakami is 'a fine young man, unlike me'. He praised his Giants junior Kazuma Okamoto's ability to adapt. ([source](https://www.daily.co.jp/mlb/2026/07/15/0020592003.shtml))
 - What Ohtani, Seiya Suzuki, Murakami or Okamoto have said about him as a model: nothing confirmed beyond Dodgers manager Dave Roberts saying Ohtani admired him. ([source](https://www.mlb.com/dodgers/news/shohei-ohtani-sets-japanese-born-mlb-home-run-record))
 
-### 🗣️ 8.12 Rumours and unofficial reports (NOT facts)
+### 🗣️ 8.13 Rumours and unofficial reports (NOT facts)
 Tabloids, columns, unnamed insiders and second-hand accounts. Each row says who claims it and what speaks for or against. Nothing here is used as a fact elsewhere on the page. Professional matters only.
 
 #### Claims and checks
@@ -731,7 +750,7 @@ Tabloids, columns, unnamed insiders and second-hand accounts. Each row says who 
 | His added weight in America (about 103 kg to 110 kg) wore out his knees, and his off-seasons were too easy. | His two therapists, in the weekly Friday, Jan 2013 | For: both treated him for years; the knees did fail. Against: an opinion, not a diagnosis; he has not said so himself. | [link](https://gendai.media/articles/-/34620) |
 | Acting manager Hashigami, who took the Giants to second place, was moved to the front office after Matsui's appointment. | Nikkan Gendai headline, autumn 2026 | Needs a club announcement. Sponichi reports Hashigami greeting Matsui warmly in November. | [link](https://www.nikkan-gendai.com/articles/view/sports/394940) |
 
-### 🎁 8.13 Charity: what he has given and done
+### 🎁 8.14 Charity: what he has given and done
 He gives in two ways: large personal gifts after disasters, and a small foundation that runs free baseball clinics for children. The big gifts are well reported; the earliest ones rest on Wikipedia. No criticism of his giving was found (searched 29 Nov 2026), and no charity award either.
 
 #### Gifts and events
@@ -787,7 +806,7 @@ He gives in two ways: large personal gifts after disasters, and a small foundati
 - His disaster gifts are far larger than the foundation: 50 million yen twice is about a hundred times one year of clinics. ([source](https://www.nbcsports.com/mlb/news/hideki-matsui-donates-600000-to-japanese-relief-efforts))
 - Not found: gifts to New York hospitals, 9/11 or Hurricane Sandy relief, donations tied to home runs, the 1995 Kobe and 2016 Kumamoto earthquakes. Absence from my search is not proof he gave nothing.
 
-### 🔒 8.14 Sources I could not open (for you to check by hand)
+### 🔒 8.15 Sources I could not open (for you to check by hand)
 These pages blocked my tools, sit behind a paywall, or were seen only as a headline. If you open one and paste what you find, I will add it under 'Checked by the owner'.
 
 #### Could not open
