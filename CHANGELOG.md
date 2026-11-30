@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.40** | 2026-11-30 |  | The left "Chapters" menu now also lists each deep dive (8.1, 8.2 ...) as its own jump link, on every athlete page with four or more deep dives. | 19 | 107,205 | about 10 minutes |
 | **v0.4.39** | 2026-11-30 |  | Hideki Matsui: the Tarrytown clinic's field as identified by the owner, televised clinic videos, and the foundation's official X account. | 19 | 107,205 | about 10 minutes |
 | **v0.4.38** | 2026-11-30 |  | Hideki Matsui: added where his children's clinics have been held, including Tarrytown and Ardsley in Westchester County (2024), and two more Yankee Stadium appearances. | 19 | 106,590 | about 10 minutes |
 | **v0.4.37** | 2026-11-29 | 🆕 **⚾ Hideki Matsui, ⚖️ Arn Tellem, 🚪 Jean Afterman** | New person: Hideki Matsui (baseball), from his Ishikawa childhood to Giants manager, with a full test of the fans' claim that the Yankees did not treat him right, plus pages for his agent Arn Tellem and the Yankees' Jean Afterman. | 19 | 106,258 | about 2 hours 15 minutes (17 research helpers in two rounds) |
@@ -77,6 +78,18 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.40 — 2026-11-30
+**Summary:** The left "Chapters" menu now also lists each deep dive (8.1, 8.2 ...) as its own jump link, on every athlete page with four or more deep dives.  
+**Pages on site:** 19  
+**Words on site:** 107205  
+**Time spent:** about 10 minutes
+
+**What changed**
+- `tools/build.py`: deep-dive headings get their own link under "8. Deep dives" in the left menu, in smaller type, and light up as you scroll.
+
+**Why**
+- The owner found the Hideki Matsui page (13 deep dives) too long to move around in.
 
 ## v0.4.39 — 2026-11-30
 **Summary:** Hideki Matsui: the Tarrytown clinic's field as identified by the owner, televised clinic videos, and the foundation's official X account.  

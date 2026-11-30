@@ -297,8 +297,10 @@ th{background:#f3f1ea;font-weight:600}td.n,th.n{text-align:right;white-space:now
 .toc li a:hover{color:var(--ink);background:#f3f1ea}
 .toc li a.on{color:var(--ink);font-weight:600;border-left-color:var(--blue);background:var(--soft)}
 .toc p{margin:12px 0 0 10px}
+.toc ol.sub{border-left:0;margin:0 0 4px 14px;font-size:.8rem}
+.toc ol.sub li a{padding:3px 8px;color:var(--ink2)}
 html{scroll-behavior:smooth}h2[id]{scroll-margin-top:12px}
-@media(max-width:1000px){.layout{display:block}.toc{position:static;max-height:none;padding:12px 20px 0}.toc details:not([open]) summary{margin-bottom:0}.toc ol{columns:2}}
+@media(max-width:1000px){.layout{display:block}.toc{position:static;max-height:none;padding:12px 20px 0}.toc details:not([open]) summary{margin-bottom:0}.toc ol{columns:2}.toc ol.sub{columns:1}}
 @media(max-width:720px){.hero,.grid2{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr)}.toc ol{columns:1}}
 @media print{body{font-size:11.5pt;background:#fff}main{max-width:none;padding:0}.layout{display:block}.printbtn,nav.top,.toc{display:none}h2{break-after:avoid}tr,.card,.tile{break-inside:avoid}a{color:inherit;text-decoration:none}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
@@ -311,7 +313,7 @@ TOC_JS = """<script>
 var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on');});
 var a=map[e.target.id];if(a)a.classList.add('on');}});},{rootMargin:'-10% 0px -80% 0px'});
-document.querySelectorAll('main h2[id]').forEach(function(h){io.observe(h);});})();
+document.querySelectorAll('main h2[id], main h3[id]').forEach(function(h){io.observe(h);});})();
 </script>"""
 
 
@@ -334,11 +336,23 @@ def page(title, body, depth, icon="📚"):
         return f'<h2 id="{cid}">{m.group(1)}</h2>'
 
     body = re.sub(r"<h2>(.*?)</h2>", add_id, body, flags=re.S)
+
+    # Deep dives (numbered 8.1, 8.2 ...) get their own smaller jump links under the "Deep dives" chapter.
+    subs = []
+
+    def add_sub_id(m):
+        label = re.sub(r"<[^>]+>", "", m.group(2)).strip()
+        sid = f"dd{len(subs) + 1}"
+        subs.append((sid, label))
+        return f'<h3 id="{sid}" style="font-size:1.25rem">{m.group(2)}</h3>'
+
+    body = re.sub(r'<h3( style="font-size:1.25rem")>(.*?)</h3>', add_sub_id, body, flags=re.S)
     head = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{E(title)}</title>{favicon(icon)}<style>{CSS}</style>{search_tag()}{analytics_tag()}</head><body>')
     if len(chapters) < 3:
         return f'{head}<main>{body}</main></body></html>'
-    items = "".join(f'<li><a href="#{cid}">{label}</a></li>' for cid, label in chapters)
+    sub_html = ('<ol class="sub">' + "".join(f'<li><a href="#{sid}">{label}</a></li>' for sid, label in subs) + '</ol>') if len(subs) >= 4 else ""
+    items = "".join(f'<li><a href="#{cid}">{label}</a>{sub_html if "Deep dives" in label else ""}</li>' for cid, label in chapters)
     toc = (f'<nav class="toc" aria-label="Chapters"><details open><summary>📑 Chapters</summary>'
            f'<ol>{items}</ol><p><a href="#top">↑ Back to top</a></p></details></nav>')
     return f'{head}<div class="layout" id="top">{toc}<main>{body}</main></div>{TOC_JS}</body></html>'
