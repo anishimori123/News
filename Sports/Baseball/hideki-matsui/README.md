@@ -614,12 +614,13 @@ Shoki Oda is an 18-year-old pitcher from Yokohama High School who throws 157 km/
 | 26 Nov, the number | Number 55, at Matsui's wish. Kurematsu: 'Manager Matsui said, by all means give number 55 to Oda.' Hochi reports a message from Matsui: he would love him to wear it. Oda's reaction was not made public. | ✅ | [link](https://news.infoseek.co.jp/article/fullcount_2050761/) |
 | 26 Nov, after | Kurematsu: we have told him everything we have; the next step is his decision. Tokyo Sports says Matsui going in person remains an option for the next, possibly decisive, meeting. | ✅ / 🟡 | [link](https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae) |
 | 28 Nov | Head coach Yoshinobu Takahashi on television: the club takes Oda's dream of the majors seriously; he hopes he will play for the Giants first and go at the right time; 'it is your own life, think it over slowly'. He and Matsui have said to each other only that it would be good if he came. | ✅ | [link](https://news.yahoo.co.jp/articles/f483c0b73743d4895609c0b6adc58c4daf5160df) |
-| 1–2 Dec | MLB's labour agreement expires; a lockout is expected. Whether that freezes amateur signings is not settled. | 🟡 | [link](https://www.tokyo-sports.co.jp/articles/-/410505) |
+| 1–2 Dec | MLB's labour agreement expires at 11:59 pm Eastern on 1 December; a lockout is expected. The Boston Globe reports (several industry sources) that the league has told clubs the 15 January international signing day will be postponed for as long as a lockout lasts. | 🟡 | [link](https://www.bostonglobe.com/2026/11/28/sports/sunday-baseball-notes-lockout-international-signings/) |
 | 15 Jan 2027 | Under today's rules, the day MLB clubs may sign international amateurs. | 🟡 | [link](https://www.ronspo.com/articles/2026/2026111301/) |
 | 31 Mar 2027 | The Giants' negotiating right ends. | ✅ | [link](https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554) |
 
 #### What Matsui thinks, in his own words
 - He did not ask for the pick. He learned it from the television and said it gave him a jolt. ([source](https://news.yahoo.co.jp/articles/3eb043d51743a088e6150d06bf9583a61e499cf3))
+- Japan first is a good road, not the only one. At his 23 October press conference he reportedly said many players have succeeded by going through Japan and that it is 'not a bad road at all', and that the whole club would work on the talks. 🟡 Seen only in a forum copy of a news article; the original is not yet checked. ([source](https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1792770597))
 - The boy decides. 'I want to put his feelings first.' He said his turning up could be a burden on Oda, so he would be careful. ([source](https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554))
 - He serves the club. 'If I am asked, I will go. I am a Giants man.' ([source](https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554))
 - He is offering his own number. He gave up 55 for himself by taking 90, and asked that it go to Oda. ([source](https://news.infoseek.co.jp/article/fullcount_2050761/))
@@ -632,6 +633,19 @@ Shoki Oda is an 18-year-old pitcher from Yokohama High School who throws 157 km/
 - 4. Speak to the family and the coach. The mother and the school coach sat in the meeting, and Tokyo Sports reads number 55 as aimed at them as much as at him. ([source](https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae))
 - 5. Hold the biggest card back. Matsui himself, who played ten years in the majors, has not yet gone. The club keeps hinting he might. ([source](https://news.yahoo.co.jp/articles/75c5674e7399677f106ffe13c3512add733ace4f))
 - 6. Let time and the rules work. If MLB brings in an international draft, Oda could face a year with no club; the Giants' offer is the only firm one on the table until then. ([source](https://www.ronspo.com/articles/2026/2026111301/))
+
+#### What others say about going straight at 18
+- Yu Darvish (3 Nov): he does not recommend it; the chance of playing in the majors is higher through a Japanese club, because the minor leagues are harsh. The next day he added that he supports Oda's own decision. ([source](https://www.jprime.jp/articles/-/44741))
+- Masahiro Tanaka (14 Nov), now a Giants pitcher: starting in the lowest rookie league would be hard; a record in Japan can earn a contract on the player's terms. He would be glad to play with him. ([source](https://www.jprime.jp/articles/-/44741))
+- Oda's school coach, as his personal view (REPORTED): build a record in Japan first, because America is a different environment. He still supports Oda. He also said Matsui's appointment does not change Oda's path. ([source](https://www.nikkan-gendai.com/articles/view/sports/390224/2))
+- History: only three Japanese pitchers have reached the majors without playing in Japan (Mac Suzuki, Kazuhito Tadano, Junichi Tazawa). ([source](https://gendai.media/articles/-/172529))
+- The other side: Morii's bonus (about 233 million yen, REPORTED) was nearly double a Japanese first-round pick's, and Oda's reasons are to be the best in the world and to live in English while young. ([source](https://www.nikkan-gendai.com/articles/view/sports/366328/2))
+
+#### The MLB rule changes that could block him
+- Today: a foreign amateur talks to any club, chooses one, and negotiates his own bonus. Signing normally opens on 15 January. ([source](https://www.mlbtraderumors.com/2026/10/the-2026-27-offseason-begins.html))
+- Lockout (very likely): owners stop all baseball business when the labour agreement runs out. If the January signing day is postponed, Oda cannot sign until a new agreement is reached. ([source](https://www.bostonglobe.com/2026/11/28/sports/sunday-baseball-notes-lockout-international-signings/))
+- International draft (not decided): the league proposed a 12-round draft from 2027 with a fixed bonus for each pick. Oda could not choose his club or negotiate, and might wait for the draft. The players' union rejected it on 20 November and offered changes to the present system instead. ([source](https://www.nbcsportsphiladelphia.com/mlb/philadelphia-phillies/mlb-lockout-tracker-cba-talks-phillies/764481/))
+- Why it matters: the Giants' right ends on 31 March 2027. If the lockout lasts past that date, Oda must answer the Giants without knowing when or under what rules he could sign in America (my analysis).
 
 #### What speaks for and against the Giants (my analysis)
 - For: rule risk. A lockout from 2 December and a possible international draft make the direct road uncertain for the first time. A year of waiting at 18 is a real cost. ([source](https://www.ronspo.com/articles/2026/2026111301/))
