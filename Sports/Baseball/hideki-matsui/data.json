@@ -708,6 +708,15 @@
  ],
  "headlines": [
   {
+   "date": "2026-11-26",
+   "lang": "🇯🇵 Japanese",
+   "source": "Full-Count",
+   "original": "巨人、ドラ1織田翔希に異例の背番号「55」提示 初面談で誠意…松井秀喜監督の意向「ぜひ織田投手に」",
+   "english": "Giants offer first-round pick Shoki Oda the unusual number 55; sincerity at the first meeting; manager Hideki Matsui's wish: 'by all means, to Oda'",
+   "why": "Matsui's first real move in the negotiation, made from New York.",
+   "url": "https://news.infoseek.co.jp/article/fullcount_2050761/"
+  },
+  {
    "date": "2026-11-29",
    "lang": "🇯🇵 Japanese",
    "source": "Chunichi Sports (via Yahoo! News Japan)",
@@ -2798,7 +2807,7 @@
        "https://kumanichi.com/articles/2059254"
       ],
       [
-       "The Oda problem: on 10 Nov Giants officials visited Yokohama High School, apologised for drafting him against his stated wish and asked for a chance to present a plan. Oda was not there; he had started meeting MLB clubs on 4 Nov. See the Bridging page on this site.",
+       "The Oda problem: see the next chapter. In short, the club apologised on 10 Nov, met him for the first time on 26 Nov, and offered a 90-page plan and Matsui's old number 55.",
        "https://kumanichi.com/articles/2056162"
       ],
       [
@@ -2844,6 +2853,282 @@
       [
        "Open questions: can a first-time manager win without a proven strategist beside him; will Oda sign; how does he split life between Tokyo and a family in New York; what happens to his children's-baseball foundation.",
        ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "emoji": "🎯",
+   "title": "The Oda negotiation: can he sign a boy who wants to skip Japan?",
+   "intro": "Shoki Oda is an 18-year-old pitcher from Yokohama High School who throws 157 km/h and said on 15 October 2026 that he will go straight to America. The Giants drafted him first a week later anyway, the day before Matsui was presented as manager. Matsui did not choose the pick and says it surprised him. His own line has been steady: the boy's feelings come first, he will not turn up uninvited, and he will go if the club asks. Then, from New York, he made the one move that only he could make: he asked that Oda be offered number 55. This chapter will be updated as it develops. The Giants hold the right to negotiate until 31 March 2027.",
+   "parts": [
+    {
+     "heading": "Step by step",
+     "kind": "table",
+     "headers": [
+      "When",
+      "What happened",
+      "How sure"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "15 Oct 2026",
+        "Oda announces at school that he will go to the US without playing in Japan, by a minor-league contract or an American college.",
+        "✅"
+       ],
+       "url": "https://anishimori123.github.io/News/agents/bridging-to-the-us.html"
+      },
+      {
+       "cells": [
+        "22 Oct",
+        "The Giants alone draft him first. Their negotiating right runs to the end of March.",
+        "✅"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554"
+      },
+      {
+       "cells": [
+        "23 Oct",
+        "Matsui, at his first press conference: he watched the draft on television and was surprised. The Giants have an environment only the Giants have, and if Oda joins they will think of the plan that is best for him. On going in person: he will consult the club; his going might be a nuisance; the boy's feelings come first.",
+        "✅ his own words"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/3eb043d51743a088e6150d06bf9583a61e499cf3"
+      },
+      {
+       "cells": [
+        "9 Nov",
+        "Matsui at autumn camp: there is no such talk for now, but if the club asks, he is a Giants man and he will go.",
+        "✅ his own words"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554"
+      },
+      {
+       "cells": [
+        "10 Nov",
+        "First courtesy visit to the school: about 10 minutes, and Oda is not there. Baseball operations chief Yuji Mizuno apologises for the commotion and says the club wants him to go to America by way of Japanese baseball. Asked whether Matsui will come next time: 'I leave that to your imagination.' Oda's position, in his own words on draft day: his wish to try America does not waver at all.",
+        "✅"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/b680dd995ff99751a8c1e20fa99bd354a2aa8586"
+      },
+      {
+       "cells": [
+        "11–12 Nov",
+        "At MLB's general managers' meetings the league shows clubs a plan for an international draft (12 rounds, fixed bonuses). A US draft analyst writes that if it is adopted Oda could not sign in 2027: the normal signing date of 15 January would be replaced by a draft at the end of 2027 or early 2028.",
+        "🟡 one analyst's report, relayed by a Japanese site"
+       ],
+       "url": "https://www.ronspo.com/articles/2026/2026111301/"
+      },
+      {
+       "cells": [
+        "4–17 Nov",
+        "Oda meets MLB clubs at his school: ten in all, per Tokyo Sports, including the Dodgers (three hours on a development plan), Yankees, Athletics (who brought Shotaro Morii), Rangers and Blue Jays. An unnamed club official says the Dodgers no longer look certain.",
+        "🟡 tabloid, partly unnamed"
+       ],
+       "url": "https://www.tokyo-sports.co.jp/articles/-/410505"
+      },
+      {
+       "cells": [
+        "19–20 Nov",
+        "Matsui flies home to New York. Tokyo Sports writes that the Giants are the only suitor who has not been able to meet Oda.",
+        "✅ / 🟡"
+       ],
+       "url": "https://www.tokyo-sports.co.jp/articles/-/410505"
+      },
+      {
+       "cells": [
+        "26 Nov",
+        "First face-to-face meeting, 35 days after the draft, at the school ground: about 90 minutes (one outlet says 110), with Oda, his mother and his coach Hiroaki Murata. Four Giants officials led by scouting director Shinsuke Kurematsu. Matsui and Mizuno are not there.",
+        "✅"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/fb21196db39fe080ae76d523b9bbed457ddb01c4"
+      },
+      {
+       "cells": [
+        "26 Nov, the offer",
+        "A 90-page plan titled 'The challenge to become the world's best pitcher: toward the first double of the Sawamura Award and the Cy Young Award', with the route written out as 'develop in NPB, move to MLB by posting'. Nikkan Sports reports the plan accepts a posting request whatever the timing.",
+        "✅ three outlets"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/9912fde969e0b902f7d87a0c80f8b82627ac4d7f"
+      },
+      {
+       "cells": [
+        "26 Nov, the number",
+        "Number 55, at Matsui's wish. Kurematsu: 'Manager Matsui said, by all means give number 55 to Oda.' Hochi reports a message from Matsui: he would love him to wear it. Oda's reaction was not made public.",
+        "✅"
+       ],
+       "url": "https://news.infoseek.co.jp/article/fullcount_2050761/"
+      },
+      {
+       "cells": [
+        "26 Nov, after",
+        "Kurematsu: we have told him everything we have; the next step is his decision. Tokyo Sports says Matsui going in person remains an option for the next, possibly decisive, meeting.",
+        "✅ / 🟡"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae"
+      },
+      {
+       "cells": [
+        "28 Nov",
+        "Head coach Yoshinobu Takahashi on television: the club takes Oda's dream of the majors seriously; he hopes he will play for the Giants first and go at the right time; 'it is your own life, think it over slowly'. He and Matsui have said to each other only that it would be good if he came.",
+        "✅"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/f483c0b73743d4895609c0b6adc58c4daf5160df"
+      },
+      {
+       "cells": [
+        "1–2 Dec",
+        "MLB's labour agreement expires; a lockout is expected. Whether that freezes amateur signings is not settled.",
+        "🟡"
+       ],
+       "url": "https://www.tokyo-sports.co.jp/articles/-/410505"
+      },
+      {
+       "cells": [
+        "15 Jan 2027",
+        "Under today's rules, the day MLB clubs may sign international amateurs.",
+        "🟡"
+       ],
+       "url": "https://www.ronspo.com/articles/2026/2026111301/"
+      },
+      {
+       "cells": [
+        "31 Mar 2027",
+        "The Giants' negotiating right ends.",
+        "✅"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554"
+      }
+     ]
+    },
+    {
+     "heading": "What Matsui thinks, in his own words",
+     "kind": "list",
+     "rows": [
+      [
+       "He did not ask for the pick. He learned it from the television and said it gave him a jolt.",
+       "https://news.yahoo.co.jp/articles/3eb043d51743a088e6150d06bf9583a61e499cf3"
+      ],
+      [
+       "The boy decides. 'I want to put his feelings first.' He said his turning up could be a burden on Oda, so he would be careful.",
+       "https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554"
+      ],
+      [
+       "He serves the club. 'If I am asked, I will go. I am a Giants man.'",
+       "https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554"
+      ],
+      [
+       "He is offering his own number. He gave up 55 for himself by taking 90, and asked that it go to Oda.",
+       "https://news.infoseek.co.jp/article/fullcount_2050761/"
+      ],
+      [
+       "He has said nothing in public about Oda since flying to New York on 19 November.",
+       "https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae"
+      ]
+     ]
+    },
+    {
+     "heading": "How the Giants are negotiating",
+     "kind": "list",
+     "rows": [
+      [
+       "1. Apologise first. They admitted the pick went against his stated wish and said sorry for the fuss.",
+       "https://news.yahoo.co.jp/articles/b680dd995ff99751a8c1e20fa99bd354a2aa8586"
+      ],
+      [
+       "2. Do not fight the dream; join it. The plan's own title names the American award, and the route ends in MLB. The message is 'through us', not 'instead of America'.",
+       "https://news.jkn.co.kr/editions/japanese/post/1126348"
+      ],
+      [
+       "3. Promise the exit in writing. Allowing posting at any time is unusual: normally a club decides if and when. Posting is the system where a Japanese club lets a player negotiate with MLB clubs and is paid a fee.",
+       "https://news.yahoo.co.jp/articles/9912fde969e0b902f7d87a0c80f8b82627ac4d7f"
+      ],
+      [
+       "4. Speak to the family and the coach. The mother and the school coach sat in the meeting, and Tokyo Sports reads number 55 as aimed at them as much as at him.",
+       "https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae"
+      ],
+      [
+       "5. Hold the biggest card back. Matsui himself, who played ten years in the majors, has not yet gone. The club keeps hinting he might.",
+       "https://news.yahoo.co.jp/articles/75c5674e7399677f106ffe13c3512add733ace4f"
+      ],
+      [
+       "6. Let time and the rules work. If MLB brings in an international draft, Oda could face a year with no club; the Giants' offer is the only firm one on the table until then.",
+       "https://www.ronspo.com/articles/2026/2026111301/"
+      ]
+     ]
+    },
+    {
+     "heading": "What speaks for and against the Giants (my analysis)",
+     "kind": "list",
+     "rows": [
+      [
+       "For: rule risk. A lockout from 2 December and a possible international draft make the direct road uncertain for the first time. A year of waiting at 18 is a real cost.",
+       "https://www.ronspo.com/articles/2026/2026111301/"
+      ],
+      [
+       "For: a precedent. Shohei Ohtani also said he would go straight to America, also skipped the first courtesy visit, and still signed with the club that drafted him in 2012.",
+       "https://www.ronspo.com/articles/2026/2026111104/"
+      ],
+      [
+       "For: Matsui's own story. He kept his American dream shut away for ten years as a Giant and then went. He can tell Oda both halves honestly.",
+       "https://news.yahoo.co.jp/articles/3eb043d51743a088e6150d06bf9583a61e499cf3"
+      ],
+      [
+       "Against: Oda has not moved. He said his wish does not waver at all, he chose not to attend the first visit, and ten MLB clubs came to his school.",
+       "https://news.yahoo.co.jp/articles/b680dd995ff99751a8c1e20fa99bd354a2aa8586"
+      ],
+      [
+       "Against: money. A Japanese first-round pick gets about 100 million yen plus bonuses; MLB bonuses for top amateurs are several times that. A weekly magazine calls it a gap of a different order.",
+       "https://anishimori123.github.io/News/agents/bridging-to-the-us.html"
+      ],
+      [
+       "Against: his stated reason was language and living in English while young, which no Japanese club can offer.",
+       "https://anishimori123.github.io/News/agents/bridging-to-the-us.html"
+      ],
+      [
+       "My reading of Matsui's part: he is the Giants' best argument and he knows it, which is why he will not spend himself early. He will go when the family is ready to listen, and not before. If Oda says no, Matsui has protected both the boy and himself by never having pushed.",
+       ""
+      ]
+     ]
+    },
+    {
+     "heading": "Criticism",
+     "kind": "list",
+     "rows": [
+      [
+       "The pick itself. Drafting a player a week after he said no drew a split reaction, and the club apologised.",
+       "https://news.yahoo.co.jp/articles/b680dd995ff99751a8c1e20fa99bd354a2aa8586"
+      ],
+      [
+       "Number 55 on a pitcher. A weekly magazine reports fans divided: some say it spares him the pressure of the ace's number 18, others find a hitter's symbol on a pitcher strange. A former Giants pitching coach and a former major-league pitcher voiced doubts (headlines only).",
+       "https://news.infoseek.co.jp/article/jprime_44898/"
+      ],
+      [
+       "'Posting business'. Nikkan Gendai says the Giants, long against posting, have now joined the trade in it, and that allowing Kazuma Okamoto to go was the first step.",
+       "https://www.nikkan-gendai.com/articles/view/sports/396204"
+      ],
+      [
+       "Pressure on a schoolboy. A rakugo performer said publicly that offering 55 puts too much weight on a high-school student (Tokyo Sports headline).",
+       "https://www.tokyo-sports.co.jp/"
+      ]
+     ]
+    },
+    {
+     "heading": "What to watch next",
+     "kind": "list",
+     "rows": [
+      [
+       "Whether Matsui attends the next meeting, in person in January or by video from New York.",
+       "https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae"
+      ],
+      [
+       "What the new MLB labour agreement says about international amateurs.",
+       "https://www.ronspo.com/articles/2026/2026111301/"
+      ],
+      [
+       "Whether Oda picks an MLB club, a US college, or asks the Giants for more time. The Bridging page on this site follows his side.",
+       "https://anishimori123.github.io/News/agents/bridging-to-the-us.html"
       ]
      ]
     }
@@ -4067,6 +4352,12 @@
     "what": "To 40 children at his clinic: 'I swung 100 times every day.'",
     "url": "https://baseballking.jp/yakyuiku/711652/",
     "tells": "His whole training method in one line."
+   },
+   {
+    "date": "2026-11-09",
+    "what": "On meeting Shoki Oda himself: there is no such talk now, but if the club asks, he will go, because he is a Giants man. Earlier he had said the boy's feelings come first.",
+    "url": "https://news.yahoo.co.jp/articles/83b2183e6839c8f86d8024c14846d0ffd4f0f554",
+    "tells": "He will not push a teenager, and he will not refuse his club."
    }
   ]
  },
@@ -4155,7 +4446,8 @@
   "Whether he has more than the two sons reported, and where the family will live during the Giants' season.",
   "The full list of Yankees who have worn 55 since 2010, and whether he has a Monument Park plaque.",
   "His part, if any, in the Yankees' approaches to Tanaka (before signing), Kikuchi, Sasaki, Murakami, Okamoto, Sato and Suzuki.",
-  "Details of his Tarrytown (18 May 2024) and Ardsley (12 Oct 2024) clinics beyond the dates in the foundation's filing: the venue is the owner's identification from video, and the exact dates of several YouTube clinic videos are worked out from 'posted N days ago', not stated. Whether he plays in any local adult league in Westchester: no source found."
+  "Details of his Tarrytown (18 May 2024) and Ardsley (12 Oct 2024) clinics beyond the dates in the foundation's filing: the venue is the owner's identification from video, and the exact dates of several YouTube clinic videos are worked out from 'posted N days ago', not stated. Whether he plays in any local adult league in Westchester: no source found.",
+  "Oda: his own reaction to number 55; the exact wording of the posting promise; the bonus the Giants offered; whether the '10 MLB clubs' count is right (another report says 12 planned); whether Matsui has spoken to Oda or his family privately."
  ],
  "videos": {
   "intro": "Links seen in search results; I did not open the videos, so titles and dates come from the listings. No photo or video of him is stored on this site.",

@@ -4,7 +4,7 @@
  "name_ja": "日本人選手とアメリカをつなぐ",
  "emoji": "🌉",
  "order": 8,
- "updated": "2026-11-25",
+ "updated": "2026-11-30",
  "status": "Three young players are testing three different roads at the same time. Rintaro Sasaki (Stanford, then the Miami Marlins in July 2026) has not yet played a professional game because of a visa delay. Shotaro Morii has finished his second minor-league year with the Athletics. Shoki Oda said in October 2026 that he will go to the US and was still drafted first by the Yomiuri Giants. He finished meeting ten MLB clubs on 18 November and met the Giants face to face for the first time on 26 November (Japan time). He has not announced a decision. He cannot sign with an American club before 15 January 2027 at the earliest; MLB's labour agreement ends on 1 December with no new deal yet, and a labour stoppage may delay that.",
  "summary": "A beginner's guide to how a Japanese baseball player gets to America, and who looks after daily life once he is there: language, food, housing, training, school and visas. It compares three routes (Japanese pro baseball then the 'posting' sale; a US college; a minor-league contract straight from high school), uses Rintaro Sasaki, Shotaro Morii and Shoki Oda as case studies, lists the companies already doing this as a business, and marks where support is thin for players who are not stars. Soccer (Maya Yoshida) is used only as a comparison.",
  "quick_facts": [
@@ -510,7 +510,7 @@
   },
   {
    "emoji": "🔥",
-   "title": "Case study 3: Shoki Oda (undecided, as of 25 November 2026)",
+   "title": "Case study 3: Shoki Oda (undecided, as of 30 November 2026)",
    "intro": "18 years old. Right-handed pitcher from Yokohama High School, fastest pitch 157 km/h. Grew up in Kitakyushu and chose to move to Yokohama for high school. Everything below can change quickly.",
    "parts": [
     {
@@ -631,6 +631,20 @@
         "Talks timeline: no new agreement as of 24 November. On 20 November MLB repeated its proposal for an international draft (clubs would pick foreign amateurs in turn instead of bidding freely); the players' union has not agreed to one."
        ],
        "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
+      },
+      {
+       "cells": [
+        "26 Nov",
+        "First face-to-face meeting with the Giants, about 90 minutes, with his mother and coach. The club offered a 90-page plan ('develop in NPB, move to MLB by posting', posting allowed whatever the timing) and Hideki Matsui's old number 55, at Matsui's wish. His reaction was not made public."
+       ],
+       "url": "https://news.yahoo.co.jp/articles/9912fde969e0b902f7d87a0c80f8b82627ac4d7f"
+      },
+      {
+       "cells": [
+        "Next",
+        "MLB's labour agreement expires on 1 December (US time) and a lockout is expected. Under today's rules he could sign with an MLB club from 15 January 2027; a proposed international draft could delay that by a year. The Giants' right runs to 31 March 2027. Full step-by-step on the Hideki Matsui page."
+       ],
+       "url": "https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html"
       }
      ]
     }

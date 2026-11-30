@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.41** | 2026-11-30 |  | Hideki Matsui: new chapter on the Shoki Oda negotiation (number 55, the 90-page plan, the posting promise) and what Matsui has said about it; the Bridging page's Oda case brought up to 30 November. | 19 | 108,991 | about 20 minutes |
 | **v0.4.40** | 2026-11-30 |  | The left "Chapters" menu now also lists each deep dive (8.1, 8.2 ...) as its own jump link, on every athlete page with four or more deep dives. | 19 | 107,205 | about 10 minutes |
 | **v0.4.39** | 2026-11-30 |  | Hideki Matsui: the Tarrytown clinic's field as identified by the owner, televised clinic videos, and the foundation's official X account. | 19 | 107,205 | about 10 minutes |
 | **v0.4.38** | 2026-11-30 |  | Hideki Matsui: added where his children's clinics have been held, including Tarrytown and Ardsley in Westchester County (2024), and two more Yankee Stadium appearances. | 19 | 106,590 | about 10 minutes |
@@ -78,6 +79,19 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.41 — 2026-11-30
+**Summary:** Hideki Matsui: new chapter on the Shoki Oda negotiation (number 55, the 90-page plan, the posting promise) and what Matsui has said about it; the Bridging page's Oda case brought up to 30 November.  
+**Pages on site:** 19  
+**Words on site:** 108991  
+**Time spent:** about 20 minutes
+
+**What changed**
+- Matsui page: deep dive "The Oda negotiation" with a dated table from 15 Oct to 31 Mar 2027, Matsui's own words, the Giants' six-step approach, points for and against (my analysis), criticism, and what to watch.
+- Bridging page: two new rows in the Oda case study (26 Nov meeting; what comes next).
+
+**Why**
+- The owner asked how Matsui will negotiate with a player who wants to go straight to the major leagues, and what Matsui thinks.
 
 ## v0.4.40 — 2026-11-30
 **Summary:** The left "Chapters" menu now also lists each deep dive (8.1, 8.2 ...) as its own jump link, on every athlete page with four or more deep dives.  
