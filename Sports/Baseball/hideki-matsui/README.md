@@ -2,7 +2,7 @@
 
 > 'Godzilla'. A country boy from Ishikawa who was walked on purpose five times in one famous high-school game, became the cleanup hitter of Japan's most popular club under Shigeo Nagashima, then left as a free agent for the New York Yankees. 507 home runs in Japan and America together. World Series MVP in 2009, and gone from the Yankees six weeks later, which is why some Japanese fans still say the club did not treat him right. This page tests that belief against the record: the club did not try to keep him, and he has written that it left him sad and frustrated; but he calls wearing the pinstripes the happiest thing in his career, and the Yankees have honoured and employed him ever since. In October 2026 he went home to manage the Giants because, in his words, love for the club outweighed everything. Known in two countries for the same thing: he never made excuses and never spoke badly of anyone in public.
 
-**Last updated:** 2026-11-29  
+**Last updated:** 2026-11-30  
 **📌 Status:** Manager of the Yomiuri Giants (Japan) since 23 Oct 2026: 3-year contract, uniform number 90. Retired as a player in Dec 2012. Lives in the New York area; flew back there on 19 Nov 2026 and is expected in Japan again in mid-January 2027.
 
 🖨️ **Colour web page (best for printing):** `docs/sports/baseball/hideki-matsui.html`
@@ -240,7 +240,7 @@ No scandal was found: no report of a crime, doping, gambling, tax trouble or a s
 Why this chapter exists: under a November 2026 article about Seiya Suzuki and the Yankees, one reader wrote that the Yankees have never apologised for how they treated Matsui, and that Japanese players will keep avoiding the club until they do. Short version of what the record shows: the complaint is fair about one winter and unfair about the other 23 years. In December 2009, six weeks after he was World Series MVP, the Yankees did not negotiate to keep him. He has said so himself, and has written that it left him sad and frustrated. The one real disagreement was simple: he wanted to play the outfield sometimes, the Yankees said never, the Angels said yes. Before that winter the club had paid him a reported $73 million and backed him in public; afterwards it gave him a ring ceremony that nearly made him cry, a one-day contract so he could retire in pinstripes, and a front-office job for eleven years. He calls wearing the pinstripes the happiest thing in his career. And no article I could open, in Japanese or English, says his exit is why Japanese stars now choose other clubs.
 
 #### The short answer (my analysis)
-- What is true: the Yankees did not try to keep him. In his own 2021 essay he writes that the club did not negotiate a new contract and did not see him in its plans, and that he felt sadness and frustration. ([source](https://www.theplayerstribune.com/jp/posts/thank-you-new-york-hideki-matsui-baseball))
+- What is true: there were no real talks to keep him. In his own 2021 essay the Japanese text says the club did not see him in its plans and that he felt sadness and frustration; the English version words it more neutrally, saying he signed with the Angels 'without pursuing any negotiations to stay'. Either way, nobody negotiated. ([source](https://www.theplayerstribune.com/posts/thank-you-new-york-yankees-hideki-matsui-baseball-mlb))
 - What was reported at the time: no formal offer and no dollar figure, ever. Sports Illustrated wrote on 14 December that the two sides had 'discussed some parameters'. For Johnny Damon, by contrast, the Yankees' numbers were public. ([source](https://www.si.com/mlb/2009/12/14/heyman-angelsmatsui))
 - The real disagreement: on 10 November, six days after the World Series, Cashman said that if Matsui returned he would be a hitter only, with no outfield games at all. Matsui's wish to field 'never faded for a moment'. (Cashman's remark comes from a Sponichi report I have only as a blog copy.) ([source](https://blog.goo.ne.jp/kanayame_47/e/6b612fb136876d6d18a2d8139e40ea07))
 - Why the club acted that way: he was 35, both knees had been operated on, and it wanted the designated-hitter spot free to rest older stars. It also decided his Japanese marketing value could be replaced. A Daily News reporter said it was about his knees more than his price. ([source](https://www.mlbtraderumors.com/2009/12/yankees-rumors-damon-johnson-matsui.html))
@@ -333,6 +333,7 @@ If the club had treated him as badly as some fans believe, the next sixteen year
 | 27 Dec 2012 | Retires. Cashman says he is glad Matsui lifted the trophy as a Yankee. | ✅ | [link](https://www.afpbb.com/articles/-/2918277) |
 | 28 Jul 2013 | One-day contract and ceremony. A Japanese outlet notes the Yankees rarely do this. Who proposed it is not established. | ✅ | [link](https://www.j-cast.com/2013/07/30180392.html) |
 | 20 Feb 2014 | Special guest instructor at Yankees spring camp for about two weeks, in pinstripes. Manager Girardi hopes he will help Masahiro Tanaka, in his first American camp, by telling him about New York. | ✅ | [link](https://www.mlb.com/news/hideki-matsui-arrives-at-yankees-camp-as-special-guest/c-68032458) |
+| 22 Jun 2014 | Plays in the Yankees' Old-Timers' Day for the first time; 4 home runs in 21 practice swings and a standing ovation. Number reports he is living a relaxed, family-centred life at home in New York. | ✅ | [link](https://number.bunshun.jp/articles/-/821187) |
 | Jan 2015 | Briefly observes a Japanese club's camp (DeNA BayStars), a sign he was looking at coaching. | 🟡 headline only | [link](https://www.japantimes.co.jp/sports/2015/01/30/baseball/japanese-baseball/matsui-brief-stint-observer-baystars-training-camp/) |
 | 10–11 Mar 2015 | Named Special Advisor to the General Manager on a ONE-YEAR contract: travel the minor leagues and work on hitting with players and coaches. Cashman: 'We'll take as much Hideki Matsui as we can.' Matsui says he has not thought about managing. | ✅ OFFICIAL | [link](https://japantimes.co.jp/sports/2015/03/12/baseball/mlb/matsui-embraces-new-challenge) |
 | 2016–2018 | Works with Miguel Andujar at Double-A Trenton (2016); based mainly at Triple-A Scranton in 2018, his fourth season in the job. Aaron Judge tells Kyodo that Matsui taught him how to use his back foot. Gary Sanchez and Greg Bird are also named. | ✅ one detailed source | [link](https://bunshun.jp/articles/-/7415) |
@@ -342,6 +343,7 @@ If the club had treated him as badly as some fans believe, the next sixteen year
 | Dec 2023 | Manager Aaron Boone says Matsui contributed 'videos and jerseys and things like that' to the pitch for Yoshinobu Yamamoto, who chose the Dodgers. | ✅ via a secondary report | [link](https://bleacherreport.com/articles/10102088-yankees-used-hideki-matsui-in-yoshinobu-yamamoto-pitch-aaron-boone-says) |
 | Jan 2024 | Tells Masayuki Kakefu that minor-league visits have dropped since the pandemic and he now mostly meets fans and sponsors at the ballpark. | ✅ | [link](https://www.daily.co.jp/mlb/2024/01/07/0017202310.shtml) |
 | 30 Oct 2024 | Throws the ceremonial first pitch before World Series Game 5 at Yankee Stadium. | ✅ | [link](https://nbcnewyork.com/news/sports/who-is-throwing-out-the-ceremonial-first-pitch-at-world-series-game-5-at-yankee-stadium/5937748) |
+| 8 Oct 2025 | Throws the ceremonial first pitch, in his number 55 uniform, before Game 4 of the playoff series against Toronto at Yankee Stadium. A strike. | ✅ Kyodo | [link](https://www.kochinews.co.jp/article/detail/916157) |
 | 8 Aug 2026 | On the guest list for the 78th Old-Timers' Day with Rivera, Torre, Pettitte and Posada. | ✅ scheduled | [link](https://www.mlb.com/press-release/yankees-to-hold-78th-old-timers-day-presented-by-freshdirect-on-sat-aug-8-at-yankee-stadium-event-to-feature-traditional-alumni-introductions-and-baseball-game) |
 | 23 Oct 2026 | Sports Hochi, reporting his appointment as Giants manager, still gives his title as special adviser to the Yankees' general manager. The Yankees post congratulations, also in Japanese. | ✅ | [link](https://hochi.news/articles/20261023-OHT1T51182.html) |
 | 29 Nov 2026 | Whether he has resigned the Yankees post: no report either way. He is not on the club's front-office page, but that page lists senior executives only. | ⚪ unknown | [link](https://www.mlb.com/yankees/team/front-office) |
@@ -680,6 +682,14 @@ He gives in two ways: large personal gifts after disasters, and a small foundati
 - Why he does it (2018): baseball gave him so much that he wants the next generation to have it. 'I want more kids to play baseball.' ([source](https://www.mlb.com/news/hideki-matsui-gives-back-with-youth-clinic-c299386178))
 - What happens to it now that he manages the Giants: not reported.
 
+#### Where the clinics have been (New York area and beyond)
+- Westchester County, north of New York City: Tarrytown on 18 May 2024 and Ardsley on 12 Oct 2024, both for primary-school children. These come from the foundation's own tax filing. I found no news report of either day, so who took part and at which field is not known. ([source](https://www.guidestar.org/profile/47-3791314))
+- Same filing, same year: Miyazaki, Japan (11 Feb 2024, during his week as Giants temporary coach) and Ishikawa (5 May 2024, the Noto earthquake event). ([source](https://www.guidestar.org/profile/47-3791314))
+- New York City: Manhattan (36 children at Columbia University's baseball field; his fourth New York clinic at the time), Brooklyn and Staten Island. ([source](https://mlb.com/news/hideki-matsui-hosts-baseball-clinic-in-nyc-c262173070))
+- Nearby: Fort Lee, New Jersey (2018) and the Yankees' Triple-A park in Pennsylvania (2019). ([source](https://www.mlb.com/news/hideki-matsui-gives-back-with-youth-clinic-c299386178))
+- Equipment, not only clinics: in 2018 the foundation helped two New York-area leagues get gear, and in 2019, with the Yankees, it equipped 22 teams in the Bronx, over 400 children, through the charity Pitch In For Baseball & Softball. ([source](https://pifbs.org/featured-partners/yankees-matsui-55-foundation-team-up-for-2019-program/))
+- A note on privacy: clinic locations show where he works with children, not where he lives. This site records his home only as 'the New York area'.
+
 #### The foundation's money, year by year (US tax filings via ProPublica; OFFICIAL)
 | Year | Income | Spending | Left at year end | Source |
 |---|---|---|---|---|
@@ -698,7 +708,7 @@ He gives in two ways: large personal gifts after disasters, and a small foundati
 #### Reading the numbers (my analysis)
 - It is small and personal: about $23,000 to $92,000 spent a year, roughly the cost of a few clinics. Income is almost all donations. It spent more than it took in during 7 of 11 years, which is normal for a foundation that exists to spend. ([source](https://projects.propublica.org/nonprofits/organizations/473791314))
 - His disaster gifts are far larger than the foundation: 50 million yen twice is about a hundred times one year of clinics. ([source](https://www.nbcsports.com/mlb/news/hideki-matsui-donates-600000-to-japanese-relief-efforts))
-- Not found: gifts in New York (hospitals, 9/11, Hurricane Sandy), donations tied to home runs, the 1995 Kobe and 2016 Kumamoto earthquakes. Absence from my search is not proof he gave nothing.
+- Not found: gifts to New York hospitals, 9/11 or Hurricane Sandy relief, donations tied to home runs, the 1995 Kobe and 2016 Kumamoto earthquakes. Absence from my search is not proof he gave nothing.
 
 ### 🔒 8.13 Sources I could not open (for you to check by hand)
 These pages blocked my tools, sit behind a paywall, or were seen only as a headline. If you open one and paste what you find, I will add it under 'Checked by the owner'.
@@ -879,6 +889,7 @@ _Read on 2026-11-29. All 20 top-level comments, plus the 3 replies under the Mat
 - Whether he has more than the two sons reported, and where the family will live during the Giants' season.
 - The full list of Yankees who have worn 55 since 2010, and whether he has a Monument Park plaque.
 - His part, if any, in the Yankees' approaches to Tanaka (before signing), Kikuchi, Sasaki, Murakami, Okamoto, Sato and Suzuki.
+- Details of his Tarrytown (18 May 2024) and Ardsley (12 Oct 2024) clinics beyond the dates in the foundation's filing; and whether he plays in any local adult league in Westchester (the owner has seen him play in Tarrytown; no source found).
 
 ## 🎥 Appendix: videos and interviews
 Links seen in search results; I did not open the videos, so titles and dates come from the listings. No photo or video of him is stored on this site.

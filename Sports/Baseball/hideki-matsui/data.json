@@ -9,7 +9,7 @@
  "figure_number": "55",
  "figure_color": "#0c2340",
  "figure_note": "No. 55: his number with the Giants, Yankees, Angels and Athletics. As Giants manager he wears 90.",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "status": "Manager of the Yomiuri Giants (Japan) since 23 Oct 2026: 3-year contract, uniform number 90. Retired as a player in Dec 2012. Lives in the New York area; flew back there on 19 Nov 2026 and is expected in Japan again in mid-January 2027.",
  "summary": "'Godzilla'. A country boy from Ishikawa who was walked on purpose five times in one famous high-school game, became the cleanup hitter of Japan's most popular club under Shigeo Nagashima, then left as a free agent for the New York Yankees. 507 home runs in Japan and America together. World Series MVP in 2009, and gone from the Yankees six weeks later, which is why some Japanese fans still say the club did not treat him right. This page tests that belief against the record: the club did not try to keep him, and he has written that it left him sad and frustrated; but he calls wearing the pinstripes the happiest thing in his career, and the Yankees have honoured and employed him ever since. In October 2026 he went home to manage the Giants because, in his words, love for the club outweighed everything. Known in two countries for the same thing: he never made excuses and never spoke badly of anyone in public.",
  "photo": "images/hideki-matsui.jpg",
@@ -1099,8 +1099,8 @@
      "kind": "list",
      "rows": [
       [
-       "What is true: the Yankees did not try to keep him. In his own 2021 essay he writes that the club did not negotiate a new contract and did not see him in its plans, and that he felt sadness and frustration.",
-       "https://www.theplayerstribune.com/jp/posts/thank-you-new-york-hideki-matsui-baseball"
+       "What is true: there were no real talks to keep him. In his own 2021 essay the Japanese text says the club did not see him in its plans and that he felt sadness and frustration; the English version words it more neutrally, saying he signed with the Angels 'without pursuing any negotiations to stay'. Either way, nobody negotiated.",
+       "https://www.theplayerstribune.com/posts/thank-you-new-york-yankees-hideki-matsui-baseball-mlb"
       ],
       [
        "What was reported at the time: no formal offer and no dollar figure, ever. Sports Illustrated wrote on 14 December that the two sides had 'discussed some parameters'. For Johnny Damon, by contrast, the Yankees' numbers were public.",
@@ -1580,6 +1580,14 @@
       },
       {
        "cells": [
+        "22 Jun 2014",
+        "Plays in the Yankees' Old-Timers' Day for the first time; 4 home runs in 21 practice swings and a standing ovation. Number reports he is living a relaxed, family-centred life at home in New York.",
+        "✅"
+       ],
+       "url": "https://number.bunshun.jp/articles/-/821187"
+      },
+      {
+       "cells": [
         "Jan 2015",
         "Briefly observes a Japanese club's camp (DeNA BayStars), a sign he was looking at coaching.",
         "🟡 headline only"
@@ -1649,6 +1657,14 @@
         "✅"
        ],
        "url": "https://nbcnewyork.com/news/sports/who-is-throwing-out-the-ceremonial-first-pitch-at-world-series-game-5-at-yankee-stadium/5937748"
+      },
+      {
+       "cells": [
+        "8 Oct 2025",
+        "Throws the ceremonial first pitch, in his number 55 uniform, before Game 4 of the playoff series against Toronto at Yankee Stadium. A strike.",
+        "✅ Kyodo"
+       ],
+       "url": "https://www.kochinews.co.jp/article/detail/916157"
       },
       {
        "cells": [
@@ -3292,6 +3308,36 @@
      ]
     },
     {
+     "heading": "Where the clinics have been (New York area and beyond)",
+     "kind": "list",
+     "rows": [
+      [
+       "Westchester County, north of New York City: Tarrytown on 18 May 2024 and Ardsley on 12 Oct 2024, both for primary-school children. These come from the foundation's own tax filing. I found no news report of either day, so who took part and at which field is not known.",
+       "https://www.guidestar.org/profile/47-3791314"
+      ],
+      [
+       "Same filing, same year: Miyazaki, Japan (11 Feb 2024, during his week as Giants temporary coach) and Ishikawa (5 May 2024, the Noto earthquake event).",
+       "https://www.guidestar.org/profile/47-3791314"
+      ],
+      [
+       "New York City: Manhattan (36 children at Columbia University's baseball field; his fourth New York clinic at the time), Brooklyn and Staten Island.",
+       "https://mlb.com/news/hideki-matsui-hosts-baseball-clinic-in-nyc-c262173070"
+      ],
+      [
+       "Nearby: Fort Lee, New Jersey (2018) and the Yankees' Triple-A park in Pennsylvania (2019).",
+       "https://www.mlb.com/news/hideki-matsui-gives-back-with-youth-clinic-c299386178"
+      ],
+      [
+       "Equipment, not only clinics: in 2018 the foundation helped two New York-area leagues get gear, and in 2019, with the Yankees, it equipped 22 teams in the Bronx, over 400 children, through the charity Pitch In For Baseball & Softball.",
+       "https://pifbs.org/featured-partners/yankees-matsui-55-foundation-team-up-for-2019-program/"
+      ],
+      [
+       "A note on privacy: clinic locations show where he works with children, not where he lives. This site records his home only as 'the New York area'.",
+       ""
+      ]
+     ]
+    },
+    {
      "heading": "The foundation's money, year by year (US tax filings via ProPublica; OFFICIAL)",
      "kind": "table",
      "headers": [
@@ -3415,7 +3461,7 @@
        "https://www.nbcsports.com/mlb/news/hideki-matsui-donates-600000-to-japanese-relief-efforts"
       ],
       [
-       "Not found: gifts in New York (hospitals, 9/11, Hurricane Sandy), donations tied to home runs, the 1995 Kobe and 2016 Kumamoto earthquakes. Absence from my search is not proof he gave nothing.",
+       "Not found: gifts to New York hospitals, 9/11 or Hurricane Sandy relief, donations tied to home runs, the 1995 Kobe and 2016 Kumamoto earthquakes. Absence from my search is not proof he gave nothing.",
        ""
       ]
      ]
@@ -4072,7 +4118,8 @@
   "The build and sporting background of his parents and brother; his birth weight and childhood measurements.",
   "Whether he has more than the two sons reported, and where the family will live during the Giants' season.",
   "The full list of Yankees who have worn 55 since 2010, and whether he has a Monument Park plaque.",
-  "His part, if any, in the Yankees' approaches to Tanaka (before signing), Kikuchi, Sasaki, Murakami, Okamoto, Sato and Suzuki."
+  "His part, if any, in the Yankees' approaches to Tanaka (before signing), Kikuchi, Sasaki, Murakami, Okamoto, Sato and Suzuki.",
+  "Details of his Tarrytown (18 May 2024) and Ardsley (12 Oct 2024) clinics beyond the dates in the foundation's filing; and whether he plays in any local adult league in Westchester (the owner has seen him play in Tarrytown; no source found)."
  ],
  "videos": {
   "intro": "Links seen in search results; I did not open the videos, so titles and dates come from the listings. No photo or video of him is stored on this site.",
