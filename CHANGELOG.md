@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.47** | 2026-12-01 |  | "Japanese players at the Yankees": new chapter on Kosei Hiroike, the university pitcher the Yankees signed on 30 November 2026, and a one-place list of the lessons. | 20 | 119,343 | about 10 minutes |
 | **v0.4.46** | 2026-12-01 |  | "Japanese players at the Yankees": Igawa's minor-league years (chart, year-by-year table, small stories) and Irabu's good stories and how he adapted to New York. | 20 | 118,772 | about 15 minutes |
 | **v0.4.45** | 2026-12-01 |  | "Japanese players at the Yankees": second research round added. A "what the press said" table for each player, a new chapter on how the story was told country by country, the interpreters, many items upgraded from headline-only to confirmed, and several corrections. | 20 | 117,989 | about 45 minutes (six more helpers reading about 130 pages) |
 | **v0.4.44** | 2026-12-01 | 🆕 **🗽 Japanese players at the Yankees** | New topic page "Japanese players at the Yankees": all seven players, a who-was-there-when chart, value and pay charts, the agents behind each player, the stars who said no, a fair comparison with non-Japanese stars, and an honest view of what a Japanese player needs to survive in America. | 20 | 114,803 | about 1 hour (six research helpers, then checking and writing) |
@@ -84,6 +85,18 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.47 — 2026-12-01
+**Summary:** "Japanese players at the Yankees": new chapter on Kosei Hiroike, the university pitcher the Yankees signed on 30 November 2026, and a one-place list of the lessons.  
+**Pages on site:** 20  
+**Words on site:** 119343  
+**Time spent:** about 10 minutes
+
+**What changed**
+- New chapter "A new road: Kosei Hiroike" with what it means; status and quick facts updated; "The lessons in one place" added to the honest-view chapter.
+
+**Why**
+- The owner pointed out a new Japanese signing this year that the research had missed, and asked what it means and what the lessons are.
 
 ## v0.4.46 — 2026-12-01
 **Summary:** "Japanese players at the Yankees": Igawa's minor-league years (chart, year-by-year table, small stories) and Irabu's good stories and how he adapted to New York.  

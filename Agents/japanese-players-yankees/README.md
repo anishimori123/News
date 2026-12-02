@@ -3,7 +3,7 @@
 > Seven Japan-born players have played for the New York Yankees, from Hideki Irabu in 1997 to Masahiro Tanaka in 2020. This page asks one question: how did the club really treat them? It sets out each man's story, the agent behind him, the numbers, the stars who said no, and how the club treats non-Japanese stars, so the comparison is fair.
 
 **Last updated:** 2026-12-01  
-**📌 Status:** Short answer: the Yankees pay Japanese players well and support them well while they perform, and let them go without sentiment when they do not or when the budget says so. That is how the club treats everyone. The one clear case of personal bad treatment is the owner's public insult of Irabu in 1999. No Japanese player has been on the Yankees' major-league roster since Tanaka left after 2020, and the three biggest Japanese stars since then (Ohtani, Yamamoto, Sasaki) all chose the Dodgers.
+**📌 Status:** Short answer: the Yankees pay Japanese players well and support them well while they perform, and let them go without sentiment when they do not or when the budget says so. That is how the club treats everyone. The one clear case of personal bad treatment is the owner's public insult of Irabu in 1999. No Japanese player has been on the Yankees' major-league roster since Tanaka left after 2020. On 30 November 2026 the club signed university pitcher Kosei Hiroike to a minor-league deal, its first player taken straight from a Japanese school. Meanwhile and the three biggest Japanese stars since then (Ohtani, Yamamoto, Sasaki) all chose the Dodgers.
 
 🖨️ **Colour web page:** `docs/agents/japanese-players-yankees.html`
 
@@ -17,7 +17,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Best value | Matsui (20.4 WAR in 7 seasons), Tanaka (17.4 in 7), Kuroda (11.4 in 3). WAR is a single number for how many wins a player added. |
 | Worst signing | Kei Igawa: about $46 million REPORTED for 2 wins. The general manager called it a disaster. |
 | World Series rings as a Yankee | Irabu 1998 and 1999 (did not pitch in either Series); Matsui 2009 (Series MVP) |
-| Since 2020 | No Japanese player on the major-league roster for six seasons (2021–2026, my count) |
+| Since 2020 | No Japanese player on the major-league roster for six seasons (2021–2026, my count). New on 30 Nov 2026: Kosei Hiroike, a university pitcher, on a minor-league deal. |
 | Sources | About 150 articles opened across two research rounds, in five languages. Headline-only items are marked 🟡. |
 
 ## 📊 1. At a glance: who was there when, and what they gave
@@ -373,7 +373,26 @@ Since Tanaka, the Yankees have chased the biggest Japanese names and lost each t
 - In February 2026 the Yankees hired Matt Slater to lead international signings; they keep one scout based in Japan and visit monthly (Cashman to a Japanese reporter). ([source](https://www.daily.co.jp/mlb/2026/11/11/0021022334.shtml))
 - Much of the 'New York has lost its appeal' talk in Japan is Japanese sites translating American opinion columns and one fan site; it is not from Japanese players. ([source](https://www.tokyo-sports.co.jp/articles/-/330661))
 
-## 🏢 10. The system behind it, and the fair comparison
+## 🌱 10. A new road: Kosei Hiroike (signed 30 November 2026)
+After six seasons without a Japanese player and a run of lost bidding wars, the Yankees tried something different: they signed a Japanese university pitcher directly, before he ever played professionally in Japan.
+
+#### What happened
+| Item | Detail | How sure | Source |
+|---|---|---|---|
+| Who | Kosei Hiroike (広池浩成), 22, right-handed pitcher from Keio University in Tokyo. Throws up to 97 mph (about 156 km/h). | ✅ | [link](https://www.pinstripealley.com/mlb-news/215886/mlb-yankees-news-sign-kosei-hiroike-japan-pitcher-prospect-free-agent) |
+| What | A minor-league contract, announced by the club on 30 November 2026, hours before the league shut down in a labour dispute. Money not published. | ✅ OFFICIAL announcement | [link](https://mlb.com/yankees/news/kosei-hiroike-minor-league-contract-with-yankees) |
+| Why it is a first | He is the first player the Yankees have ever signed straight from a Japanese college or high school. He skipped the Japanese draft. | ✅ | [link](https://mlb.com/yankees/news/kosei-hiroike-minor-league-contract-with-yankees) |
+| Where he starts | At the club's development centre in Tampa, Florida, in spring 2027, at the bottom of the minor leagues. | ✅ | [link](https://sports.yahoo.com/mlb/articles/yankees-made-team-history-signing-215037494.html) |
+| What the club said | The international scouting director said the signing shows respect for Japanese baseball and a wish to strengthen the club's presence there. MLB.com calls it a shift in strategy after years of 'very aggressive' pursuits that failed. | ✅ | [link](https://sports.yahoo.com/mlb/articles/yankees-announce-historic-signing-japanese-224121861.html) |
+
+#### What it means (my analysis)
+- It is a change of method, not yet a new era. The Yankees could not win the auction for finished stars, so they are trying to grow one. It costs little and risks little.
+- It is the same road Shotaro Morii took with the Athletics and the one Shoki Oda is weighing. The Yankees met Oda for two hours in November; signing Hiroike shows Oda's side they are serious about this route.
+- For Hiroike the lessons on this page apply at full strength. He has no star's contract: no personal interpreter clause, no no-trade right. Igawa's bus rides are his starting point, not his fall.
+- The real test of a 'new era' is whether a top Japanese star chooses New York again. That has not happened since Tanaka in 2014.
+- One thing in his favour: he arrives young, will learn English in the system, and nobody expects him to win in his first month. That removes the pressure that sank Irabu and Igawa.
+
+## 🏢 11. The system behind it, and the fair comparison
 Is the dry treatment aimed at Japanese players, or is it just the Yankees? The record says: it is just the Yankees.
 
 #### What the club built for Japan
@@ -404,7 +423,7 @@ Is the dry treatment aimed at Japanese players, or is it just the Yankees? The r
 - Ichiro: club statements from the owner, Cashman, Jeter and Matsui when he was elected to the Hall of Fame (22 Jan 2025). ([source](https://mlb.com/press-release/press-release-statements-regarding-the-elections-of-cc-sabathia-and-ichiro-suzuki-to-the-baseball-hall-of-fame))
 - For Irabu, Igawa, Kuroda and Tanaka I found no Yankees honours or invitations. That may be a gap in my search, not proof there were none.
 
-## 🌏 11. How the story was told, country by country
+## 🌏 12. How the story was told, country by country
 The same events read very differently depending on who was writing. This is drawn from about 90 articles the helpers opened, in English, Japanese, Spanish, Korean and Chinese.
 
 | Where | How it was told | Example | Source |
@@ -426,7 +445,7 @@ The same events read very differently depending on who was writing. This is draw
 - Japanese players speak far more openly years later, in Japanese magazines, than they ever did to American reporters at the time. Igawa's criticism of 'the GM' appeared only in 2026.
 - The harshest treatment in print came from New York tabloids and, for Irabu, from Japan's own sports dailies. The club itself was usually polite in public.
 
-## 🧭 12. My honest view: what a Japanese player needs to survive in America
+## 🧭 13. My honest view: what a Japanese player needs to survive in America
 This part is my analysis, not fact. It is drawn from the seven cases above and the stories on this site's Bridging page.
 
 #### Eight things the cases teach
@@ -446,7 +465,15 @@ This part is my analysis, not fact. It is drawn from the seven cases above and t
 - The personal insult to Irabu was real and ugly, and it came from one owner who is no longer alive. I found nothing like it since.
 - If I were advising a Japanese player: New York is a fine place to be at your peak with a strong contract, and a hard place to be young, unproven or fading.
 
-## 🔗 13. Related pages on this site
+#### The lessons in one place
+- 1. The Yankees are not anti-Japanese. They are impatient and unsentimental with everyone.
+- 2. A player's fate there is decided early: the first weeks set the story.
+- 3. The contract is the only real protection. Tanaka had one; Igawa did not.
+- 4. The press is a second opponent. Those who managed it (Matsui, Kuroda) lasted; the one who fought it (Irabu) did not.
+- 5. Leaving well matters as much as arriving well. Kuroda chose his exit; Matsui and Tanaka had theirs chosen for them.
+- 6. What fans remember is the exit, not the pay. That memory now costs the Yankees when they recruit, even though no player has said so on the record.
+
+## 🔗 14. Related pages on this site
 - Hideki Matsui: the full story, including whether the Yankees treated him right. ([source](https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html))
 - Arn Tellem: agent of Matsui and Igawa. ([source](https://anishimori123.github.io/News/agents/arn-tellem.html))
 - Jean Afterman: from Irabu's lawyer to Yankees executive. ([source](https://anishimori123.github.io/News/agents/jean-afterman.html))
@@ -467,4 +494,5 @@ This part is my analysis, not fact. It is drawn from the seven cases above and t
 - 'Six seasons without a Japanese Yankee' is my own count; I did not check the 2026 roster line by line.
 - Not opened: the New York Times (paywall), including its 2011 Igawa feature and 1997–99 Irabu reports, which I have only second-hand; several pages of multi-page Japanese magazine articles.
 - Reader comments on Yahoo! News Japan were not read for this page.
+- Kosei Hiroike: his signing bonus, his agent and who scouted him are not found. I missed this signing in the first two research rounds; the owner pointed it out.
 
