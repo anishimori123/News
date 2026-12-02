@@ -97,6 +97,25 @@ Irabu forced his way to New York, arrived to huge hype, pitched one bad year and
 | 1 Aug 2017 | Sports Illustrated (long feature) | USA, English | Sympathetic re-reading: isolation and identity, and a record better than his reputation. Confirms both Pitcher of the Month awards (May 1998: 4–1, 1.44; July 1999: 4–0, 2.64). | [link](https://www.si.com/mlb/2017/08/01/hideki-irabu) |
 | 6 Jul 2023 | Number (former Yankees beat reporter) | Japan, Japanese | First-hand: he confronted Japanese reporters and struck one, who later became a drinking friend; the Japanese press pack vanished the day he was traded. | [link](https://number.bunshun.jp/articles/-/857997) |
 
+#### The good stories
+- The first night. On 10 July 1997 he struck out nine in front of 51,901 people and said he would not sell that night for anything. ([source](https://sabr.org/gamesproj/game/july-10-1997-hideki-irabu-brings-japan-to-yankee-stadium/))
+- The best month. In May 1998 he went 4–1 with a 1.44 ERA and was the league's Pitcher of the Month; in early June he led the whole league in ERA. He won the award again in July 1999. ([source](https://www.si.com/mlb/2017/08/01/hideki-irabu))
+- The interpreter's loans. He used part of his first World Series bonus to pay off most of his interpreter George Rose's student loans. ([source](https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/))
+- The toad. Three months after the owner's insult he sent Steinbrenner a mechanical toad for his birthday. The owner kept it. ([source](https://www.si.com/mlb/2017/08/01/hideki-irabu))
+- The reporter. He once hit a Japanese reporter in the stomach in anger. The two later became drinking friends. ([source](https://number.bunshun.jp/articles/-/857997))
+- History. On 7 May 1999 he faced Mac Suzuki in the first major-league game started by two Japanese pitchers. ([source](https://number.bunshun.jp/articles/-/861703))
+- His father. In spring 1999 in Tampa he met his American father for the first time as an adult. ([source](https://gendai.media/articles/-/39466))
+- The pitching coach, Mel Stottlemyre, said that at his best Irabu had the best stuff he had ever seen. ([source](https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/))
+
+#### How he adapted to New York life
+- Not easily. A team-mate said he had seemed like an outsider in 1997. Jeter, Cone and Wells tried to draw him in, but he often sat alone. ([source](https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/))
+- The city turned fast: celebration at his debut, mocking headlines within weeks, even a joke on a hit TV comedy. ([source](https://vault.si.com/vault/1998/06/08/inside-baseball))
+- He fought the Japanese press pack that followed him, which made daily life harder; he named outlets he would not speak to on the day he signed. ([source](https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/))
+- His own lawyer, Jean Afterman, later said he lacked a settled sense of who he was. He was the son of an American father he had not known, raised in Japan. ([source](https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/))
+- Year two was his happiest: results came, and the noise dropped. ([source](https://www.si.com/mlb/2017/08/01/hideki-irabu))
+- After he died, the headline on the news agency's report said Jeter and the Yankees remembered him as a fun team-mate. I could not open the article itself. 🟡 ([source](https://www.washingtontimes.com/news/2011/jul/29/jeter-yankees-remember-irabu-as-fun-teammate/))
+- My reading: he had the arm for New York but not the calm. Matsui, six years later, had both, and a press handler to protect him.
+
 #### Was he badly treated?
 - Yes: the owner mocked his body in public. No other pitcher on that staff is recorded as getting that. ([source](https://www.nbcsports.com/mlb/news/today-in-baseball-history-yankees-trade-for-hideki-irabu))
 - Yes: the pressure was extreme from day one. Steinbrenner himself said he had never seen such pressure on a rookie. ([source](https://sabr.org/gamesproj/game/july-10-1997-hideki-irabu-brings-japan-to-yankee-stadium/))
@@ -134,12 +153,38 @@ The Yankees bought Igawa two weeks after losing Daisuke Matsuzaka to Boston. He 
 | Jul 2011 | Cashman on the signing: 'It was a disaster. We failed.' | ✅ quote widely reported | [link](https://riveraveblues.com/2011/07/it-was-a-disaster-we-failed-52942/) |
 | Mar 2012 | Signed with Orix in Japan. | 🟡 | [link](https://en.wikipedia.org/wiki/Kei_Igawa) |
 
+#### On the farm: his minor-league wins by year
+- 2007 (Tampa + Scranton): 6 wins
+- 2008 (Scranton): 14 wins
+- 2009 (Scranton): 10 wins
+- 2010 (Scranton): 3 wins
+- 2011 (Trenton + Scranton): 3 wins
+
+Minor-league wins while under his Yankees contract. Farm means the minor-league teams a club uses to develop players: Triple-A (Scranton) is the top level, Double-A (Trenton) one below.
+
+#### On the farm: year by year
+| Year | Team (level) | Record | What it meant | Source |
+|---|---|---|---|---|
+| 2007 | Tampa (Class A), then Scranton (Triple-A) | 1–1, 2.00 ERA; then 5–4, 3.69 | Sent down in May to rebuild his delivery; up and down all year. | [link](https://www.baseball-reference.com/bullpen/Kei_Igawa) |
+| 2008 | Scranton (Triple-A) | 14–6, 3.45 ERA in 26 games, 156 innings | His best year. Named to the Triple-A All-Star team. Still called up for only two games, and removed from the main roster in July. | [link](https://www.baseball-reference.com/bullpen/Kei_Igawa) |
+| 2009 | Scranton (Triple-A) | 10–8, 4.15 ERA | On 21 July he won his 27th game for Scranton, a club record, with seven scoreless innings. | [link](https://www.milb.com/news/gcs-5990246) |
+| 2010 | Scranton (Triple-A) | 3–4, 4.32 ERA in 22 games (10 starts) | Moved partly to relief. | [link](https://www.baseball-reference.com/bullpen/Kei_Igawa) |
+| 2011 | Trenton (Double-A), then Scranton | 2–2, 4.31; then 1–0, 2.78 | Dropped a level. A bone chip in the elbow ended his American career. The club gave him leave to go home after the March earthquake. | [link](https://www.baseball-reference.com/bullpen/Kei_Igawa) |
+| Total | Five seasons | 36 wins, 25 losses, 3.83 ERA in 107 games (one Japanese site's total) | Good enough to win at that level every year; never good enough, in the club's eyes, to come back up. | [link](https://toraho.blog.jp/archives/cat_394053.html) |
+
+#### Life on the farm, in small stories
+- He rode the fold-down seat on ten-hour bus trips so his interpreter could have a proper one. ([source](https://number.bunshun.jp/articles/-/862894?page=3))
+- Team-mates liked him. One, Pat Venditte, played a payday prank about his big-league salary envelope (as retold by readers of the 2011 New York Times feature). ([source](https://www.metafilter.com/108081/The-Lost-Yankee))
+- Cashman joked that Igawa had overtaken him on the road to Trenton (same second-hand source). ([source](https://www.metafilter.com/108081/The-Lost-Yankee))
+- In the majors he had checked into hotels under the name of an American wrestler famous in Japan, Stan Hansen. ([source](https://number.bunshun.jp/articles/-/862894?page=3))
+- He says he truly enjoyed the minor-league years, and that America showed him a gap that effort alone could not close. ([source](https://sports.yahoo.co.jp/column/detail/201711240001-spnavi?p=2))
+
 #### His own words (2017 to 2026)
 - The boos after his first game did not bother him, because he could not understand the English. ([source](https://number.bunshun.jp/articles/-/862893))
 - Triple-A had two buses, in practice one for white players and one for Latin players. He tried both and chose the roomier Latin bus. Rides lasted up to ten hours. ([source](https://number.bunshun.jp/articles/-/862894))
 - He says the American years widened his view and made baseball more fun. I found no statement from him that he was badly treated. ([source](https://number.bunshun.jp/articles/-/862894))
 - 2024: on ten-hour bus rides he took the fold-down seat so his interpreter could have a proper one, and paid the difference to have a single hotel room. ([source](https://number.bunshun.jp/articles/-/862894?page=3))
-- 2026 (TV, reported by a tabloid): the general manager told him to switch to an underhand delivery or he would not be called up, and ran everything by numbers. He regrets not bringing a trainer who could explain his pitching. He also blames his own ability and apologises. 🟡 ([source](https://www.tokyo-sports.co.jp/articles/-/386788))
+- March 2023 (a former player's YouTube channel, reported by Daily Sports): the general manager of the time liked hard throwers and tried to make him an underhand pitcher. He repeated this on TV in 2026, adding that he regrets not bringing a trainer who could explain his pitching, and that the failure was his own ability. ([source](https://www.daily.co.jp/baseball/2023/03/19/0016159825.shtml))
 - Nov 2026: under the old posting rules he could talk only to the top bidder, so his one demand was a major-league contract. When he was sent down, he was struck that the club had paid so much without studying him. ([source](https://bunshun.jp/articles/-/93517?page=2))
 - He never names Cashman in these interviews; he says 'the GM'. ([source](https://bunshun.jp/articles/-/93517))
 
