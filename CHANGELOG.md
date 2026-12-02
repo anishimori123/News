@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.48** | 2026-12-01 | 🆕 **🫂 Who gets a player to 100%? The people around Japanese athletes abroad** | New topic page "Who gets a player to 100%? The people around Japanese athletes abroad": the four kinds of people (daily companion, mentor, family, agent), who had whom across about 35 athletes, what agents really do, the interpreter as bridge or wall, young players with no big contract, soccer, and what research says. | 21 | 123,793 | about 50 minutes (six research helpers, about 130 pages opened) |
 | **v0.4.47** | 2026-12-01 |  | "Japanese players at the Yankees": new chapter on Kosei Hiroike, the university pitcher the Yankees signed on 30 November 2026, and a one-place list of the lessons. | 20 | 119,343 | about 10 minutes |
 | **v0.4.46** | 2026-12-01 |  | "Japanese players at the Yankees": Igawa's minor-league years (chart, year-by-year table, small stories) and Irabu's good stories and how he adapted to New York. | 20 | 118,772 | about 15 minutes |
 | **v0.4.45** | 2026-12-01 |  | "Japanese players at the Yankees": second research round added. A "what the press said" table for each player, a new chapter on how the story was told country by country, the interpreters, many items upgraded from headline-only to confirmed, and several corrections. | 20 | 117,989 | about 45 minutes (six more helpers reading about 130 pages) |
@@ -85,6 +86,21 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.48 — 2026-12-01
+**Summary:** New topic page "Who gets a player to 100%? The people around Japanese athletes abroad": the four kinds of people (daily companion, mentor, family, agent), who had whom across about 35 athletes, what agents really do, the interpreter as bridge or wall, young players with no big contract, soccer, and what research says.  
+**New pages:** 🫂 Who gets a player to 100%? The people around Japanese athletes abroad  
+**Pages on site:** 21  
+**Words on site:** 123793  
+**Time spent:** about 50 minutes (six research helpers, about 130 pages opened)
+
+**What changed**
+- New page `Agents/support-circle`.
+- Yankees page: interpreter details corrected (George Rose was hired by the general manager for 1998; two names for Igawa's interpreter; Ichiro's interpreter added); more on Kosei Hiroike; links.
+- Bridging page: link added.
+
+**Why**
+- The owner asked who really helps Japanese players perform abroad and what part agents play, drawing on his own experience of living between two cultures.
 
 ## v0.4.47 — 2026-12-01
 **Summary:** "Japanese players at the Yankees": new chapter on Kosei Hiroike, the university pitcher the Yankees signed on 30 November 2026, and a one-place list of the lessons.  

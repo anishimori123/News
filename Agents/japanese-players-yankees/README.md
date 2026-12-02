@@ -338,11 +338,11 @@ An agent is the person who negotiates a player's contract and speaks to the club
 #### The interpreters: the people in the middle every day
 | Player | Interpreter | What we know | Mark | Source |
 |---|---|---|---|---|
-| Irabu | George Rose | Later ran the Yankees' Japan business office. Irabu reportedly used part of his first World Series bonus to pay off most of Rose's student loans. | 🟡 Whiting; a blog | [link](https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/) |
+| Irabu | George Rose | Hired by Cashman for 1998 after a mutual acquaintance said he spoke Japanese; he left business school within a week. He handled Irabu's feuds with reporters and explained the owner's remarks to him. Irabu paid off his student loans (REPORTED $50,000). He later ran the Yankees' Japan office. | ✅ Whiting; Sports Illustrated | [link](https://robertwhiting.substack.com/p/rip-george-rose-translator-for-hideki) |
 | Matsui | Roger Kahlon | Stood beside him on the field and in the clubhouse, played catch with him, collected balls in practice. | ✅ New York Times, 2007 | [link](https://listserv.linguistlist.org/pipermail/lgpolicy-list/2007-February/004447.html) |
-| Igawa | Yumi Watanabe | A former Yankees security employee; stayed a few steps from Igawa, even in the bullpen. In the minors an interpreter rode the team bus with him. | ✅ | [link](https://listserv.linguistlist.org/pipermail/lgpolicy-list/2007-February/004447.html) |
+| Igawa | Yumi Watanabe (2007); Subaru Takeshita (named in 2011) | A former Yankees security employee; stayed a few steps from Igawa, even in the bullpen. In the minors an interpreter rode the team bus with him. | 🟡 two names in two reports | [link](https://listserv.linguistlist.org/pipermail/lgpolicy-list/2007-February/004447.html) |
 | Tanaka | Shingo Horie | With him from the day he arrived; chosen by Tanaka and paid by the club under the contract. | ✅ AP, 2016 | [link](https://www.juneauempire.com/news/accustomed-to-us-life-yankees-tanaka-now-one-of-the-guys) |
-| Kuroda, Ichiro | Not confirmed | In May 2014 Tanaka, Kuroda and Ichiro each travelled with his own interpreter, three in all. Names not confirmed. | ✅ / not confirmed | [link](https://www.mlb.com/news/barry-m-bloom-yankees-counting-on-japanese-trio-to-deliver/c-75994244) |
+| Kuroda, Ichiro | Ichiro: Allen Turner. Kuroda: not confirmed | Turner had been with Ichiro in Seattle and moved his family to New York in 2012 at Ichiro's request; he was listed as bullpen catcher because interpreters were then barred from the field. | ✅ / not confirmed | [link](https://www.foxsports.com/stories/other/turner-does-more-than-bridge-language-gap-for-ichiro-marlins) |
 
 ## 🚪 9. The ones who said no
 Since Tanaka, the Yankees have chased the biggest Japanese names and lost each time.
@@ -391,6 +391,9 @@ After six seasons without a Japanese player and a run of lost bidding wars, the 
 - For Hiroike the lessons on this page apply at full strength. He has no star's contract: no personal interpreter clause, no no-trade right. Igawa's bus rides are his starting point, not his fall.
 - The real test of a 'new era' is whether a top Japanese star chooses New York again. That has not happened since Tanaka in 2014.
 - One thing in his favour: he arrives young, will learn English in the system, and nobody expects him to win in his first month. That removes the pressure that sank Irabu and Igawa.
+
+#### More about him
+- Born 2004 in Hiroshima; vice-captain at Keio. 29 university league games, 3.12 ERA. He says he decided alone and names no agent. His father, a former professional pitcher, says the road is very hard. Full detail on the 'Who gets a player to 100%?' page. ([source](https://anishimori123.github.io/News/agents/support-circle.html))
 
 ## 🏢 11. The system behind it, and the fair comparison
 Is the dry treatment aimed at Japanese players, or is it just the Yankees? The record says: it is just the Yankees.
@@ -474,6 +477,7 @@ This part is my analysis, not fact. It is drawn from the seven cases above and t
 - 6. What fans remember is the exit, not the pay. That memory now costs the Yankees when they recruit, even though no player has said so on the record.
 
 ## 🔗 14. Related pages on this site
+- Who gets a player to 100%? The people around Japanese athletes abroad: mentors, daily companions, family and agents across about 35 athletes. ([source](https://anishimori123.github.io/News/agents/support-circle.html))
 - Hideki Matsui: the full story, including whether the Yankees treated him right. ([source](https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html))
 - Arn Tellem: agent of Matsui and Igawa. ([source](https://anishimori123.github.io/News/agents/arn-tellem.html))
 - Jean Afterman: from Irabu's lawyer to Yankees executive. ([source](https://anishimori123.github.io/News/agents/jean-afterman.html))
