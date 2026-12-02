@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.45** | 2026-12-01 |  | "Japanese players at the Yankees": second research round added. A "what the press said" table for each player, a new chapter on how the story was told country by country, the interpreters, many items upgraded from headline-only to confirmed, and several corrections. | 20 | 117,989 | about 45 minutes (six more helpers reading about 130 pages) |
 | **v0.4.44** | 2026-12-01 | 🆕 **🗽 Japanese players at the Yankees** | New topic page "Japanese players at the Yankees": all seven players, a who-was-there-when chart, value and pay charts, the agents behind each player, the stars who said no, a fair comparison with non-Japanese stars, and an honest view of what a Japanese player needs to survive in America. | 20 | 114,803 | about 1 hour (six research helpers, then checking and writing) |
 | **v0.4.43** | 2026-11-30 |  | Matsui page: new chapter "Ichiro and Matsui: from distance to friendship (2024 onward)". | 19 | 109,856 | about 10 minutes |
 | 🤖 **v0.4.42** | 2026-11-30 |  | Matsui page, Oda chapter: added what Darvish, Tanaka and Oda's coach say about going straight at 18, and the MLB rule changes (lockout, proposed international draft) that could block him. | 19 | 109,421 | about 15 minutes |
@@ -82,6 +83,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.45 — 2026-12-01
+**Summary:** "Japanese players at the Yankees": second research round added. A "what the press said" table for each player, a new chapter on how the story was told country by country, the interpreters, many items upgraded from headline-only to confirmed, and several corrections.  
+**Pages on site:** 20  
+**Words on site:** 117989  
+**Time spent:** about 45 minutes (six more helpers reading about 130 pages)
+
+**What changed**
+- Press tables for Irabu, Igawa, Kuroda, Ichiro and Tanaka; new chapter "How the story was told, country by country" (USA, Japan, South Korea, Taiwan, Latin America).
+- Corrections: the Irabu insult is dated 1 April 1999 from the next day's AP report, and no apology is on record; Kuroda's 2012 pay confirmed; Igawa's refused returns to Japan confirmed by three sources; Yankees' $300m Yamamoto offer confirmed by the owner; Damon's offers in the Matsui winter.
+- Added: interpreters table; Cashman's own explanation for not keeping Tanaka; Ichiro's 2025 Hall of Fame thanks; the Yankees' November 2026 meeting with Shoki Oda.
+
+**Why**
+- The owner asked what news, interviews and documents said about these players internationally, and that the helpers miss nothing.
 
 ## v0.4.44 — 2026-12-01
 **Summary:** New topic page "Japanese players at the Yankees": all seven players, a who-was-there-when chart, value and pay charts, the agents behind each player, the stars who said no, a fair comparison with non-Japanese stars, and an honest view of what a Japanese player needs to survive in America.  

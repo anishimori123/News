@@ -31,6 +31,10 @@
   [
    "Since 2020",
    "No Japanese player on the major-league roster for six seasons (2021–2026, my count)"
+  ],
+  [
+   "Sources",
+   "About 150 articles opened across two research rounds, in five languages. Headline-only items are marked 🟡."
   ]
  ],
  "sections": [
@@ -334,27 +338,35 @@
       },
       {
        "cells": [
-        "Spring 1999",
-        "After he failed to cover first base, owner George Steinbrenner called him a 'fat toad' in public. He was briefly kept off a team trip. An apology two days later is reported, not confirmed.",
-        "✅ insult / 🟡 apology"
+        "1 Apr 1999",
+        "In a practice game in Tampa he did not cover first base. Owner George Steinbrenner called him a 'fat toad' (the wire service left one cruder word out), gave his weight as 252 pounds and said that was not a Yankee. He was left behind when the team left camp.",
+        "✅ AP, next day"
        ],
-       "url": "https://www.nbcsports.com/mlb/news/today-in-baseball-history-yankees-trade-for-hideki-irabu"
+       "url": "https://archive.seattletimes.com/archive/?date=19990402&slug=2952857"
+      },
+      {
+       "cells": [
+        "After the insult",
+        "No apology appears in any report I could open. What is reported: a clear-the-air meeting in the manager's office with Steinbrenner, and Irabu sending the owner a mechanical toad for his birthday in July, which the owner kept.",
+        "🟡 SI 2017 and Number 2023"
+       ],
+       "url": "https://www.si.com/mlb/2017/08/01/hideki-irabu"
       },
       {
        "cells": [
         "1999",
-        "11–7, 4.84 ERA. Left off the first playoff round; gave up 8 runs in his only postseason game.",
+        "Dropped from the starting group in April. Before a 7 May start the stand-in manager, Don Zimmer, told him to find other work if he could not take the pressure (a Japanese reporter's account). Finished 11–7, 4.84 ERA. Left off the first playoff round; gave up 8 runs in his only postseason game.",
         "✅"
        ],
-       "url": "https://number.bunshun.jp/articles/-/857998"
+       "url": "https://number.bunshun.jp/articles/-/861703"
       },
       {
        "cells": [
         "22 Dec 1999",
-        "Traded to Montreal.",
+        "Traded to Montreal by general manager Brian Cashman. Irabu agreed to give up his no-trade right. Cashman said he had shown flashes of brilliance alongside hard times.",
         "✅"
        ],
-       "url": "https://number.bunshun.jp/articles/-/857998"
+       "url": "https://www.cbsnews.com/news/yankees-irabu-traded-to-expos"
       },
       {
        "cells": [
@@ -363,6 +375,108 @@
         "✅"
        ],
        "url": "https://www.baseball-reference.com/bullpen/Hideki_Irabu"
+      }
+     ]
+    },
+    {
+     "heading": "What the press said (opened and read)",
+     "kind": "table",
+     "headers": [
+      "Date",
+      "Outlet",
+      "Country, language",
+      "What it said"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "2 Apr 1999",
+        "Associated Press (in the Seattle Times)",
+        "USA, English",
+        "News: the insult, softened with a word left out, framed as an owner's outburst about motivation."
+       ],
+       "url": "https://archive.seattletimes.com/archive/?date=19990402&slug=2952857"
+      },
+      {
+       "cells": [
+        "3 May 1999",
+        "Sports Illustrated",
+        "USA, English",
+        "Feature on the club's press officer; lists the insult as one more public-relations fire. Zimmer objected to the owner's ranting."
+       ],
+       "url": "https://vault.si.com/vault/1999/05/03/the-hottest-seat-in-sports-no-one-says-its-easy-being-george-steinbrenners-public-relations-man"
+      },
+      {
+       "cells": [
+        "8 Jun 1998",
+        "Sports Illustrated",
+        "USA, English",
+        "Irabu led the league with a 1.48 ERA. Recalls 1997: overhyped, overweight, harsh headlines, even mocked on a TV comedy."
+       ],
+       "url": "https://vault.si.com/vault/1998/06/08/inside-baseball"
+      },
+      {
+       "cells": [
+        "22 Dec 1999",
+        "CBS / AP",
+        "USA, English",
+        "The Montreal trade; Montreal's side optimistic."
+       ],
+       "url": "https://www.cbsnews.com/news/yankees-irabu-traded-to-expos"
+      },
+      {
+       "cells": [
+        "14 Jul 2010",
+        "Christian Science Monitor",
+        "USA, English",
+        "At Steinbrenner's death: his remarks about Japanese players made him disliked in Japan, and the Irabu insult still rankled there."
+       ],
+       "url": "https://proof.csmonitor.com/World/Global-News/2010/0714/George-Steinbrenner-Why-The-Boss-was-notorious-in-Japan"
+      },
+      {
+       "cells": [
+        "29 Jul 2011",
+        "Bleacher Report (column)",
+        "USA, English",
+        "Attacks a New York Post piece that tied Irabu's decline to the owner's abuse; cites a Daily News writer who blamed conditioning and effort."
+       ],
+       "url": "https://bleacherreport.com/articles/784598-hideki-irabu-the-new-york-post-takes-an-unfair-swipe-at-george-steinbrenner"
+      },
+      {
+       "cells": [
+        "1 Aug 2011",
+        "Robert Whiting (Slate; from his 2004 book)",
+        "USA/Japan, English",
+        "Tabloids turned on him within weeks in 1997; he feuded with Japanese reporters; Jeter, Cone and Wells tried to include him."
+       ],
+       "url": "https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/"
+      },
+      {
+       "cells": [
+        "Jun 2014",
+        "Weekly Gendai (his last interviewer)",
+        "Japan, Japanese",
+        "After the insult he sulked and lost his place; late in life he spoke of wanting to return to Japan."
+       ],
+       "url": "https://gendai.media/articles/-/39466"
+      },
+      {
+       "cells": [
+        "1 Aug 2017",
+        "Sports Illustrated (long feature)",
+        "USA, English",
+        "Sympathetic re-reading: isolation and identity, and a record better than his reputation. Confirms both Pitcher of the Month awards (May 1998: 4–1, 1.44; July 1999: 4–0, 2.64)."
+       ],
+       "url": "https://www.si.com/mlb/2017/08/01/hideki-irabu"
+      },
+      {
+       "cells": [
+        "6 Jul 2023",
+        "Number (former Yankees beat reporter)",
+        "Japan, Japanese",
+        "First-hand: he confronted Japanese reporters and struck one, who later became a drinking friend; the Japanese press pack vanished the day he was traded."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/857997"
       }
      ]
     },
@@ -460,10 +574,10 @@
       {
        "cells": [
         "Dec 2006",
-        "Five-year, $20 million contract (REPORTED).",
-        "✅ in substance"
+        "Five-year, $20 million contract: $4 million a year plus up to $500,000 a year in bonuses (REPORTED by AP). He had dinner with Cashman, who reportedly promised full support.",
+        "✅ as reported"
        ],
-       "url": "https://en.wikipedia.org/wiki/Kei_Igawa"
+       "url": "https://www.espn.com/mlb/news/story?id=2709694"
       },
       {
        "cells": [
@@ -472,6 +586,14 @@
         "✅ his own account"
        ],
        "url": "https://number.bunshun.jp/articles/-/862894?page=2"
+      },
+      {
+       "cells": [
+        "Feb 2007",
+        "The club hired him an interpreter, Yumi Watanabe, a former Yankees security employee. The Yankees planned to spend about $300,000 on interpreters that year (REPORTED).",
+        "✅ New York Times, 25 Feb 2007 (reposted copy)"
+       ],
+       "url": "https://listserv.linguistlist.org/pipermail/lgpolicy-list/2007-February/004447.html"
       },
       {
        "cells": [
@@ -485,7 +607,7 @@
        "cells": [
         "Aug 2007",
         "San Diego claimed him on waivers. The general manager, Brian Cashman, was ready to let him go, but ownership refused.",
-        "🟡 New York Times 2011, seen second-hand"
+        "✅ two blogs at the time and later, plus the 2011 New York Times feature (second-hand)"
        ],
        "url": "https://riveraveblues.com/2011/07/it-was-a-disaster-we-failed-52942/"
       },
@@ -500,18 +622,18 @@
       {
        "cells": [
         "2008 and 2009",
-        "Cashman twice arranged a return to a Japanese club. Igawa said no both times, though told he would not be called up again.",
-        "🟡 same New York Times piece"
+        "Cashman twice arranged a return to a Japanese club. Igawa said no both times, though told he would not be called up again. He confirmed in 2017 that Japanese clubs had made offers and he chose to stay. The clubs are not named anywhere.",
+        "✅ three sources"
        ],
-       "url": "https://riveraveblues.com/2011/07/it-was-a-disaster-we-failed-52942/"
+       "url": "https://sports.yahoo.co.jp/column/detail/201711240001-spnavi?p=2"
       },
       {
        "cells": [
         "2009–11",
-        "Never called up. He lived in Manhattan and travelled to his minor-league park each day.",
-        "🟡"
+        "Never called up. He lived in Manhattan and drove over two hours to his minor-league park each day, still paid $4 million a year. On 21 July 2009 he set Scranton's record for career wins.",
+        "✅"
        ],
-       "url": "https://riveraveblues.com/2011/07/it-was-a-disaster-we-failed-52942/"
+       "url": "https://www.daily.co.jp/baseball/flash/20131011407.shtml"
       },
       {
        "cells": [
@@ -532,7 +654,7 @@
      ]
     },
     {
-     "heading": "His own words (2024)",
+     "heading": "His own words (2017 to 2026)",
      "kind": "list",
      "rows": [
       [
@@ -546,7 +668,116 @@
       [
        "He says the American years widened his view and made baseball more fun. I found no statement from him that he was badly treated.",
        "https://number.bunshun.jp/articles/-/862894"
+      ],
+      [
+       "2024: on ten-hour bus rides he took the fold-down seat so his interpreter could have a proper one, and paid the difference to have a single hotel room.",
+       "https://number.bunshun.jp/articles/-/862894?page=3"
+      ],
+      [
+       "2026 (TV, reported by a tabloid): the general manager told him to switch to an underhand delivery or he would not be called up, and ran everything by numbers. He regrets not bringing a trainer who could explain his pitching. He also blames his own ability and apologises. 🟡",
+       "https://www.tokyo-sports.co.jp/articles/-/386788"
+      ],
+      [
+       "Nov 2026: under the old posting rules he could talk only to the top bidder, so his one demand was a major-league contract. When he was sent down, he was struck that the club had paid so much without studying him.",
+       "https://bunshun.jp/articles/-/93517?page=2"
+      ],
+      [
+       "He never names Cashman in these interviews; he says 'the GM'.",
+       "https://bunshun.jp/articles/-/93517"
       ]
+     ]
+    },
+    {
+     "heading": "What the press said (opened and read)",
+     "kind": "table",
+     "headers": [
+      "Date",
+      "Outlet",
+      "Country, language",
+      "What it said"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "25 Dec 2006",
+        "Japan Times",
+        "Japan, English",
+        "He flew home after agreeing terms: toured the stadium, passed a medical, dined with Cashman."
+       ],
+       "url": "https://japantimes.co.jp/sports/2006/12/25/baseball/mlb/igawa-yankees-reach-agreement"
+      },
+      {
+       "cells": [
+        "19 Apr 2007",
+        "Number",
+        "Japan, Japanese",
+        "Hopeful preview: a good spring, and he talks about pitching his own way."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/12256"
+      },
+      {
+       "cells": [
+        "Aug 2007",
+        "River Ave. Blues (Yankees blog)",
+        "USA, English",
+        "San Diego, which had tried in July, put in a waiver claim."
+       ],
+       "url": "https://riveraveblues.com/2007/08/padres-working-on-deal-for-igawa-922/"
+      },
+      {
+       "cells": [
+        "2 Aug 2009",
+        "Japan Times",
+        "Japan, English",
+        "'Forgotten Igawa': most of three seasons in Triple-A."
+       ],
+       "url": "https://www.japantimes.co.jp/sports/2009/08/02/baseball/forgotten-igawa-continues-to-toil-for-yanks-in-minors"
+      },
+      {
+       "cells": [
+        "23–24 Jul 2011",
+        "New York Times feature 'The Lost Yankee' (read second-hand)",
+        "USA, English",
+        "The commute, the two refused returns, and Cashman's admission of failure."
+       ],
+       "url": "https://riveraveblues.com/2011/07/it-was-a-disaster-we-failed-52942/"
+      },
+      {
+       "cells": [
+        "Jul 2011",
+        "Daily Sports",
+        "Japan, Japanese",
+        "Relays the Times feature and adds a sharper Japanese word for it: being kept without being used."
+       ],
+       "url": "https://www.daily.co.jp/baseball/flash/20131011407.shtml"
+      },
+      {
+       "cells": [
+        "29 Mar 2012",
+        "Japan Times",
+        "Japan, English",
+        "Orix signs the 'Yankees bust'; no American offers came."
+       ],
+       "url": "https://japantimes.co.jp/sports/2012/03/29/baseball/japanese-baseball/buffaloes-sign-yankees-bust-igawa"
+      },
+      {
+       "cells": [
+        "Jul 2014",
+        "River Ave. Blues (retrospective)",
+        "USA, English",
+        "Doubts existed before the bid: a hitter who faced him, an unnamed scout, and the Yankees' own bullpen catcher. Cashman had rated him like a cheaper Ted Lilly (from Joe Torre's book)."
+       ],
+       "url": "https://cdn.riveraveblues.com/2014/07/guest-post-the-ultimate-kei-igawa-retrospective-105897/"
+      },
+      {
+       "cells": [
+        "27 Jan 2025",
+        "Sportiva",
+        "Japan, Japanese",
+        "The deal still appears on lists of the worst Yankees contracts."
+       ],
+       "url": "https://sportiva.shueisha.co.jp/clm/baseball/mlb/2025/01/27/post_7/?page=2"
+      }
      ]
     },
     {
@@ -586,8 +817,8 @@
       {
        "cells": [
         "Jan 2012",
-        "One-year deal (amount usually given as $10 million; not checked).",
-        "🟡"
+        "One-year deal: $10 million plus $1 million in bonuses (REPORTED).",
+        "✅ as reported"
        ],
        "url": "https://www.cbsnews.com/newyork/news/yankees-get-their-guy-agree-to-1-year-deal-with-kuroda"
       },
@@ -634,10 +865,85 @@
       {
        "cells": [
         "Dec 2014",
-        "Went home to the Hiroshima Carp for about $3.3 million (REPORTED). San Diego had reportedly offered about $18 million.",
+        "Went home to the Hiroshima Carp for about ¥400 million, roughly $3.3 million (ESTIMATE). San Diego made a serious push; a Japanese report said $18 million, which a Padres source called somewhat high. The Yankees made no qualifying offer this time, unlike the two winters before, and built their rotation without him.",
         "✅ move / 🟡 figures"
        ],
-       "url": "https://abc7ny.com/post/hiroki-kuroda-to-return-to-japan/451925/"
+       "url": "https://www.daily.co.jp/opinion-d/2015/01/16/0007661931.shtml"
+      }
+     ]
+    },
+    {
+     "heading": "What the press said (opened and read)",
+     "kind": "table",
+     "headers": [
+      "Date",
+      "Outlet",
+      "Country, language",
+      "What it said"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "20 Feb 2014",
+        "MLB.com",
+        "USA, English",
+        "He nearly retired; Andy Pettitte pitching at 41 persuaded him to do one more year."
+       ],
+       "url": "https://www.mlb.com/news/andy-pettitte-mariano-rivera-inspire-hiroki-kuroda-to-come-back-to-yankees/c-68032696"
+      },
+      {
+       "cells": [
+        "27 Dec 2014",
+        "MLB.com",
+        "USA, English",
+        "The Yankees were unsure of his plans and had already filled the rotation. Best ERA by a Yankees starter with 50 starts since Ron Guidry."
+       ],
+       "url": "https://mlb.com/news/hiroki-kuroda-reportedly-to-pitch-in-japan-for-2015-season/c-104977716"
+      },
+      {
+       "cells": [
+        "27 Dec 2014",
+        "Japan Times",
+        "Japan, English",
+        "The Yankees 'reportedly hoped' to keep him; he could have earned about five times as much in America."
+       ],
+       "url": "https://www.japantimes.co.jp/sports/2014/12/27/baseball/japanese-baseball/kuroda-returning-carp/"
+      },
+      {
+       "cells": [
+        "29 Dec 2014",
+        "Sports Illustrated",
+        "USA, English",
+        "Possibly the most successful Japanese pitcher in the majors, start for start; never an All-Star."
+       ],
+       "url": "https://www.si.com/mlb/2014/12/29/hiroki-kuroda-japan-yankees-dodgers-hideo-nomo"
+      },
+      {
+       "cells": [
+        "16 Jan 2015",
+        "Daily Sports (column)",
+        "Japan, Japanese",
+        "Reads the missing qualifying offer as a sign the Yankees' interest had cooled, and a likely factor in his choice."
+       ],
+       "url": "https://www.daily.co.jp/opinion-d/2015/01/16/0007661931.shtml"
+      },
+      {
+       "cells": [
+        "27 Jan 2015",
+        "Number",
+        "Japan, Japanese",
+        "Yankees management understood he might retire and waited on him; American media sent respectful farewells."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/822542"
+      },
+      {
+       "cells": [
+        "Apr 2015",
+        "Nippon.com",
+        "Japan, English",
+        "Heart over money: one-fifth of his Yankees salary, announced at Christmas."
+       ],
+       "url": "https://www.nippon.com/en/currents/d00172/"
       }
      ]
     },
@@ -652,6 +958,24 @@
       [
        "The one-year deals look like his own preference, so he could decide each winter whether to go home.",
        "https://www.mlbtraderumors.com/2012/11/hiroki-kuroda-open-to-a-one-year-contract.html"
+      ]
+     ]
+    },
+    {
+     "heading": "His own words",
+     "kind": "list",
+     "rows": [
+      [
+       "2012: re-signing was a hard choice between offers; he wanted to chase a title with the same team-mates.",
+       "https://www.cbsnews.com/newyork/news/yankees-get-their-guy-agree-to-1-year-deal-with-kuroda"
+      ],
+      [
+       "2015: he chose Hiroshima because each pitch would carry more meaning there.",
+       "https://www.nippon.com/en/currents/d00172/"
+      ],
+      [
+       "2023: in America he was first thrown by team-mates turning up in the other dugout the next day.",
+       "https://number.bunshun.jp/articles/-/858122"
       ]
      ]
     }
@@ -674,7 +998,7 @@
       {
        "cells": [
         "23 Jul 2012",
-        "Traded to the Yankees at his own request. That night he batted eighth and was told he would move to left field. He took number 31 and left 51 alone.",
+        "Traded to the Yankees at his own request. Talks began between the two club presidents, above the general managers. That night he batted eighth and was told he would move to left field. He took number 31 and left 51 alone.",
         "✅"
        ],
        "url": "https://www.mlb.com/news/yankees-acquire-ichiro-from-mariners-for-two-prospects-c35428210"
@@ -697,6 +1021,14 @@
       },
       {
        "cells": [
+        "10 Apr 2013",
+        "Manager Joe Girardi said he would rotate the outfield and rest Ichiro every few days. It was the first season his bench time grew. He later said he had got used to reading the line-up card from the bottom.",
+        "✅ Number, 2023"
+       ],
+       "url": "https://number.bunshun.jp/articles/-/859457"
+      },
+      {
+       "cells": [
         "21 Aug 2013",
         "4,000th professional hit. Team-mates left the dugout to greet him at first base. He said their warmth caught him off guard.",
         "✅"
@@ -706,18 +1038,18 @@
       {
        "cells": [
         "Winter 2013–14",
-        "The club signed Jacoby Ellsbury and Carlos Beltran. Ichiro became the fifth outfielder and was talked about in trades.",
-        "🟡"
+        "The club signed Jacoby Ellsbury and Carlos Beltran and raised his name in trade talks. In February Cashman called him 'a player in waiting' but guaranteed his roster place.",
+        "✅"
        ],
-       "url": "https://number.bunshun.jp/articles/-/822651"
+       "url": "https://www.mlb.com/news/barry-bloom-yanks-japanese-star-ichiro-suzuki-could-be-role-player/c-68434294"
       },
       {
        "cells": [
         "2014",
-        "Still played 143 games, hitting .284.",
+        "Meant to be the fifth outfielder, he still started 94 games and hit .284. A blog reports the club tried to trade him to Houston and offered to pay most of his salary (REPORTED).",
         "✅"
        ],
-       "url": "https://www.baseball-reference.com/players/s/suzukic01.shtml"
+       "url": "https://cdn.riveraveblues.com/2014/10/2014-season-review-the-fifth-outfielder-who-played-too-much-109840"
       },
       {
        "cells": [
@@ -734,6 +1066,98 @@
         "🟡 opinion"
        ],
        "url": "https://fansided.com/2015/02/25/report-ichiro-happy-away-joe-girardi-yankees"
+      },
+      {
+       "cells": [
+        "27 Jul 2025",
+        "Hall of Fame speech: he thanked the Yankees, said he enjoyed his two and a half years in pinstripes, and credited Derek Jeter's leadership. The club had put out statements from the owner, Cashman, Jeter and Matsui when he was elected.",
+        "✅"
+       ],
+       "url": "https://www.si.com/mlb/yankees/news/ichiro-suzuki-thanks-new-york-yankees-derek-jeter-hall-fame-speech"
+      }
+     ]
+    },
+    {
+     "heading": "What the press said (opened and read)",
+     "kind": "table",
+     "headers": [
+      "Date",
+      "Outlet",
+      "Country, language",
+      "What it said"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "23 Jul 2012",
+        "EFE wire (Telemetro)",
+        "Panama, Spanish",
+        "Straight report: the Yankees 'surprise' by landing him."
+       ],
+       "url": "https://www.telemetro.com/beisbol/2012/07/23/yanquis-sorprenden-adquisicion-japones-suzuki/1953560.html"
+      },
+      {
+       "cells": [
+        "24 Jul 2012",
+        "Sports Illustrated",
+        "USA, English",
+        "Sceptical: a big name but a small upgrade."
+       ],
+       "url": "https://www.si.com/mlb/2012/07/24/ichiro-suzuki-trade-yankees-mariners"
+      },
+      {
+       "cells": [
+        "1 Dec 2012",
+        "New York Post (via MLB Trade Rumors)",
+        "USA, English",
+        "His agent says talks went silent and he is no longer waiting for the Yankees."
+       ],
+       "url": "https://www.mlbtraderumors.com/2012/12/ichiros-agent-we-dont-care-what-yankees-do.html"
+      },
+      {
+       "cells": [
+        "Apr 2013",
+        "New York Post column (read through a fan blog)",
+        "USA, English",
+        "The front office was not united on a second year; the top of the club wanted him back. 🟡"
+       ],
+       "url": "https://ablogforarod.blogspot.com/2013/04/sherman-reports-what-any-smart-person.html"
+      },
+      {
+       "cells": [
+        "21 Aug 2013",
+        "MLB.com",
+        "USA, English",
+        "Hit 4,000: Jeter and Girardi praise his consistency; he says he does not belong beside Pete Rose and Ty Cobb."
+       ],
+       "url": "https://www.mlb.com/news/ichiro-suzuki-joins-select-group-with-4000th-hit/c-57757974"
+      },
+      {
+       "cells": [
+        "Aug 2013",
+        "Sportiva",
+        "Japan, Japanese",
+        "He kept his routine amid the noise of the Alex Rodriguez scandal."
+       ],
+       "url": "https://sportiva.shueisha.co.jp/clm/baseball/mlb/2013/08/22/4000/"
+      },
+      {
+       "cells": [
+        "8 Dec 2013",
+        "NBC Sports",
+        "USA, English",
+        "A rival executive says the Yankees are offering him in trades."
+       ],
+       "url": "https://www.nbcsports.com/mlb/news/yankees-shopping-ichiro-suzuki"
+      },
+      {
+       "cells": [
+        "6 Nov 2023",
+        "Number",
+        "Japan, Japanese",
+        "Looks closely at Girardi's playing-time decisions, which American reports mostly passed over."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/859457"
       }
      ]
     },
@@ -806,18 +1230,18 @@
       {
        "cells": [
         "2015–19",
-        "Between 11 and 14 wins every year. Kept his contract in 2017 instead of leaving. All-Star again in 2019.",
+        "Between 11 and 14 wins every year. On 3 Nov 2017 he chose to keep the last three years and $67 million, calling it a simple decision. All-Star again in 2019.",
         "✅"
        ],
        "url": "https://www.baseball-reference.com/players/t/tanakma01.shtml"
       },
       {
        "cells": [
-        "Spring 2020",
-        "Flew home to Japan with his family during the pandemic, saying he felt in danger. I have only the headline, not his exact words.",
-        "🟡"
+        "2 Apr 2020",
+        "Statement by tweet and through the club: he had flown home to Japan with his family, worried about the virus, and said there had been a situation in Florida where he was in danger apart from the virus. He never said what it was.",
+        "✅ his statement"
        ],
-       "url": "https://sny.tv/articles/yankees-masahiro-tanaka-flew-back-to-japan-from-us-to-avoid-danger-amid-coronavirus"
+       "url": "https://bleacherreport.com/articles/2884715-yankees-masahiro-tanaka-returned-home-to-japan-because-of-coronavirus-danger"
       },
       {
        "cells": [
@@ -838,18 +1262,128 @@
       {
        "cells": [
         "Jan 2021",
-        "A Japanese magazine said money was the reason: the owner wanted the payroll under the $210 million tax line. The club signed Corey Kluber and traded for Jameson Taillon instead.",
-        "🟡 / ✅"
+        "His side reportedly wanted $15 million or more for one year. A two-year deal was discussed but could not fit under the $210 million tax line. Cashman on radio: money was limited, so he brought in two starters (Corey Kluber and Jameson Taillon) for the price of one; he regretted that Tanaka never got a farewell from the crowd.",
+        "✅ Cashman / 🟡 figures"
        ],
-       "url": "https://number.bunshun.jp/articles/-/846683"
+       "url": "https://www.audacy.com/wtic/sports/cashman-on-tanakas-departure-state-of-yankees-rotation"
       },
       {
        "cells": [
         "28–30 Jan 2021",
-        "Back to Rakuten. He said his first wish had been to re-sign with New York, but he came to see the club was going another way, and that he had unfinished business in the majors.",
+        "Back to Rakuten for two years. He said his first wish had been to re-sign with New York, that he sensed early through his agent they would part, that the tenth anniversary of the 2011 disaster mattered, and that he had unfinished business in the majors.",
         "✅ his words"
        ],
-       "url": "https://www.japantimes.co.jp/sports/2021/02/01/baseball/japanese-baseball/masahiro-tanaka-rakuten"
+       "url": "https://www.daily.co.jp/baseball/2021/01/30/0014043295.shtml"
+      },
+      {
+       "cells": [
+        "2024–25",
+        "Rakuten released him after a pay dispute; he joined the Yomiuri Giants and won his 200th game (Japan and America combined) on 30 Sept 2025. I found no Yankees reaction and no return to Yankee Stadium since he left.",
+        "✅ / none found"
+       ],
+       "url": "https://english.adnkronos.com/2025/10/01/tanaka-becomes-4th-pitcher-to-hit-200-wins-in-japan-u-s-career/"
+      }
+     ]
+    },
+    {
+     "heading": "What the press said (opened and read)",
+     "kind": "table",
+     "headers": [
+      "Date",
+      "Outlet",
+      "Country, language",
+      "What it said"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "22 Jan 2014",
+        "MLB Trade Rumors round-up",
+        "USA, English",
+        "The seventh guaranteed year set the Yankees apart; the Cubs were runner-up. A rival executive credited the pull of Ichiro and Kuroda being there."
+       ],
+       "url": "https://www.mlbtraderumors.com/2014/01/masahiro-tanaka-reactions-and-fallout.html"
+      },
+      {
+       "cells": [
+        "29 Mar 2016",
+        "Associated Press",
+        "USA, English",
+        "Settled in: walks Manhattan unrecognised, small talk in English. Interpreter Shingo Horie handles detailed baseball talk; the pitching coach credits him with the 'little nuances'."
+       ],
+       "url": "https://www.juneauempire.com/news/accustomed-to-us-life-yankees-tanaka-now-one-of-the-guys"
+      },
+      {
+       "cells": [
+        "8 Oct 2020",
+        "MLB.com",
+        "USA, English",
+        "Asked if he had thrown his last pitch as a Yankee, he said the thought had not crossed his mind."
+       ],
+       "url": "https://www.mlb.com/news/masahiro-tanaka-on-future-with-yankees"
+      },
+      {
+       "cells": [
+        "18 Jan 2021",
+        "Number",
+        "Japan, Japanese",
+        "Detailed arithmetic on the luxury tax as the barrier to a reunion both sides wanted."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/846683?page=2"
+      },
+      {
+       "cells": [
+        "Jan 2021",
+        "YES Network (the Yankees' own channel)",
+        "USA, English",
+        "Talks 'never gained much traction'."
+       ],
+       "url": "https://www.yesnetwork.com/yankees/news/new-york-yankees-bid-farewell-to-masahiro-tanaka"
+      },
+      {
+       "cells": [
+        "30 Jan 2021",
+        "Kyodo",
+        "Japan, English",
+        "He had good offers from American clubs, but none beat Rakuten's; wants Olympic gold."
+       ],
+       "url": "https://japantoday.com/category/sports/update2-baseball-10th-quake-anniv.-motivated-pitcher-tanaka-to-return-to-japan"
+      },
+      {
+       "cells": [
+        "1 Feb 2021",
+        "Sportiva",
+        "Japan, Japanese",
+        "Two reasons the Yankees let him go: the payroll cut after a season without fans, and a taste for pitchers with more upside."
+       ],
+       "url": "https://sportiva.shueisha.co.jp/clm/baseball/npb/2021/02/01/post_17/"
+      },
+      {
+       "cells": [
+        "1 Feb 2021",
+        "Sports Kyunghyang",
+        "South Korea, Korean",
+        "Reads his return through the national team: a stronger Japan for the Olympics."
+       ],
+       "url": "https://sports.khan.co.kr/article/202102012300003/amp"
+      },
+      {
+       "cells": [
+        "29 Mar 2021",
+        "Audacy (WFAN)",
+        "USA, English",
+        "Relays a Japanese weekly's story, machine-translated, about why the family left. Cashman said he knew Tanaka 'experienced something' but had not been told this. 🟡 not confirmed as Tanaka's own words"
+       ],
+       "url": "https://www.audacy.com/wtic/sports/masahiro-tanaka-returned-to-japan-due-to-discrimination"
+      },
+      {
+       "cells": [
+        "26 Dec 2024",
+        "TVBS",
+        "Taiwan, Chinese",
+        "Factual report of his move to the Giants; the Yankees years as one line of background."
+       ],
+       "url": "https://news.tvbs.com.tw/sports/2730935"
       }
      ]
     },
@@ -870,8 +1404,8 @@
        "https://www.nikkan-gendai.com/articles/view/sports/280775/2"
       ],
       [
-       "Whether the Yankees made any offer at all in 2020–21: not found.",
-       ""
+       "Whether the Yankees made a formal offer in 2020–21 is still not confirmed either way. The nearest facts: a two-year deal was discussed, talks never gained traction, and he sensed early they would part.",
+       "https://www.mlbtraderumors.com/2021/01/masahiro-tanaka-rumors-15-million-one-year-return-japan-npb.html"
       ]
      ]
     }
@@ -896,10 +1430,10 @@
        "cells": [
         "Irabu",
         "Don Nomura, with lawyer Jean Afterman",
-        "Backed his refusal to go to San Diego and steered him to New York. Afterman later crossed over and became a Yankees assistant general manager.",
+        "Backed his refusal to go to San Diego and steered him to New York. Later, Cashman would ask Nomura to fly in when there were problems. Afterman, while still on Irabu's side, pushed back when the owner demanded answers about his struggles; in December 2001 she joined the Yankees as assistant general manager.",
         "✅"
        ],
-       "url": "https://www.nbcsports.com/mlb/news/today-in-baseball-history-yankees-trade-for-hideki-irabu"
+       "url": "https://abc7ny.com/post/will-jean-afterman-be-baseballs-first-female-gm-the-sport-should-be-so-lucky/1863990/"
       },
       {
        "cells": [
@@ -995,6 +1529,63 @@
        "https://anishimori123.github.io/News/agents/overview.html"
       ]
      ]
+    },
+    {
+     "heading": "The interpreters: the people in the middle every day",
+     "kind": "table",
+     "headers": [
+      "Player",
+      "Interpreter",
+      "What we know",
+      "Mark"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Irabu",
+        "George Rose",
+        "Later ran the Yankees' Japan business office. Irabu reportedly used part of his first World Series bonus to pay off most of Rose's student loans.",
+        "🟡 Whiting; a blog"
+       ],
+       "url": "https://tokyojunkie.com/2024/04/24/pitching-from-behind-the-sad-road-of-japanese-pitcher-hideki-irabu/"
+      },
+      {
+       "cells": [
+        "Matsui",
+        "Roger Kahlon",
+        "Stood beside him on the field and in the clubhouse, played catch with him, collected balls in practice.",
+        "✅ New York Times, 2007"
+       ],
+       "url": "https://listserv.linguistlist.org/pipermail/lgpolicy-list/2007-February/004447.html"
+      },
+      {
+       "cells": [
+        "Igawa",
+        "Yumi Watanabe",
+        "A former Yankees security employee; stayed a few steps from Igawa, even in the bullpen. In the minors an interpreter rode the team bus with him.",
+        "✅"
+       ],
+       "url": "https://listserv.linguistlist.org/pipermail/lgpolicy-list/2007-February/004447.html"
+      },
+      {
+       "cells": [
+        "Tanaka",
+        "Shingo Horie",
+        "With him from the day he arrived; chosen by Tanaka and paid by the club under the contract.",
+        "✅ AP, 2016"
+       ],
+       "url": "https://www.juneauempire.com/news/accustomed-to-us-life-yankees-tanaka-now-one-of-the-guys"
+      },
+      {
+       "cells": [
+        "Kuroda, Ichiro",
+        "Not confirmed",
+        "In May 2014 Tanaka, Kuroda and Ichiro each travelled with his own interpreter, three in all. Names not confirmed.",
+        "✅ / not confirmed"
+       ],
+       "url": "https://www.mlb.com/news/barry-m-bloom-yankees-counting-on-japanese-trio-to-deliver/c-75994244"
+      }
+     ]
     }
    ]
   },
@@ -1016,18 +1607,18 @@
       {
        "cells": [
         "Daisuke Matsuzaka, 2006",
-        "Bid and lost.",
+        "Bid about $32–33 million (REPORTED), third behind Boston and the Mets.",
         "Boston, with a $51.1 million fee.",
-        "🟡"
+        "✅ / 🟡 figure"
        ],
-       "url": "https://www.espn.com/mlb/news/story?id=2678036"
+       "url": "https://www.espn.co.uk/mlb/news/story?id=2662193"
       },
       {
        "cells": [
         "Yu Darvish, 2011",
         "Bid and fell short.",
         "Texas.",
-        "🟡 headline"
+        "✅ that they bid; amount never reported"
        ],
        "url": "https://www.nbcsports.com/mlb/news/yankees-bid-fell-short-for-japanese-right-hander-yu-darvish"
       },
@@ -1043,20 +1634,20 @@
       {
        "cells": [
         "Yoshinobu Yamamoto, 2023",
-        "Two meetings, a number 18 jersey, a video from Matsui. Offer REPORTED: 10 years, $300 million.",
+        "Two meetings, a number 18 jersey, a video from Matsui. The owner, Hal Steinbrenner, later said himself that the offer was $300 million.",
         "Dodgers, 12 years, $325 million (REPORTED). He said the Dodgers' record of winning impressed him most.",
         "✅"
        ],
-       "url": "https://www.mlbtraderumors.com/2023/12/latest-on-yankees-mets-failed-pursuits-of-yoshinobu-yamamoto.html"
+       "url": "https://empiresportsmedia.com/new-york-yankees/yankees-hal-steinbrenner-details-his-tipping-point-on-yoshinobu-yamamoto-sweepstakes"
       },
       {
        "cells": [
         "Roki Sasaki, 2025",
         "One of eight clubs to meet him. Told on 13 January he would not sign.",
-        "Dodgers. No reason given; a reporter suggested the New York media.",
-        "✅ / 🟡 reason"
+        "Dodgers (the other finalists were San Diego and Toronto). His agent said market size was not a factor either way.",
+        "✅"
        ],
-       "url": "https://www.mlb.com/news/roki-sasaki-will-not-sign-with-yankees"
+       "url": "https://www.mlbtraderumors.com/2024/12/wolfe-market-size-isnt-a-factor-in-sasakis-decision.html"
       },
       {
        "cells": [
@@ -1079,20 +1670,29 @@
       {
        "cells": [
         "Kenta Maeda, 2025",
-        "Signed him to a minor-league deal in August. Not called up; he went back to Japan.",
+        "Signed him to a minor-league deal in August. One win, two losses, 7.11 ERA in four Triple-A games; not called up.",
         "Rakuten.",
-        "🟡"
+        "✅"
        ],
-       "url": "https://www.mlb.com/news/kenta-maeda-signed-by-yankees"
+       "url": "https://www.daily.co.jp/mlb/2025/09/02/0019422794.shtml"
       },
       {
        "cells": [
         "Teruaki Sato, Nov 2026",
-        "Cashman said the club had fully scouted him.",
+        "Cashman said the club had fully scouted and graded him and was weighing the grade against the cost. Whether they made an offer is not confirmed; Japanese headlines say the price went beyond their budget. 🟡",
         "Chicago Cubs, announced 27 November 2026.",
         "✅"
        ],
        "url": "https://anishimori123.github.io/News/sports/baseball/teruaki-sato.html"
+      },
+      {
+       "cells": [
+        "Shoki Oda, Nov 2026 (open)",
+        "Met him in Japan on 10 November for about two hours, reportedly longer than other clubs. The group included their international scouting heads and a part-owner, Soichiro Minami.",
+        "Undecided. The Yomiuri Giants, managed by Matsui, hold his Japanese rights. See the Matsui page.",
+        "🟡 The Athletic, via another site"
+       ],
+       "url": "https://clutchpoints.com/mlb/new-york-yankees/yankees-rumors-new-york-fired-up-after-meeting-with-18-year-old-japanese-star"
       }
      ]
     },
@@ -1123,6 +1723,22 @@
       [
        "I found no Japanese player saying on the record that he avoided New York because of how Matsui, Irabu, Igawa or Tanaka were treated.",
        ""
+      ],
+      [
+       "The 2017 'chicken' front page was the newspaper's own framing, not anything Ohtani said; another American outlet called it 'bush league'.",
+       "https://www.nbcsports.com/mlb/news/the-new-york-daily-news-runs-an-idiotic-cover-about-shohei-ohtani"
+      ],
+      [
+       "Cashman, Nov 2025 (relayed in Japanese): he minds having had no Japanese player since Tanaka, and concedes the Dodgers' success draws players there.",
+       "https://www.baseballchannel.jp/mlb/241210/"
+      ],
+      [
+       "In February 2026 the Yankees hired Matt Slater to lead international signings; they keep one scout based in Japan and visit monthly (Cashman to a Japanese reporter).",
+       "https://www.daily.co.jp/mlb/2026/11/11/0021022334.shtml"
+      ],
+      [
+       "Much of the 'New York has lost its appeal' talk in Japan is Japanese sites translating American opinion columns and one fan site; it is not from Japanese players.",
+       "https://www.tokyo-sports.co.jp/articles/-/330661"
       ]
      ]
     }
@@ -1152,6 +1768,18 @@
       [
        "Before 2002, owner George Steinbrenner reportedly kept Yankees players off all-star tours of Japan.",
        "https://sabr.org/?p=202443"
+      ],
+      [
+       "The 2002 Giants deal, as reported at the time: combine scouting and share information on rules and trends. Cashman said it was not connected to Matsui's future. Whether it is still active in 2026: not found.",
+       "https://www.voanews.com/a/a-13-a-2002-11-19-15-ny/296293.html"
+      ],
+      [
+       "Owner George Steinbrenner to Jean Afterman before the Matsui trip: 'You go east', and keep going if you come back without him.",
+       "https://abc7ny.com/post/will-jean-afterman-be-baseballs-first-female-gm-the-sport-should-be-so-lucky/1863990/"
+      ],
+      [
+       "For Yamamoto the club had someone at every one of his starts in 2023, and Cashman flew over and saw his no-hitter.",
+       "https://www.foxsports.com/articles/mlb/the-yankees-hope-chance-meeting-scouting-helps-land-japanese-pitcher-yamamoto"
       ]
      ]
     },
@@ -1191,16 +1819,16 @@
       {
        "cells": [
         "Bernie Williams, 2007",
-        "A 16-year Yankee was offered only a tryout with no guaranteed contract. He declined and never played again."
+        "A 16-year Yankee would not take a minor-league offer and waited for a guaranteed one that never came. He never played again."
        ],
        "url": "https://www.mlbtraderumors.com/2007/02/bernie-wont-tak.html"
       },
       {
        "cells": [
         "Johnny Damon, 2009–10",
-        "The same winter as Matsui. Reportedly turned down a low offer and went to Detroit."
+        "The same winter as Matsui. Earned $13 million in 2009; the Yankees offered $14 million over two years, later $6 million for one (REPORTED). He went to Detroit. A reporter said letting Matsui go had more to do with his knees than his price."
        ],
-       "url": "https://nesn.com/2010/01/report-johnny-damon-declined-6-million-offer-from-yankees"
+       "url": "https://www.mlbtraderumors.com/2010/01/olney-on-the-damon-negotiations.html"
       },
       {
        "cells": [
@@ -1223,11 +1851,139 @@
      "kind": "list",
      "rows": [
       [
-       "Matsui: a one-day contract to retire as a Yankee, an adviser's job, Old-Timers' Day games, ceremonial first pitches.",
-       "https://www.mlb.com/news/yankees-name-hideki-matsui-special-advisor-to-the-general-manager/c-112066328"
+       "Matsui: a one-day contract to retire as a Yankee, an adviser's job, Old-Timers' Day games, ceremonial first pitches. When he became Giants manager in October 2026 the Yankees congratulated him publicly as a club legend.",
+       "https://number.bunshun.jp/articles/-/872422"
       ],
       [
-       "For Irabu, Igawa, Kuroda, Ichiro and Tanaka I found no Yankees honours or invitations. That may be a gap in my search, not proof there were none.",
+       "Ichiro: club statements from the owner, Cashman, Jeter and Matsui when he was elected to the Hall of Fame (22 Jan 2025).",
+       "https://mlb.com/press-release/press-release-statements-regarding-the-elections-of-cc-sabathia-and-ichiro-suzuki-to-the-baseball-hall-of-fame"
+      ],
+      [
+       "For Irabu, Igawa, Kuroda and Tanaka I found no Yankees honours or invitations. That may be a gap in my search, not proof there were none.",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "emoji": "🌏",
+   "title": "How the story was told, country by country",
+   "intro": "The same events read very differently depending on who was writing. This is drawn from about 90 articles the helpers opened, in English, Japanese, Spanish, Korean and Chinese.",
+   "parts": [
+    {
+     "heading": "",
+     "kind": "table",
+     "headers": [
+      "Where",
+      "How it was told",
+      "Example"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "USA: wire services and MLB.com",
+        "Short and factual: who signed, who left, what it cost. Rarely any motive.",
+        "The 1999 insult appeared as a brief item with one word left out."
+       ],
+       "url": "https://archive.seattletimes.com/archive/?date=19990402&slug=2952857"
+      },
+      {
+       "cells": [
+        "USA: New York tabloids and fan sites",
+        "Emotional and personal: pun headlines on Irabu in 1997, the 'chicken' cover on Ohtani in 2017, 'lost mystique' pieces in 2025.",
+        "Another American outlet called the Ohtani cover 'bush league'."
+       ],
+       "url": "https://www.nbcsports.com/mlb/news/the-new-york-daily-news-runs-an-idiotic-cover-about-shohei-ohtani"
+      },
+      {
+       "cells": [
+        "USA: magazines and blogs",
+        "Money and management: '$46 million bust', value per dollar, front-office disagreement. Later pieces turn sympathetic.",
+        "Sports Illustrated's 2017 re-reading of Irabu."
+       ],
+       "url": "https://www.si.com/mlb/2017/08/01/hideki-irabu"
+      },
+      {
+       "cells": [
+        "Japan: sports dailies",
+        "Close access and the player's own words; for Kuroda and Tanaka a moral story of loyalty and home. With Irabu the relationship was hostile on both sides.",
+        "A beat reporter's first-hand account of Irabu."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/857997"
+      },
+      {
+       "cells": [
+        "Japan: magazines (Number, Sportiva)",
+        "Long, personal retrospectives years later: the bench, the bus rides, the loneliness.",
+        "Igawa on the minor-league buses."
+       ],
+       "url": "https://number.bunshun.jp/articles/-/862894?page=3"
+      },
+      {
+       "cells": [
+        "Japan: tabloids (Nikkan Gendai, Tokyo Sports)",
+        "Blame the general manager personally, with unnamed sources; make the Matsui comparison.",
+        "On Tanaka's exit."
+       ],
+       "url": "https://www.nikkan-gendai.com/articles/view/sports/280775/2"
+      },
+      {
+       "cells": [
+        "Japan: English-language press",
+        "Irabu as a pioneer of players' rights; the insult remembered as a slight to Japan.",
+        "Christian Science Monitor with Robert Whiting."
+       ],
+       "url": "https://proof.csmonitor.com/World/Global-News/2010/0714/George-Steinbrenner-Why-The-Boss-was-notorious-in-Japan"
+      },
+      {
+       "cells": [
+        "South Korea",
+        "Read through the national team: what it means for Japan versus Korea.",
+        "Tanaka's return."
+       ],
+       "url": "https://sports.khan.co.kr/article/202102012300003/amp"
+      },
+      {
+       "cells": [
+        "Taiwan",
+        "Factual relays, with the Yankees years as one line.",
+        "Tanaka to the Giants."
+       ],
+       "url": "https://news.tvbs.com.tw/sports/2730935"
+      },
+      {
+       "cells": [
+        "Latin America (Spanish)",
+        "Wire copy: numbers and the 'surprise' angle, no analysis.",
+        "Ichiro's trade."
+       ],
+       "url": "https://www.telemetro.com/beisbol/2012/07/23/yanquis-sorprenden-adquisicion-japones-suzuki/1953560.html"
+      },
+      {
+       "cells": [
+        "UK, Canada",
+        "Nothing distinct found beyond copies of American reports.",
+        ""
+       ],
+       "url": ""
+      }
+     ]
+    },
+    {
+     "heading": "What this tells us (my analysis)",
+     "kind": "list",
+     "rows": [
+      [
+       "The 'dry' Yankees are an American framing; the 'cold' Yankees are a Japanese tabloid framing. The facts underneath are the same: a business decision.",
+       ""
+      ],
+      [
+       "Japanese players speak far more openly years later, in Japanese magazines, than they ever did to American reporters at the time. Igawa's criticism of 'the GM' appeared only in 2026.",
+       ""
+      ],
+      [
+       "The harshest treatment in print came from New York tabloids and, for Irabu, from Japan's own sports dailies. The club itself was usually polite in public.",
        ""
       ]
      ]
@@ -1348,14 +2104,16 @@
   }
  ],
  "unverified": [
-  "Irabu: whether Steinbrenner apologised (one source); his two Pitcher of the Month awards (not checked against the league's list); who traded him to Montreal (Cashman or Steinbrenner).",
-  "Igawa: the San Diego waiver story and the two refused returns to Japan come from a 2011 New York Times article I could not open; I have them second-hand. Which Japanese clubs were involved: not found. Who scouted him: not found.",
-  "Kuroda: the 2012 contract amount ($10 million is the usual figure, not checked); what the Yankees offered in December 2014; the San Diego figure.",
-  "Ichiro: that he accepted conditions before the 2012 trade; that ownership pushed the two-year deal; the claim that he was glad to leave Girardi (a columnist's opinion).",
-  "Tanaka: whether the Yankees made any offer in 2020–21; his exact words about feeling in danger in 2020; reports that his family faced racism (a fan site only, no primary source); a 2025 tabloid claim that he still wants to return to the Yankees.",
+  "Irabu: no apology by Steinbrenner appears in any report I could open (an earlier note that he apologised came from one unopened source). Whether he missed the cover at first base once (AP at the time) or twice (a Japanese reporter's memory). Both Pitcher of the Month awards are confirmed by Sports Illustrated, not by an official league page. What Jeter, Torre and Cashman said when he died: only a headline ('remember Irabu as fun teammate').",
+  "Igawa: which Japanese clubs tried to bring him home in 2008 and 2009; who in the Yankees scouted him (a blog says a former player, Mike Pagliarulo, wrote a report on him); his claim that the general manager told him to pitch underhand rests on his own word in a 2026 TV show reported by a tabloid; what Hanshin did with the fee (one former player said on TV he heard it paid for an indoor practice building: hearsay).",
+  "Kuroda: what the Yankees offered in December 2014, if anything; the amounts he turned down (¥1.5 billion, ¥2.1 billion and $18 million are all reported by different outlets); his agent's fee.",
+  "Ichiro: that he accepted set conditions before the 2012 trade (one unread blog headline says he 'made concessions'); that ownership overruled the baseball staff on the second year (a columnist says the top of the club wanted him; the owner is not named); the claim that he was glad to leave Girardi (a columnist's opinion, no quote).",
+  "Tanaka: whether the Yankees made a formal offer in 2020–21; what the 'danger' in Florida was (he never said); a March 2021 Japanese weekly story about why his family left, which reached American media through machine translation and is not confirmed as his own words; a 2025 tabloid claim that he still wants to return to the Yankees; that no qualifying offer was made (tabloid headline only).",
+  "Teruaki Sato: whether the Yankees made an offer. Shoki Oda: the Yankees' meeting is reported by one outlet and not confirmed by the club.",
+  "Jean Afterman: reports that she moved to an advisory role in 2025 are not verified; the club's own page still lists her as assistant general manager. Her part in the Igawa and Tanaka signings: not found.",
   "Pay totals in the chart are REPORTED figures added together by me. Agents' commission rates are not public except one writer's estimate.",
   "'Six seasons without a Japanese Yankee' is my own count; I did not check the 2026 roster line by line.",
-  "Yankees honours for Japanese players other than Matsui: none found, which may only mean I did not find them.",
+  "Not opened: the New York Times (paywall), including its 2011 Igawa feature and 1997–99 Irabu reports, which I have only second-hand; several pages of multi-page Japanese magazine articles.",
   "Reader comments on Yahoo! News Japan were not read for this page."
  ]
 }
