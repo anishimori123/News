@@ -324,6 +324,9 @@ Why this chapter exists: under a November 2026 article about Seiya Suzuki and th
 - 19 Nov 2026, on TV as Giants manager, about joining the Yankees in 2002: he had kept the wish shut away while he was a Giant, and felt that if he did not decide then he would regret it for ever. ([source](https://news.yahoo.co.jp/articles/338c38c385c297c4366854dcf33bad1d1da92b09))
 - He has never publicly blamed or criticised the Yankees. The strongest words on record are 'sadness and frustration'.
 
+#### The wider picture
+- How the Yankees treated all seven of their Japanese players (Irabu, Igawa, Kuroda, Ichiro, Tanaka and others), with charts, agents and the stars who said no: see the page 'Japanese players at the Yankees'. ([source](https://anishimori123.github.io/News/agents/japanese-players-yankees.html))
+
 ### 🤝 8.2 The Yankees after 2009: guest, adviser, recruiter
 If the club had treated him as badly as some fans believe, the next sixteen years would look different. He kept living in New York, went back to the stadium again and again, and worked for the club for eleven years. What is missing is any sign that the Yankees offered him a job in uniform, and any word on whether he keeps a link now that he manages in Japan.
 

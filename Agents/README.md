@@ -18,6 +18,7 @@ The people behind the moves: football and baseball agents, and how Japanese play
 | 🏯 [Takasago stablemaster 高砂親方（元大関朝潮）](takasago-asashio/README.md) | Sumo: not an agent but the stablemaster who recruited Asashoryu in 1998, was punished for him twice and ended estranged from him | 2026-11-28 |
 | ⚖️ [Arn Tellem アーン・テレム](arn-tellem/README.md) | Baseball: Hideki Matsui's agent for all ten MLB seasons; partner of Don Nomura for Nomo and Darvish; now a Detroit Pistons executive | 2026-11-29 |
 | 🚪 [Jean Afterman ジーン・アフターマン](jean-afterman/README.md) | Not an agent now: the Yankees assistant GM who went to Tokyo for Matsui in 2002; earlier the lawyer beside Don Nomura | 2026-11-29 |
+| 🗽 [Japanese players at the Yankees ヤンキースの日本人選手](japanese-players-yankees/README.md) | Baseball topic: how the Yankees treated Irabu, Matsui, Igawa, Kuroda, Ichiro, Igarashi and Tanaka; charts, agents, the stars who said no, and what a Japanese player needs to survive in America | 2026-12-01 |
 
 Rules for this folder:
 - Professional role and public sources only.

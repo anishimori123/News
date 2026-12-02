@@ -153,6 +153,29 @@ def chart_life(d):
     return "".join(out)
 
 
+def chart_gantt(part):
+    """Who was there when: one bar per row on a shared year axis (part kind "gantt")."""
+    y0, y1, rows = part["start"], part["end"], part["rows"]
+    W, left, right, top, rh = 900, 150, 880, 34, 34
+    sx = lambda y: left + (y - y0) / (y1 - y0) * (right - left)
+    H = top + len(rows) * rh + 10
+    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{E(part.get("heading", "Timeline"))}" class="chart">']
+    for y in range(int(y0), int(y1) + 1):
+        if y % part.get("tick", 2) == 0:
+            out.append(f'<line x1="{sx(y):.1f}" y1="{top - 8}" x2="{sx(y):.1f}" y2="{H - 6}" stroke="#d5dbe8" stroke-width="1"/>')
+            out.append(f'<text x="{sx(y):.1f}" y="{top - 14}" class="tick" text-anchor="middle">{y}</text>')
+    for i, r in enumerate(rows):
+        y = top + i * rh
+        col = r.get("color") or SERIES[i % len(SERIES)]
+        out.append(f'<text x="{left - 10}" y="{y + 17}" class="leg" text-anchor="end">{E(r["label"])}</text>')
+        for a, b in r["spans"]:
+            out.append(f'<rect x="{sx(a):.1f}" y="{y + 3}" width="{max(sx(b) - sx(a), 3):.1f}" height="20" rx="5" fill="{col}"><title>{E(r["label"])}: {E(r.get("note", ""))}</title></rect>')
+        if r.get("note"):
+            out.append(f'<text x="{sx(r["spans"][-1][1]) + 8:.1f}" y="{y + 17}" class="tick">{E(r["note"])}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
 def chart_hbars(items, unit, mx=None, fmt=str, colors=None):
     """items = [(label, value)]. One horizontal bar per row with the value written at the end."""
     mx = mx or max(v for _, v in items)
@@ -588,6 +611,11 @@ def parts_html(parts):
             b.append(table(part["headers"], [[E(x) for x in r["cells"][:-1]] + [f'{E(r["cells"][-1])} {link("[source]", r.get("url"))}' if r.get("url") else E(r["cells"][-1])] for r in part["rows"]]))
         elif part["kind"] == "text":
             b.append(f'<p>{E(part["text"])}</p>')
+        elif part["kind"] == "gantt":
+            b.append(chart_gantt(part) + (f'<p class="small">{E(part["caption"])}</p>' if part.get("caption") else ""))
+        elif part["kind"] == "hbars":
+            b.append(chart_hbars([(l, v) for l, v in part["items"]], part["unit"], colors=[SERIES[i % len(SERIES)] for i in range(len(part["items"]))])
+                     + (f'<p class="small">{E(part["caption"])} {link("[source]", part["url"]) if part.get("url") else ""}</p>' if part.get("caption") else ""))
         else:
             b.append("<ul>" + "".join(f'<li>{E(t)} {link("[source]", u) if u else ""}</li>' for t, u in part["rows"]) + "</ul>")
     return "".join(b)
@@ -602,6 +630,10 @@ def parts_md(parts):
             o += [md_table(part["headers"] + ["Source"], [r["cells"] + [mdl("link", r["url"]) if r.get("url") else ""] for r in part["rows"]]), ""]
         elif part["kind"] == "text":
             o += [part["text"], ""]
+        elif part["kind"] == "gantt":
+            o += [f'- {r["label"]}: ' + ", ".join(f"{int(a)} to {int(b) if b == int(b) else b}" for a, b in r["spans"]) + (f' ({r["note"]})' if r.get("note") else "") for r in part["rows"]] + ["", part.get("caption", ""), ""]
+        elif part["kind"] == "hbars":
+            o += [f"- {l}: {v} {part['unit']}" for l, v in part["items"]] + ["", part.get("caption", ""), ""]
         else:
             o += [f"- {t}" + (f" ({mdl('source', u)})" if u else "") for t, u in part["rows"]] + [""]
     return o
