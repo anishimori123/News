@@ -2,8 +2,8 @@
 
 > Left-handed power hitter from Nishinomiya, the city where Hanshin's Koshien Stadium stands. Unknown in high school, a record-breaker at Kindai University, the first pick of four clubs in the 2020 draft. In six seasons with the Hanshin Tigers he went from a rookie with 173 strikeouts, to being sent down to the farm team twice, to league MVP in 2025 and the Triple Crown (best batting average, most home runs, most runs batted in) in 2026. He left through the posting system (the rule that lets a Japanese club release a player to MLB in exchange for a fee) and got the biggest contract ever reported for a Japanese position player.
 
-**Last updated:** 2026-11-27  
-**📌 Status:** Signed with the Chicago Cubs (USA). The club announced a 6-year contract on 27 Nov 2026 (28 Nov in Japan). The reported total is $120 million, about 19.1 billion yen; one reporter says $125 million; the club has not published the money. His first press conference is on 30 Nov at Wrigley Field, Chicago. An MLB lockout (owners shutting the league during a labour dispute) is expected from 2 Dec.
+**Last updated:** 2026-12-02  
+**📌 Status:** Signed with the Chicago Cubs (USA) on a 6-year contract, announced 27 Nov 2026. The reported total is $120 million, about 19.1 billion yen; one reporter says $125 million; the club has not published the money. He was introduced at Wrigley Field on 30 Nov, spoke partly in English ('Call me Teru') and wore a shirt with no number. Since then an MLB lockout has begun (owners shutting the league during a labour dispute; reported by Daily Sports on 3 Dec, Japan date), so his first game may be later than planned.
 
 🖨️ **Colour web page (best for printing):** `docs/sports/baseball/teruaki-sato.html`
 
@@ -23,7 +23,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Management office for ads and media | Not confirmed. No source found |
 | National team | 2026 World Baseball Classic: 3 hits in 10 at-bats, 2 RBI; Japan lost to Venezuela in the quarter-final |
 | Social media | An Instagram account, @teruaki_sato_8, is linked from his Japanese Wikipedia page, and magazines credit photos to 'his Instagram'. I did not open it, so the handle is not confirmed here. No X account found |
-| Now | Between Japan and Chicago. Press conference 30 Nov 2026 at Wrigley Field; spring training in Arizona in February 2027 if the labour dispute allows |
+| Now | Japan/USA, in a lockout. Introduced at Wrigley Field on 30 Nov 2026; the MLB lockout began days later, so spring training (February 2027, Arizona) and opening day depend on the labour talks |
 
 ## 🧭 1. Character: quiet face, loud bat
 Short answer: he is not a loud leader. Reports describe a calm, poker-faced man who does not show his feelings, and for years Hanshin fans read that as a lack of fight. What the record shows is a self-driven worker who went to America on his own to fix his swing, took two years of public scolding from his manager without answering back, and came out the other side as the best hitter in Japan.
@@ -105,6 +105,7 @@ _Source: BASEBALL KING player page for 2021 to 2025; Daily Sports (28 Nov 2026) 
 | 2026 | 27 | 🇯🇵 | Plays all 143 games: .306, 39 home runs, 106 RBI. Triple Crown, the ninth player in Japanese history and the first Hanshin player since Randy Bass in 1986. Hanshin win the league again. MVP for the second year running. |
 | 2026 | 27 | 🇯🇵 | 18 Oct: Hanshin tell him they will allow posting; announced 19 Oct. 1 Nov: posted. 2 Nov: talks open with all 30 MLB clubs. |
 | 2026 | 27 | 🇺🇸 | 24 Nov (US time): agreement with the Chicago Cubs reported, 6 years and $120 million. 27 Nov: the Cubs announce it. 30 Nov: press conference at Wrigley Field. 1 Dec: MLB's labour agreement expires. |
+| 2026 | 27 | 🇺🇸 | 30 Nov: introduced at Wrigley Field. He greets Chicago in English ('Call me Teru', 'Go Cubs Go!') and wears a shirt with no number, saying he wants to decide it carefully and with respect; a Nikkan Sports headline says this is out of consideration for Happ, a free agent. Early Dec: the MLB lockout begins after labour talks break down (Daily Sports headline, 3 Dec Japan date); the paper says the 24 March opening day will be delayed and his debut may be pushed back. All from headlines; the articles were not opened. |
 
 ### Season by season (regular season, Japan's top league)
 | Season | Club | Games | Batting average | Home runs | RBI | Strikeouts |
@@ -134,6 +135,10 @@ _Source: BASEBALL KING player page for 2021 to 2025; Daily Sports (28 Nov 2026) 
 ## 📰 5. Headline news
 | Date | Lang | Headline (original) | English | Why it matters |
 |---|---|---|---|---|
+| 2026-12-03 | 🇯🇵 Japanese | [ＭＬＢロックアウト突入　新労使協定決裂、３・２４開幕遅延避けられず　佐藤輝明のデビュー先送りも](https://www.daily.co.jp/mlb/2026/12/03/0021097698.shtml) (Daily Sports) | MLB enters lockout; talks on a new labour agreement collapse, a delay to the 24 March opening cannot be avoided; Teruaki Sato's debut may be put back | The lockout is now real, and it touches his first season. The 'cannot be avoided' part is the paper's judgment (headline only). |
+| 2026-12-02 | 🇯🇵 Japanese | [佐藤輝明　英語でカブス入団会見「テルと呼んで」「Ｇｏ　Ｃｕｂｓ　Ｇｏ！」地元メディアのハートわしづかみ](https://www.daily.co.jp/mlb/2026/12/02/0021094485.shtml) (Daily Sports) | Teruaki Sato gives Cubs introduction in English: 'Call me Teru', 'Go Cubs Go!'; wins the hearts of the local media | His first day as a Cub, and he chose to speak English (headline only). |
+| 2026-12-01 | 🇯🇵 Japanese | [佐藤輝が見せたカブス生え抜き選手への敬意　異例の背番号なし入団会見の理由「慎重に、リスペクトを持って」](https://www.daily.co.jp/mlb/2026/12/01/0021091543.shtml) (Daily Sports) | Sato shows respect for a home-grown Cubs player: the reason for an unusual introduction with no uniform number, 'carefully, with respect' | Explains why he still has no number (headline only). |
+| 2026-11-30 | 🇺🇸 English | [Sato brushes off possible lockout ahead of 1st season with Cubs](https://www.thescore.com/mlb/news/3671654/sato-brushes-off-possible-lockout-ahead-of-1-st-season-with-cubs) (AP (via theScore)) | (same) | The main US wire report on the press conference (headline only). |
 | 2026-11-28 | 🇯🇵 Japanese | [佐藤輝明、カブスと６年契約で合意　球団正式発表、ロックアウト4日前にスピード決着…公式アカウントはOF「外野手」、総額191億円は日本人野手史上最高額](https://news.yahoo.co.jp/articles/5378608d4d59eee0f350c5f2c594ebfadeadf621) (Chunichi Sports (via Yahoo! News Japan)) | Teruaki Sato agrees 6-year contract with Cubs; club makes it official, a fast finish 4 days before the lockout... official account lists him as OF (outfielder); 19.1 billion yen total is the highest ever for a Japanese position player | The article you sent. The trigger for this page. |
 | 2026-11-28 | 🇯🇵 Japanese | [カブス、佐藤輝明と６年契約合意を正式発表　「内・外野手」で登録　日本人野手初の１億ドル超　総額１９１億円の大型契約　一部で「総額１９９億円」報道も　阪神への譲渡金は約３２億円見込み](https://www.daily.co.jp/mlb/2026/11/28/0021081649.shtml) (Daily Sports) | Cubs officially announce 6-year deal with Teruaki Sato; registered as infielder/outfielder; first Japanese position player over $100 million; 19.1 billion yen; some report 19.9 billion; fee to Hanshin expected to be about 3.2 billion yen | Shows the two different totals and the fee Hanshin receives. |
 | 2026-11-28 | 🇯🇵 Japanese | [カブス、佐藤輝明の獲得発表　１２月１日に入団記者会見](https://www.daily.co.jp/mlb/2026/11/28/0021081373.shtml) (Kyodo News (via Daily Sports)) | Cubs announce signing of Teruaki Sato; introductory press conference on 1 December | News-agency confirmation: outfielder, press conference 30 Nov 11 a.m. Chicago time, second straight MVP. |
@@ -172,7 +177,7 @@ _Source: BASEBALL KING player page for 2021 to 2025; Daily Sports (28 Nov 2026) 
 | Marriage and children | None reported. Searched 27 Nov 2026. | [link](https://ja.wikipedia.org/wiki/佐藤輝明) |
 
 ## ⚠️ 7. Controversies and criticism
-No scandal was found: no report of a crime, doping, gambling or a personal-life scandal in Japanese or English (searched 27 Nov 2026; this was a light check of a few searches, not an exhaustive one). What exists is criticism of his play and attitude, a long contract stand-off, and tabloid talk around his move.
+No scandal was found: no report of a crime, doping, gambling or a personal-life scandal in Japanese or English (searched 27 Nov 2026 and again 2 Dec 2026; this was a light check of a few searches, not an exhaustive one). What exists is criticism of his play and attitude, a long contract stand-off, and tabloid talk around his move.
 
 | When | His part | What happened | How it ended | Source |
 |---|---|---|---|---|
@@ -292,6 +297,9 @@ He is a man of few words. These are short quotes from news interviews, each with
 | 30 Jan 2026 | Signing | Paraphrase: glad to reach this day; he told the club he wants to go to MLB soon. | [link](https://news.yahoo.co.jp/articles/6f3424a228fe40ccc674bc5bdff5766a875c13ba) |
 | Mar 2026 | After the WBC quarter-final | 'I went in focused.' Paraphrase: frustrated to lose, but he enjoyed it. | [link](https://topics.smt.docomo.ne.jp/amp/article/sponichi/sports/sponichi-spngoo-20260316-0049) |
 | Oct 2026 | Posting approved | 'I am grateful to the club for respecting my wishes.' Paraphrase: his Hanshin days were truly fun. | [link](https://www.daily.co.jp/tigers/2026/10/20/0020946995.shtml) |
+| 30 Nov 2026 | Cubs introduction, Wrigley Field (in English) | 'Call me Teru.' He also said 'Go Cubs Go!', the title of the Cubs' victory song. From headlines; the full speech was not read. | [link](https://www.daily.co.jp/mlb/2026/12/02/0021094485.shtml) |
+| 30 Nov 2026 | Why his shirt had no number | He wants to choose 'carefully, with respect'. Paraphrase: he wore 8 in Japan but is thinking it over (Daily Sports and Nikkan Sports headlines). | [link](https://www.daily.co.jp/mlb/2026/12/01/0021091543.shtml) |
+| 30 Nov 2026 | Asked about the coming lockout | Paraphrase: he played it down and is preparing for his first season (AP headline; his exact words not read). | [link](https://www.thescore.com/mlb/news/3671654/sato-brushes-off-possible-lockout-ahead-of-1-st-season-with-cubs) |
 
 ### 🔭 8.5 Now and next
 What is fixed, what is not, and what to watch. This part will age fast.
@@ -299,9 +307,10 @@ What is fixed, what is not, and what to watch. This part will age fast.
 #### Dates
 | When | What | Source |
 |---|---|---|
-| 30 Nov 2026, 11 a.m. Chicago (1 Dec, 2 a.m. Japan) | Introductory press conference at Wrigley Field. | [link](https://www.daily.co.jp/mlb/2026/11/28/0021081373.shtml) |
+| 30 Nov 2026, 11 a.m. Chicago (1 Dec, 2 a.m. Japan) | DONE: introductory press conference at Wrigley Field. He spoke partly in English and had no number on his shirt (headlines only). | [link](https://www.daily.co.jp/mlb/2026/12/02/0021094485.shtml) |
 | 1 Dec 2026, 11:59 p.m. US Eastern | MLB labour agreement expires. A lockout would freeze signings and trades. | [link](https://www.espn.com/mlb/story/_/id/50614117/cubs-finalize-deals-p-trevor-rogers-teruaki-sato) |
-| Feb 2027 | Spring training at the Cubs' camp in Mesa, Arizona, if there is no long lockout. Exact dates not confirmed. | [link](https://www.cubsinsider.com/2026/09/05/cubs-announce-2027-spring-training-schedule/) |
+| Early Dec 2026 (reported 3 Dec, Japan date) | The MLB lockout has started. A lockout means the owners close the league until a new labour agreement is signed: no signings, and players cannot use club facilities or staff. Daily Sports says opening day (24 March 2027) will be delayed and his debut may be put back; that is the paper's forecast, not an official decision. Headline only. | [link](https://www.daily.co.jp/mlb/2026/12/03/0021097698.shtml) |
+| Feb 2027 | Spring training at the Cubs' camp in Mesa, Arizona, only if the lockout has ended by then. Exact dates not confirmed. | [link](https://www.cubsinsider.com/2026/09/05/cubs-announce-2027-spring-training-schedule/) |
 
 #### What to watch (my analysis)
 - His contract was finished before the deadline, so the signing itself is safe. During a lockout players normally cannot use club facilities or talk to club staff; how that affects his first winter is not reported yet.
@@ -404,7 +413,7 @@ _Read on 2026-11-27. All 19 top-level comments shown at the time (the page count
 - The sample is tiny because the article was only hours old. A later read may look different.
 
 ## ❓ 12. Not verified / sources disagree
-- His Chicago Cubs uniform number: not announced as of 27 Nov 2026. The club's roster page showed a blank on 25 Nov (Sports Hochi), and Hochi expects him to keep 8. The name-and-number box at the top shows 8, his Hanshin number, until the club confirms; then change figure_number and figure_note in this file.
+- His Chicago Cubs uniform number: still not decided as of 2 Dec 2026. He was introduced on 30 Nov with no number. A Nikkan Sports headline says he is being considerate of Happ, a free agent, and Daily Sports calls it respect for a home-grown Cubs player (I take this to be outfielder Ian Happ, who wore 8; the articles were not opened). The box at the top shows 8, his Hanshin number, until the club confirms; then change figure_number and figure_note in this file.
 - The exact contract total: $120 million (ESPN's Jeff Passan, AP 'reportedly') or $125 million (Bob Nightengale). The club has not published it.
 - Yearly salaries, signing bonus, opt-outs, no-trade clause and incentives in the Cubs contract.
 - The official release fee to Hanshin. About $19.9 million is a calculation from the reported total.
@@ -426,6 +435,7 @@ _Read on 2026-11-27. All 19 top-level comments shown at the time (the page count
 - National team call-ups before 2026: a 2022 friendly series and the 2023 Asia Professional Baseball Championship are listed on Wikipedia and an event page; his statistics there were not confirmed. He was reportedly left off the Nov 2025 squad.
 - A reported 4 million yen donation after the 2025 season (headline only), and whether the planned 'Teru Seat' and 'Sato-Teru Cup' happened.
 - Exact spring training dates and the Cubs' 2027 opening series.
+- The 30 Nov press conference and the lockout (added 2 Dec 2026): everything on this page about them comes from headlines seen in search results. I could not open any article, so the full words of Sato, the club president and the manager, the interpreter's name, the exact lockout start time and any official word on opening day are not checked.
 
 ## 🎥 Appendix: videos and interviews
 Links seen in search results; I did not open the videos, so channel names and dates come from the titles. No MLB.com or Cubs video about him had appeared when I looked.
