@@ -7,7 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
-| **v0.4.50** | 2026-12-02 | 🆕 **`, `**Pages on site:** 21** | Teruaki Sato page: his Cubs introduction on 30 Nov (English greeting, no uniform number yet) and the start of the MLB lockout. | 21 | 124,024 | about 15 minutes (no helpers) |
+| **v0.4.50** | 2026-12-02 |  | Teruaki Sato page: his Cubs introduction on 30 Nov (English greeting, no uniform number yet) and the start of the MLB lockout. | 21 | 124,595 | about 15 minutes (no helpers) |
 | 🤖 **v0.4.49** | 2026-12-02 |  | "Bridging Japanese athletes to the US": the MLB lockout has begun and the 15 January signing date that Shoki Oda needs is reported to be postponed; he is still undecided. | 21 | 124,024 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
 | **v0.4.48** | 2026-12-01 | 🆕 **🫂 Who gets a player to 100%? The people around Japanese athletes abroad** | New topic page "Who gets a player to 100%? The people around Japanese athletes abroad": the four kinds of people (daily companion, mentor, family, agent), who had whom across about 35 athletes, what agents really do, the interpreter as bridge or wall, young players with no big contract, soccer, and what research says. | 21 | 123,793 | about 50 minutes (six research helpers, about 130 pages opened) |
 | **v0.4.47** | 2026-12-01 |  | "Japanese players at the Yankees": new chapter on Kosei Hiroike, the university pitcher the Yankees signed on 30 November 2026, and a one-place list of the lessons. | 20 | 119,343 | about 10 minutes |
@@ -87,10 +87,13 @@
 🆕 = this version added a new person or page. 🤖 = found by the weekly scheduled check. Words are counted in the profile text, without link addresses. Full details for each version are below.
 <!-- SUMMARY:END -->
 
+How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
 
 ## v0.4.50 — 2026-12-02
 **🤖 Found by: 10-day Sato check**
 **Summary:** Teruaki Sato page: his Cubs introduction on 30 Nov (English greeting, no uniform number yet) and the start of the MLB lockout.  
+**Pages on site:** 21  
+**Words on site:** 124595  
 **Time spent:** about 15 minutes (no helpers)
 
 **What changed**
@@ -102,8 +105,6 @@
 
 **Why**
 - The scheduled 10-day check found confirmed news since the page was last updated on 27 Nov.
-How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `
-How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:** 21  
 
 ## v0.4.49 — 2026-12-02
 **🤖 Found by: weekly scheduled check**
