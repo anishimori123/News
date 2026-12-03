@@ -7,7 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
-| 🤖 **v0.4.49** | 2026-12-02 |  | "Bridging Japanese athletes to the US": the MLB lockout has begun and the 15 January signing date that Shoki Oda needs is reported to be postponed; he is still undecided. | 21 | 123,998 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
+| 🤖 **v0.4.49** | 2026-12-02 |  | "Bridging Japanese athletes to the US": the MLB lockout has begun and the 15 January signing date that Shoki Oda needs is reported to be postponed; he is still undecided. | 21 | 124,024 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
 | **v0.4.48** | 2026-12-01 | 🆕 **🫂 Who gets a player to 100%? The people around Japanese athletes abroad** | New topic page "Who gets a player to 100%? The people around Japanese athletes abroad": the four kinds of people (daily companion, mentor, family, agent), who had whom across about 35 athletes, what agents really do, the interpreter as bridge or wall, young players with no big contract, soccer, and what research says. | 21 | 123,793 | about 50 minutes (six research helpers, about 130 pages opened) |
 | **v0.4.47** | 2026-12-01 |  | "Japanese players at the Yankees": new chapter on Kosei Hiroike, the university pitcher the Yankees signed on 30 November 2026, and a one-place list of the lessons. | 20 | 119,343 | about 10 minutes |
 | **v0.4.46** | 2026-12-01 |  | "Japanese players at the Yankees": Igawa's minor-league years (chart, year-by-year table, small stories) and Irabu's good stories and how he adapted to New York. | 20 | 118,772 | about 15 minutes |
@@ -92,13 +92,13 @@ How to add an entry: put it directly below this line, newest first. Start with `
 **🤖 Found by: weekly scheduled check**
 **Summary:** "Bridging Japanese athletes to the US": the MLB lockout has begun and the 15 January signing date that Shoki Oda needs is reported to be postponed; he is still undecided.  
 **Pages on site:** 21  
-**Words on site:** 123998  
+**Words on site:** 124024  
 **Time spent:** about 10 minutes (automatic weekly check; headlines only, no pages opened)
 
 **What changed**
 - Oda case study: a lockout (owners shutting out the players) began after MLB's labour agreement ended on 1 December, and Sports Business Journal reported that MLB told clubs the international signing period will be postponed during it ([SBJ](https://x.com/SBJ/status/2127508112701542864)).
 - Oda case study: his side has set no deadline for its answer; an unnamed US baseball person says contracts will be frozen ([Chunichi Sports](https://news.yahoo.co.jp/articles/7384b1a275aa20851e4d3bd6a6619269191ce1a1)).
-- Oda case study: a US reporter says he is still waiting before deciding ([Daily Sports](https://www.daily.co.jp/baseball/2026/12/01/0021094101.shtml)).
+- Oda case study: US reporter Francys Romero says he is still waiting before deciding ([Daily Sports](https://www.daily.co.jp/baseball/2026/12/01/0021094101.shtml)); this article was opened and read afterwards. The Chunichi and SBJ items remain headline-only.
 - Status, "Next" row, quick facts and "Not verified" updated. No news found for Rintaro Sasaki or Shotaro Morii.
 
 **Why**
