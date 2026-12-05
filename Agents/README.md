@@ -21,6 +21,14 @@ The people behind the moves: football and baseball agents, and how Japanese play
 | 🗽 [Japanese players at the Yankees ヤンキースの日本人選手](japanese-players-yankees/README.md) | Baseball topic: how the Yankees treated Irabu, Matsui, Igawa, Kuroda, Ichiro, Igarashi and Tanaka; charts, agents, the stars who said no, and what a Japanese player needs to survive in America | 2026-12-01 |
 | 🫂 [Who gets a player to 100%? 海外で戦う日本人選手を支える人たち](support-circle/README.md) | Topic: mentors, daily companions, family and agents around about 35 Japanese athletes abroad; what agents really do; the interpreter as bridge or wall; soccer comparison; what research says | 2026-12-01 |
 
+## 🎮 Programming › Games
+
+Games and the companies that build them: how they started, how they make money, how they are programmed, and what parents should know. Pages live in `Agents/Programming/Games/<id>/data.json`.
+
+| Page | What it is | Updated |
+|---|---|---|
+| 🎮 [Fortnite and Epic Games フォートナイト](Programming/Games/fortnite/README.md) | The free game that became a platform: Tim Sweeney, milestones, money and owners, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes | 2026-12-05 |
+
 Rules for this folder:
 - Professional role and public sources only.
 - A player is listed as someone's client only when a source says so, with a mark: confirmed, single source or reported, unverified.

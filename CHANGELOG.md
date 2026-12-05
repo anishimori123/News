@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.51** | 2026-12-05 | 🆕 **🎮 Fortnite and Epic Games** | New category Agents › Programming › Games, with its first page: Fortnite and Epic Games (founder, history, money, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes). | 22 | 135,173 | about 1 hour 50 minutes (eight research helpers, about 215 pages and searches) |
 | **v0.4.50** | 2026-12-02 |  | Teruaki Sato page: his Cubs introduction on 30 Nov (English greeting, no uniform number yet) and the start of the MLB lockout. | 21 | 124,595 | about 15 minutes (no helpers) |
 | 🤖 **v0.4.49** | 2026-12-02 |  | "Bridging Japanese athletes to the US": the MLB lockout has begun and the 15 January signing date that Shoki Oda needs is reported to be postponed; he is still undecided. | 21 | 124,024 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
 | **v0.4.48** | 2026-12-01 | 🆕 **🫂 Who gets a player to 100%? The people around Japanese athletes abroad** | New topic page "Who gets a player to 100%? The people around Japanese athletes abroad": the four kinds of people (daily companion, mentor, family, agent), who had whom across about 35 athletes, what agents really do, the interpreter as bridge or wall, young players with no big contract, soccer, and what research says. | 21 | 123,793 | about 50 minutes (six research helpers, about 130 pages opened) |
@@ -88,6 +89,26 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.51 — 2026-12-05
+**Summary:** New category Agents › Programming › Games, with its first page: Fortnite and Epic Games (founder, history, money, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes).  
+**New pages:** 🎮 Fortnite and Epic Games  
+**Pages on site:** 22  
+**Words on site:** 135173  
+**Time spent:** about 1 hour 50 minutes (eight research helpers, about 215 pages and searches)
+
+**What changed**
+- New folder `Agents/Programming/Games/` and new page `fortnite` with 20 chapters. Web page: `docs/agents/programming/games/fortnite.html`.
+- `tools/build.py` now finds pages in sub-folders of `Agents/` (any depth), builds them into matching sub-folders of `docs/agents/`, and shows each sub-category under its own heading on the home page. Existing pages build exactly as before.
+- The page fact-checks about 40 claims from notes written by another AI chatbot: the business-strategy claims were mostly right; several claims about people were out of date or wrong (net worth, 'nine years' fighting Apple, 'co-founder'); the creator numbers were mislabelled and some links did not exist.
+- `README.md` and `Agents/README.md` list the new category and page.
+- Timeline charts on how Fortnite got bigger: the five eras, registered accounts, monthly players and the company's value. `tools/build.py` has a new chart type for this (part kind `line`).
+- New chapter on live events: the big shows so far, what is coming in 'Fortnite Infinite', and how a free concert makes money.
+- Three sources that blocked the cloud tools were opened through the owner's desktop app browser (Fortnite.gg creator pages, the GamesBeat investigation, Epic's 2023 layoff letter) and the page was corrected from them.
+- The page has a "Sources I could not open" chapter (Fortnite.gg, the GamesBeat original, paywalled court reports) and a long "Not verified" list.
+
+**Why**
+- The owner asked for a new category and a deep look at Fortnite as a parent worried about addiction, with the pasted notes vetted.
 
 ## v0.4.50 — 2026-12-02
 **🤖 Found by: 10-day Sato check**

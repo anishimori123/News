@@ -176,6 +176,33 @@ def chart_gantt(part):
     return "".join(out)
 
 
+def chart_line(part):
+    """Growth over time: one line with a labelled dot at each point (part kind "line").
+    points = [[year (decimals allowed), value, label], ...]"""
+    pts = part["points"]
+    x0, x1 = part.get("start", min(p[0] for p in pts)), part.get("end", max(p[0] for p in pts))
+    mx = part.get("max") or max(p[1] for p in pts) * 1.18
+    W, H, left, right, top, bottom = 900, 330, 60, 860, 30, 290
+    sx = lambda x: left + (x - x0) / (x1 - x0) * (right - left)
+    sy = lambda v: bottom - v / mx * (bottom - top)
+    col = part.get("color") or SERIES[0]
+    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{E(part.get("heading", "Chart"))}" class="chart">']
+    for i in range(5):
+        v = mx * i / 4
+        out.append(f'<line x1="{left}" x2="{right}" y1="{sy(v):.1f}" y2="{sy(v):.1f}" stroke="#e3e1da"/>'
+                   f'<text x="{left - 8}" y="{sy(v) + 4:.1f}" class="tick" text-anchor="end">{v:g}</text>')
+    for y in range(int(x0), int(x1) + 1):
+        if y % part.get("tick", 1) == 0:
+            out.append(f'<text x="{sx(y):.1f}" y="{bottom + 18}" class="tick" text-anchor="middle">{y}</text>'
+                       f'<line x1="{sx(y):.1f}" x2="{sx(y):.1f}" y1="{bottom}" y2="{bottom + 5}" stroke="#b9b6ab"/>')
+    out.append(f'<polyline fill="none" stroke="{col}" stroke-width="3" points="' + " ".join(f"{sx(x):.1f},{sy(v):.1f}" for x, v, _ in pts) + '"/>')
+    for x, v, lab in pts:
+        out.append(f'<circle cx="{sx(x):.1f}" cy="{sy(v):.1f}" r="6" fill="{col}" stroke="#fcfcfb" stroke-width="2"><title>{E(lab)}</title></circle>'
+                   f'<text x="{sx(x):.1f}" y="{sy(v) - 12:.1f}" class="leg" text-anchor="middle" style="paint-order:stroke;stroke:#fcfcfb;stroke-width:5px">{E(lab)}</text>')
+    out.append(f'<text x="{left}" y="16" class="tick">{E(part["unit"])}</text></svg>')
+    return "".join(out)
+
+
 def chart_hbars(items, unit, mx=None, fmt=str, colors=None):
     """items = [(label, value)]. One horizontal bar per row with the value written at the end."""
     mx = mx or max(v for _, v in items)
@@ -602,6 +629,19 @@ def build_md(d, sport):
     return "\n".join(o) + "\n"
 
 # ---------------------------------------------------------------- generic pages (agents, topics)
+CATEGORY_EMOJI = {"Programming/Games": "🎮", "Programming": "💻"}
+
+
+def generic_files(folder="Agents"):
+    """Every data.json under Agents/. A page directly in Agents/<id>/ has category "".
+    A page in a sub-folder, such as Agents/Programming/Games/<id>/, has the category "Programming/Games"."""
+    found = []
+    for data in sorted((ROOT / folder).glob("**/data.json")):
+        cat = "/".join(data.parent.relative_to(ROOT / folder).parts[:-1])
+        found.append((data, cat))
+    return found
+
+
 def parts_html(parts):
     b = []
     for part in parts:
@@ -613,6 +653,8 @@ def parts_html(parts):
             b.append(f'<p>{E(part["text"])}</p>')
         elif part["kind"] == "gantt":
             b.append(chart_gantt(part) + (f'<p class="small">{E(part["caption"])}</p>' if part.get("caption") else ""))
+        elif part["kind"] == "line":
+            b.append(chart_line(part) + (f'<p class="small">{E(part["caption"])} {link("[source]", part["url"]) if part.get("url") else ""}</p>' if part.get("caption") else ""))
         elif part["kind"] == "hbars":
             b.append(chart_hbars([(l, v) for l, v in part["items"]], part["unit"], colors=[SERIES[i % len(SERIES)] for i in range(len(part["items"]))])
                      + (f'<p class="small">{E(part["caption"])} {link("[source]", part["url"]) if part.get("url") else ""}</p>' if part.get("caption") else ""))
@@ -632,6 +674,8 @@ def parts_md(parts):
             o += [part["text"], ""]
         elif part["kind"] == "gantt":
             o += [f'- {r["label"]}: ' + ", ".join(f"{int(a)} to {int(b) if b == int(b) else b}" for a, b in r["spans"]) + (f' ({r["note"]})' if r.get("note") else "") for r in part["rows"]] + ["", part.get("caption", ""), ""]
+        elif part["kind"] == "line":
+            o += [f"- {lab}" for _, _, lab in part["points"]] + ["", part.get("caption", ""), ""]
         elif part["kind"] == "hbars":
             o += [f"- {l}: {v} {part['unit']}" for l, v in part["items"]] + ["", part.get("caption", ""), ""]
         else:
@@ -639,13 +683,16 @@ def parts_md(parts):
     return o
 
 
-def build_generic_html(d, folder):
-    b = ['<nav class="top"><a href="../index.html">← Home</a><button class="printbtn" onclick="window.print()">🖨️ Print this page</button></nav>']
+def build_generic_html(d, folder, cat=""):
+    depth = 1 + (len(cat.split("/")) if cat else 0)
+    src = f"{folder}/{cat}/{d['id']}" if cat else f"{folder}/{d['id']}"
+    crumb = f' <span class="small">{E(folder)} › {E(cat.replace("/", " › "))}</span>' if cat else ""
+    b = [f'<nav class="top"><a href="{"../" * depth}index.html">← Home</a>{crumb}<button class="printbtn" onclick="window.print()">🖨️ Print this page</button></nav>']
     ja = f' <span class="ja">{E(d["name_ja"])}</span>' if d.get("name_ja") else ""
     b.append(f'<h1>{d.get("emoji", "")} {E(d["name"])}{ja}</h1><p>{E(d["summary"])}</p>')
     if d.get("status"):
         b.append(f'<div class="status"><b>📌 Status ({E(d["updated"])}):</b> {E(d["status"])}</div>')
-    b.append(auto_note(f"{folder}/" + d["id"]))
+    b.append(auto_note(src))
     if d.get("quick_facts"):
         b.append(table(["Quick fact", "Detail"], [[f"<b>{E(k)}</b>", E(v)] for k, v in d["quick_facts"]]))
     for n, sec in enumerate(d["sections"], 1):
@@ -655,16 +702,16 @@ def build_generic_html(d, folder):
         b.append(parts_html(sec["parts"]))
     if d.get("unverified"):
         b.append("<h2>❓ Not verified / sources disagree</h2><ul>" + "".join(f"<li>{E(u)}</li>" for u in d["unverified"]) + "</ul>")
-    b.append(f'<p class="small">Last updated {E(d["updated"])}. Built from <code>{folder}/{d["id"]}/data.json</code> with <code>tools/build.py</code>. Professional role and public sources only.</p>')
-    return page(f'{d["name"]} | {folder}', "".join(b), 1, d.get("emoji") or "🤝")
+    b.append(f'<p class="small">Last updated {E(d["updated"])}. Built from <code>{src}/data.json</code> with <code>tools/build.py</code>. Professional role and public sources only.</p>')
+    return page(f'{d["name"]} | {folder}', "".join(b), depth, d.get("emoji") or "🤝")
 
 
-def build_generic_md(d, folder):
+def build_generic_md(d, folder, cat=""):
     ja = f' ({d["name_ja"]})' if d.get("name_ja") else ""
     o = [f'# {d.get("emoji", "")} {d["name"]}{ja}', "", f'> {d["summary"]}', "", f'**Last updated:** {d["updated"]}  ']
     if d.get("status"):
         o += [f'**📌 Status:** {d["status"]}']
-    o += ["", f'🖨️ **Colour web page:** `docs/{folder.lower()}/{d["id"]}.html`', "",
+    o += ["", f'🖨️ **Colour web page:** `docs/{folder.lower()}/{(cat.lower() + "/") if cat else ""}{d["id"]}.html`', "",
           "_This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, not this file._", ""]
     if d.get("quick_facts"):
         o += ["## Quick facts", md_table(["Item", "Detail"], d["quick_facts"]), ""]
@@ -682,7 +729,7 @@ def count_site():
     """Pages = number of data.json files. Words = words in the generated profiles (links removed)."""
     import re
     pages, words = 0, 0
-    for data in list(ROOT.glob("Sports/*/*/data.json")) + list(ROOT.glob("Agents/*/data.json")):
+    for data in list(ROOT.glob("Sports/*/*/data.json")) + [f for f, _ in generic_files()]:
         pages += 1
         readme = data.parent / "README.md"
         if readme.exists():
@@ -702,7 +749,7 @@ def site_pages():
     for data in sorted(ROOT.glob("Sports/*/*/data.json")):
         d = json.loads(data.read_text(encoding="utf-8"))
         labels.append(f'{SPORT_EMOJI.get(data.parent.parent.name, "🏅")} {d["name"]}')
-    for data in sorted(ROOT.glob("Agents/*/data.json")):
+    for data, _ in generic_files():
         d = json.loads(data.read_text(encoding="utf-8"))
         labels.append(f'{d.get("emoji") or "🤝"} {d["name"]}')
     return labels
@@ -859,22 +906,32 @@ def main():
         print("built", out.relative_to(ROOT))
     # Generic folders: every <Folder>/<id>/data.json becomes docs/<folder>/<id>.html
     for folder in ("Agents",):
-        for data in sorted(ROOT.glob(f"{folder}/*/data.json")):
+        for data, cat in generic_files(folder):
             d = json.loads(data.read_text(encoding="utf-8"))
-            (data.parent / "README.md").write_text(build_generic_md(d, folder), encoding="utf-8")
-            out = ROOT / "docs" / folder.lower() / f'{d["id"]}.html'
+            (data.parent / "README.md").write_text(build_generic_md(d, folder, cat), encoding="utf-8")
+            out = ROOT / "docs" / folder.lower() / cat.lower() / f'{d["id"]}.html'
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(build_generic_html(d, folder), encoding="utf-8")
-            others.append((folder, d))
+            out.write_text(build_generic_html(d, folder, cat), encoding="utf-8")
+            others.append((folder, cat, d))
             print("built", out.relative_to(ROOT))
     cards = "".join(f'<div class="card"><h3>{d.get("emoji", "⚽")} <a href="sports/{s.lower()}/{d["id"]}.html">{E(d["name"])} {E(d["name_ja"])}</a></h3>'
                     f'<p>{E(d["summary"])}</p><p class="small">{E(s)} · updated {E(d["updated"])}{auto_badge(f"Sports/{s}/" + d["id"])}</p></div>' for s, d in people)
-    others.sort(key=lambda x: (x[1].get("order", 5), x[1]["name"]))
-    ocards = "".join(f'<div class="card"><h3>{d.get("emoji", "🤝")} <a href="{f.lower()}/{d["id"]}.html">{E(d["name"])} {E(d.get("name_ja", ""))}</a></h3>'
-                     f'<p>{E(d["summary"])}</p><p class="small">{E(f)} · updated {E(d["updated"])}{auto_badge(f"{f}/" + d["id"])}</p></div>' for f, d in others)
+    others.sort(key=lambda x: (x[2].get("order", 5), x[2]["name"]))
+
+    def ocard(f, cat, d):
+        sub = (cat.lower() + "/") if cat else ""
+        key = f"{f}/{cat}/{d['id']}" if cat else f"{f}/{d['id']}"
+        where = f"{f} › {cat.replace('/', ' › ')}" if cat else f
+        return (f'<div class="card"><h3>{d.get("emoji", "🤝")} <a href="{f.lower()}/{sub}{d["id"]}.html">{E(d["name"])} {E(d.get("name_ja", ""))}</a></h3>'
+                f'<p>{E(d["summary"])}</p><p class="small">{E(where)} · updated {E(d["updated"])}{auto_badge(key)}</p></div>')
+
+    ocards = "".join(ocard(f, cat, d) for f, cat, d in others if not cat)
     body = f"<h1>📚 People I follow</h1><p>My own database: athletes, the people around them, and how the sports business works.</p><h2>🏅 Sports</h2>{cards}"
     if ocards:
         body += f"<h2>🤝 Agents</h2>{ocards}"
+    for cat in sorted({c for _, c, _ in others if c}):  # sub-categories under Agents, each with its own heading
+        body += (f'<h2>{CATEGORY_EMOJI.get(cat, "📂")} Agents › {E(cat.replace("/", " › "))}</h2>'
+                 + "".join(ocard(f, c, d) for f, c, d in others if c == cat))
     cfg = ROOT / "tools" / "site_config.json"
     checks = json.loads(cfg.read_text(encoding="utf-8")).get("auto_checks", []) if cfg.exists() else []
     if checks:
