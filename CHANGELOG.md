@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| 🤖 **v0.4.52** | 2026-12-06 |  | Teruaki Sato page: he flew back to Japan and held a homecoming press conference at the Hanshin club office ("I will never forget Koshien"). | 22 | 135,407 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
 | **v0.4.51** | 2026-12-05 | 🆕 **🎮 Fortnite and Epic Games** | New category Agents › Programming › Games, with its first page: Fortnite and Epic Games (founder, history, money, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes). | 22 | 135,173 | about 1 hour 50 minutes (eight research helpers, about 215 pages and searches) |
 | **v0.4.50** | 2026-12-02 |  | Teruaki Sato page: his Cubs introduction on 30 Nov (English greeting, no uniform number yet) and the start of the MLB lockout. | 21 | 124,595 | about 15 minutes (no helpers) |
 | 🤖 **v0.4.49** | 2026-12-02 |  | "Bridging Japanese athletes to the US": the MLB lockout has begun and the 15 January signing date that Shoki Oda needs is reported to be postponed; he is still undecided. | 21 | 124,024 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
@@ -89,6 +90,22 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.52 — 2026-12-06
+**🤖 Found by: weekly scheduled check**
+**Summary:** Teruaki Sato page: he flew back to Japan and held a homecoming press conference at the Hanshin club office ("I will never forget Koshien").  
+**Pages on site:** 22  
+**Words on site:** 135407  
+**Time spent:** about 10 minutes (automatic weekly check; headlines only, no pages opened)
+
+**What changed**
+- Teruaki Sato: back in Japan, he held a press conference at the Hanshin club office, said "I will never forget Koshien for the rest of my life" and also spoke about the lockout (owners shutting the league during a labour dispute) ([NHK, 4 Dec](https://news.web.nhk/newsweb/na/nd-20261204de86253)).
+- Teruaki Sato: the conference began about 30 minutes late, and he wished his old Hanshin teammates well ([Sports Hochi via Yahoo! News Japan](https://news.yahoo.co.jp/articles/b9e8d20cced7f6417bbf8e89ff3720d1f0c9bed3)).
+- Status, timeline and headlines updated. Both items are headline-only: this check could not open the articles.
+- No confirmed news found for Maya Yoshida (still a free agent), Hideki Matsui, Hideo Nomo or Asashoryu.
+
+**Why**
+- The weekly check found his first public words in Japan since signing with the Cubs.
 
 ## v0.4.51 — 2026-12-05
 **Summary:** New category Agents › Programming › Games, with its first page: Fortnite and Epic Games (founder, history, money, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes).  

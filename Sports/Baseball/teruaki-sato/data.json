@@ -9,8 +9,8 @@
  "figure_color": "#0e3386",
  "figure_note": "No. 8: his Hanshin number (2021–26). Cubs number still not decided: he was introduced on 30 Nov 2026 in a shirt with no number, out of respect for a Cubs player who wore 8 (headlines only).",
  "emoji": "⚾",
- "updated": "2026-12-02",
- "status": "Signed with the Chicago Cubs (USA) on a 6-year contract, announced 27 Nov 2026. The reported total is $120 million, about 19.1 billion yen; one reporter says $125 million; the club has not published the money. He was introduced at Wrigley Field on 30 Nov, spoke partly in English ('Call me Teru') and wore a shirt with no number. Since then an MLB lockout has begun (owners shutting the league during a labour dispute; reported by Daily Sports on 3 Dec, Japan date), so his first game may be later than planned.",
+ "updated": "2026-12-06",
+ "status": "Signed with the Chicago Cubs (USA) on a 6-year contract, announced 27 Nov 2026. The reported total is $120 million, about 19.1 billion yen; one reporter says $125 million; the club has not published the money. He was introduced at Wrigley Field on 30 Nov, spoke partly in English ('Call me Teru') and wore a shirt with no number. Since then an MLB lockout has begun (owners shutting the league during a labour dispute; reported by Daily Sports on 3 Dec, Japan date), so his first game may be later than planned. He has since flown back to Japan and held a homecoming press conference at the Hanshin club office (NHK, 4 Dec), where he said he will never forget Koshien and also spoke about the lockout.",
  "summary": "Left-handed power hitter from Nishinomiya, the city where Hanshin's Koshien Stadium stands. Unknown in high school, a record-breaker at Kindai University, the first pick of four clubs in the 2020 draft. In six seasons with the Hanshin Tigers he went from a rookie with 173 strikeouts, to being sent down to the farm team twice, to league MVP in 2025 and the Triple Crown (best batting average, most home runs, most runs batted in) in 2026. He left through the posting system (the rule that lets a Japanese club release a player to MLB in exchange for a fee) and got the biggest contract ever reported for a Japanese position player.",
  "photo": "images/teruaki-sato.jpg",
  "tiles": [
@@ -327,6 +327,13 @@
    "flag": "🇺🇸",
    "tag": "club",
    "event": "30 Nov: introduced at Wrigley Field. He greets Chicago in English ('Call me Teru', 'Go Cubs Go!') and wears a shirt with no number, saying he wants to decide it carefully and with respect; a Nikkan Sports headline says this is out of consideration for Happ, a free agent. Early Dec: the MLB lockout begins after labour talks break down (Daily Sports headline, 3 Dec Japan date); the paper says the 24 March opening day will be delayed and his debut may be pushed back. All from headlines; the articles were not opened."
+  },
+  {
+   "year": "2026",
+   "age": 27,
+   "flag": "🇯🇵",
+   "tag": "life",
+   "event": "About 4 Dec: back in Japan, he holds a homecoming press conference at the Hanshin club office. He says 'I will never forget Koshien for the rest of my life' and also talks about the lockout (NHK headline). Sports Hochi's headline says the conference began about 30 minutes late and quotes him wishing his old teammates well. All from headlines; the articles were not opened."
   }
  ],
  "achievements": [
@@ -497,6 +504,24 @@
   "My observation: the page leans on Daily Sports, a paper that covers Hanshin every day and is friendly to the club. Where a claim rests on a headline that I could not open, it says so."
  ],
  "headlines": [
+  {
+   "date": "2026-12-04",
+   "lang": "🇯🇵 Japanese",
+   "source": "NHK",
+   "original": "カブス移籍の佐藤輝明が帰国し会見「甲子園を一生忘れない」 ロックアウトについても阪神球団事務所で",
+   "english": "Teruaki Sato, moving to the Cubs, returns to Japan and holds a press conference: 'I will never forget Koshien for the rest of my life'; also speaks about the lockout, at the Hanshin club office",
+   "why": "His goodbye to Hanshin, said at home in Japan (headline only; the date is taken from the article's web address).",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86253"
+  },
+  {
+   "date": "2026-12 (day not checked)",
+   "lang": "🇯🇵 Japanese",
+   "source": "Sports Hochi (via Yahoo! News Japan)",
+   "original": "カブス佐藤輝明、凱旋会見も約３０分遅れでスタート 最後までマイペースの大物ぶり「一緒にやってきた仲間なので頑張ってほしい」",
+   "english": "Cubs' Teruaki Sato: even his homecoming press conference starts about 30 minutes late; going at his own pace to the end like a big star: 'They are teammates I played with, so I want them to do well'",
+   "why": "A small, human detail from the same press conference, and his words for his old teammates (headline only).",
+   "url": "https://news.yahoo.co.jp/articles/b9e8d20cced7f6417bbf8e89ff3720d1f0c9bed3"
+  },
   {
    "date": "2026-12-03",
    "lang": "🇯🇵 Japanese",
