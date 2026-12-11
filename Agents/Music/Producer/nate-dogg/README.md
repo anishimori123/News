@@ -58,7 +58,7 @@ The short version: church, choir, a strict father, a move across the country at 
 #### Childhood and family
 | Topic | What sources say | How sure | Source |
 |---|---|---|---|
-| Born | 19 August 1969. The Long Beach Press-Telegram, his hometown paper, reporting from a family event in 2020, says he was born in Long Beach, that the family moved to Mississippi, and that he came back to Long Beach at 14. That one sentence explains both stories. The Guardian and AP also say Long Beach. XXL magazine and the City of Clarksdale's website say he was born in Clarksdale. | 🟡 Long Beach now the better-supported answer; ✅ date | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
+| Born | 19 August 1969. The Long Beach Press-Telegram, his hometown paper, reporting from a family event in 2020, says he was born in Long Beach, that the family moved to Mississippi, and that he came back to Long Beach at 14. That one sentence explains both stories. The Guardian and AP also say Long Beach. XXL magazine and the City of Clarksdale's website say he was born in Clarksdale. A 2011 report by the Los Angeles public radio site LAist also says he was born and lived in Long Beach's 6th District. | 🟡 Long Beach now the better-supported answer; ✅ date | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
 | Father | A strict preacher. XXL says the family lived above the church's main hall and that a sick child still had to listen to the service over the intercom; years later the father threw his son's solo record away because of the swearing. | ✅ preacher (Guardian, XXL, Clarksdale); 🟡 the details | [link](https://www.xxlmag.com/nate-dogg-free-my-soul-may-2011-magazine-story-excerpt/) |
 | Mother | Led the church choir, according to Clarksdale's website. | 🟡 | [link](https://www.cityofclarksdale.org/artists/nate-dogg/) |
 | Church singing | He sang in the choir at Life Line Baptist Church in Clarksdale, and at New Hope Baptist Church in Long Beach, where the Press-Telegram says he sang alongside his family. Wikipedia says his first performance was at age four; the page it cites did not show that detail when checked. | ✅ New Hope; 🟡 Life Line; ⚪ age four | [link](https://www.cityofclarksdale.org/artists/nate-dogg/) |
@@ -75,7 +75,7 @@ The short version: church, choir, a strict father, a move across the country at 
 | Warren G | Went to a different school, Jordan High. Warren G says all three were childhood friends. | 🟡 | [link](https://www.vice.com/en/article/warren-g-g-funk-interview-2018) |
 | Leaving school | Obituaries say he dropped out at 16 or 17 to join the Marines. He himself said in 2004 that he joined 30 days after high school graduation. Not resolved. | ❓ | [link](https://www.today.com/popculture/five-things-know-about-late-rapper-nate-dogg-wbna42114404) |
 | US Marine Corps | About three years, served overseas according to the Press-Telegram. Reported job: ammunition specialist. | ✅ three years; 🟡 'overseas' and the job | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
-| Okinawa, Japan | BlackPast's 2022 biography says he was stationed at Camp Schwab in Okinawa, in the Materiel Readiness Battalion of the 3rd Force Service Support Group, as an ammunition specialist. Wikipedia copies this. The owner opened the biography on 10 Dec 2026: the text he pasted shows no source for it, and the same article gets other names wrong (it calls Dr. Dre 'Wright', which is Eazy-E's surname). His hometown paper says only 'overseas'. No Marine Corps or Japanese source was found. See chapter 19. | ⚪ one source, with visible errors | [link](https://blackpast.org/african-american-history/nate-dogg-nathaniel-dwayne-hale-1969-2011/) |
+| Okinawa, Japan | BlackPast's 2022 biography says he was stationed at Camp Schwab in Okinawa, in the Materiel Readiness Battalion of the 3rd Force Service Support Group, as an ammunition specialist. Wikipedia copies this. The owner opened the biography on 10 Dec 2026: the text he pasted shows no source for it, and the same article gets other names wrong (it calls Dr. Dre 'Wright', which is Eazy-E's surname). His hometown paper says only 'overseas'. Apple Music's artist biography also says he spent three years stationed in Japan with the Marines, without naming a base or a source. No Marine Corps or Japanese source was found. See chapter 19. | 🟡 Japan in two places, neither with a source; ⚪ the base and unit | [link](https://blackpast.org/african-american-history/nate-dogg-nathaniel-dwayne-hale-1969-2011/) |
 | How he left the Marines | Sources conflict: 'honorably discharged in 1989' (BlackPast, no source shown) against 'dishonorably discharged' (an AP-based obituary and XXL). XXL adds an unattributed story about why, which is not repeated here because it has no named source. | ❓ | [link](https://blackpast.org/african-american-history/nate-dogg-nathaniel-dwayne-hale-1969-2011/) |
 | After the Marines | He said his mother told him he was grown and had to move out; he and Snoop lived in hotels, made about $100 a day, spent $75 and put the rest into music. He said the crime ended once they had record deals. | 🟡 his own words, 2004 | [link](https://www.vice.com/en/article/how-v11n7/) |
 
@@ -523,7 +523,26 @@ Checked because the site's owner is Japanese and because the Okinawa story is re
 | Television | Reached the final three of the quiz Weakest Link in a 2002 rappers' episode. | 🟡 Wikipedia | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
 | A street, mural or day in Long Beach; books about him | None confirmed. | searched 10 Dec 2026 |  |
 
-## 🌫️ 21. Rumours and unofficial reports (NOT facts)
+## 🕯️ 21. Who still mourns him?
+The owner asked who still mourns him after his death. In order: his family, the two friends he grew up with, the stars whose songs he sang on, his city, and listeners who were not born when he recorded.
+
+#### The people
+| Who | How they have shown it | When | How sure | Source |
+|---|---|---|---|---|
+| His family | A brother told the crowd at the public wake outside New Hope Baptist Church to remember his voice and pray for the family. In 2020 his sister said hearing him on the radio is a blessing. His son NHale makes music and argues publicly over how his father's work is handled, which is its own kind of mourning. | 2011 to 2026 | ✅ | [link](https://www.mtv.com/news/1660728/nate-dogg-wake/) |
+| Warren G | Could hardly speak at the funeral. A year later he said making music without Nate is no fun, and that he still thinks 'Nate would have sung this' when he works. Released a tribute song in April 2011, an EP of their unheard songs in 2015, and promised another in 2025. | 2011 to 2025 | ✅ | [link](https://www.xxlmag.com/warren-g-remembers-nate-dogg/) |
+| Snoop Dogg | Dedicated his festival show to him four days after the death and called him a brother; hosted an online tribute on what would have been his 42nd birthday; still posts on anniversaries. BET reported that Snoop set up a trust fund for Nate's family. | 2011 onward | ✅ tributes; 🟡 the trust fund | [link](https://www.xxlmag.com/snoop-diddy-honor-nate-dogg-at-sxsw-video/) |
+| Daz Dillinger, Kurupt, Xzibit | On stage with Snoop and Warren G at the first tribute show; Daz and Xzibit post on anniversaries; Daz came to the 2020 headstone unveiling. | 2011 to 2020 | ✅ | [link](https://www.hotnewhiphop.com/279723-nate-dogg-remembered-by-west-coast-legends-news) |
+| Eminem | Said Nate's voice can never be replaced and called him a friend. That summer he dedicated ''Till I Collapse' to him on stage. | March and July 2011 | ✅ | [link](https://www.gigwise.com/news/65502/Eminem-Pays-Tribute-To-Nate-Dogg-At-Recent-Show) |
+| 50 Cent, Ludacris, The Game, Erykah Badu and others | Public messages on the day he died. 50 Cent wrote that he needed Nate to sing his chorus because he made everything feel hard. | March 2011 | ✅ | [link](https://www.nme.com/blogs/nme-blogs/nate-dogg-remembered-1969-2011-777002) |
+| Dr. Dre | Attended the funeral. No later public tribute by him was found in this search. | 2011 | 🟡 | [link](https://www.cbsnews.com/news/snoop-dogg-warren-g-lead-mourners-at-nate-doggs-funeral) |
+| Long Beach | Hundreds gathered at the church wake; about 1,000 fans had tickets to the memorial, and one local paper wrote of thousands being bused in. In 2020 more than 100 relatives and friends came to see the new headstone. | 2011 and 2020 | ✅ | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
+| The music business | Snoop and Warren G performed 'Regulate' for him at the BET Awards in June 2011. Websites publish 'best of' lists on his birthday and on the anniversary of his death most years, including his 57th birthday in August 2026. | 2011 to 2026 | ✅ | [link](https://www.cbsnews.com/news/nate-dogg-honored-with-regulate-at-bet-awards) |
+| New listeners | About 3.4 million people a month play him on Spotify, and a 2024 British hit was built on his voice. | 2024 to 2026 | 🟡 | [link](https://open.spotify.com/artist/1Oa0bMld0A3u5OTYfMzp5h) |
+
+My analysis: the mourning has two faces. In public, friends and stars still honour him every March and August. In private, the people closest to him by blood have spent fifteen years in court and are now asking one of those friends where his tapes are. Both are true at once, and both come from the same thing: what he left behind is still valuable and still loved.
+
+## 🌫️ 22. Rumours and unofficial reports (NOT facts)
 Tabloids, podcasts and family claims are kept here and nowhere else. Nothing in this table is used as fact on this page. Rumours about private life are left out.
 
 | The claim | Who says it | Check | Source |
@@ -535,7 +554,7 @@ Tabloids, podcasts and family claims are kept here and nowhere else. Nothing in 
 | He had 'over 40 charting singles' and 'more than 60 gold and platinum records'. | Repeated online, including on Japanese Wikipedia. | No reliable source found. Billboard's own Hot 100 count is 18. | [link](https://www.billboard.com/artist/nate-dogg/chart-history/hsi/) |
 | Warren G's first album earned over $100 million and saved the Def Jam label. | Warren G himself, in 2025. | The outlet that reported it did not verify it. The album is certified 3× Platinum. | [link](https://afrotech.com/warren-g-singlehandedly-took-def-jam-of-debt) |
 
-## 🔭 22. What I take from it (my analysis)
+## 🔭 23. What I take from it (my analysis)
 - My analysis: he was the most valuable 'extra' in rap, and that is also why he was poorly paid for it. A guest is paid once; the owner of the recording is paid forever. Where he was also a writer (''Till I Collapse', 'Regulate'), the money kept coming, mostly to his heirs.
 - My analysis: the gateway was a family tie, not talent scouting. Warren G's stepbrother happened to be Dr. Dre. The same pattern appears on this site's sports pages, where a door abroad usually opens through one personal link. ([source](https://anishimori123.github.io/News/agents/music/producer/warren-g.html))
 - My analysis: the friend who carried the tape was the one left out. Warren G was not signed by Death Row, went to Def Jam, and did better financially than the friends who were signed. Being inside the famous label was not the same as being paid by it. ([source](https://anishimori123.github.io/News/agents/music/producer/death-row-records.html))
@@ -543,12 +562,12 @@ Tabloids, podcasts and family claims are kept here and nowhere else. Nothing in 
 - My analysis: he died without a will, and the argument over his music is now longer than his career at the top. For anyone with children and royalties, the paperwork matters as much as the songs.
 - My observation: much of what 'everyone knows' about him (born in Long Beach, Snoop's cousin, a dropout, stationed in Okinawa, discharged honourably) turns out to be disputed or single-sourced once checked.
 
-## 💬 23. What fans are saying (opinions, not facts)
+## 💬 24. What fans are saying (opinions, not facts)
 No section this time. The rule for this site is to read reader comments on Yahoo! News Japan first. A search there for ネイト・ドッグ on 11 December 2026 (Japan time), through the owner's desktop app browser, returned one article, from 2019, with no current comment thread. One English outlet summarised reactions to the February 2026 tapes claim as split: most commenters it saw did not believe Snoop would do it, some did. That is the outlet's summary, not a count made for this page.
 
 - The Shadow League, February 2026: its own summary of fan reaction ([source](https://theshadowleague.com/snoop-dogg-nate-dogg-masters-death-row-nathaniel-hale-2026-winter-olympics))
 
-## 🎥 24. Videos and interviews
+## 🎥 25. Videos and interviews
 Songs carry explicit lyrics. YouTube addresses come from search listings and were not opened one by one.
 
 | Type | Title | Why watch | Checked? | Source |
@@ -563,7 +582,7 @@ Songs carry explicit lyrics. YouTube addresses come from search listings and wer
 | His own account | Vice: How to Grow Up in Long Beach (2004) | Nate Dogg walks through his childhood places | page read | [link](https://www.vice.com/en/article/how-v11n7/) |
 | Documentary | G-Funk (2017; on YouTube from July 2018), about Warren G, Snoop and Nate | The trio's story as told by Warren G | no link confirmed | [link](https://en.wikipedia.org/wiki/Warren_G) |
 
-## 🔒 25. Sources I could not open (for you to check by hand)
+## 🔒 26. Sources I could not open (for you to check by hand)
 Standing rule of this site: every source that was blocked, paid, broken or seen only as a headline is listed, so the owner can open it himself.
 
 #### Could not open
@@ -586,7 +605,7 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - 10 Dec 2026: Long Beach Press-Telegram, 'Nate Dogg receives a new headstone at Forest Lawn Cemetery in Long Beach', 29 Feb 2020. The owner opened it and pasted the text (the last lines were cut off). It says he was born in Long Beach, moved to Mississippi and returned at 14; served three years as a Marine overseas; calls Snoop his cousin; and names the headstone's designer. It says four Grammy nominations, where the Recording Academy's page shows three. Summarised in my words in chapters 3, 15, 19 and 20. ([source](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/))
 - 10 Dec 2026: BlackPast, 'Nate Dogg/Nathaniel Dwayne Hale (1969-2011)' by Samuel Momodu, 30 Mar 2022. The owner opened it and attached the text. It is the origin of the Okinawa, 'ammunition specialist' and 'honorably discharged in 1989' details, and it shows no sources in the text supplied. It contains mistakes (Dr. Dre's and Warren G's names; it says the 2003 album was released), so its unsourced claims are treated with care. New from it: the feud with Ruthless Records artists and a golf-course fight (now in chapter 14). Its statement about drug addiction is unsourced and is not used as fact. ([source](https://blackpast.org/african-american-history/nate-dogg-nathaniel-dwayne-hale-1969-2011/))
 
-## 🔗 26. Related pages on this site
+## 🔗 27. Related pages on this site
 - Warren G: the friend who carried the tape to Dr. Dre, and producer of 'Regulate' ([source](https://anishimori123.github.io/News/agents/music/producer/warren-g.html))
 - Death Row Records: the label that signed him, and the centre of his money story ([source](https://anishimori123.github.io/News/agents/music/producer/death-row-records.html))
 - Who gets a player to 100%? The people around Japanese athletes abroad: the same question (who opens the door, who pays) asked about sport ([source](https://anishimori123.github.io/News/agents/support-circle.html))
@@ -616,4 +635,6 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - Whether Dogg Foundation Records ever released the planned compilation or the rap musical.
 - The mid-1990s golf-course fight with the Ruthless Records rappers Dresta and B.G. Knocc Out: the year, who was hit, and whether anyone was charged. Two sources, which disagree.
 - BlackPast's unsourced statement that he suffered from drug addiction.
+- Whether Snoop Dogg's trust fund for the family (BET, April 2011) was set up and what became of it.
+- Any public tribute by Dr. Dre after the funeral.
 

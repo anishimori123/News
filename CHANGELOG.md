@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.58** | 2026-12-10 |  | Nate Dogg page: new chapter "Who still mourns him?" (family, Warren G, Snoop Dogg, Eminem and others, Long Beach, new listeners). | 25 | 153,616 | about 10 minutes (no helpers, two searches) |
 | **v0.4.57** | 2026-12-10 |  | Nate Dogg page: the "enemy" chapter corrected after the owner opened BlackPast's biography, which reports a mid-1990s fight with two rappers from the rival label Ruthless Records. | 25 | 152,983 | about 10 minutes (no helpers) |
 | **v0.4.56** | 2026-12-10 |  | Nate Dogg page: his hometown paper's 2020 headstone report, read by the owner, makes Long Beach the better-supported birthplace and adds his sister's words. | 25 | 152,559 | about 10 minutes (no helpers) |
 | **v0.4.55** | 2026-12-10 |  | Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted. | 25 | 152,209 | about 10 minutes (no helpers) |
@@ -95,6 +96,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.58 — 2026-12-10
+**Summary:** Nate Dogg page: new chapter "Who still mourns him?" (family, Warren G, Snoop Dogg, Eminem and others, Long Beach, new listeners).  
+**Pages on site:** 25  
+**Words on site:** 153616  
+**Time spent:** about 10 minutes (no helpers, two searches)
+
+**What changed**
+- New chapter 21 with a table of who has mourned him and how, from the 2011 wake and funeral to the 2020 headstone and the yearly anniversary tributes.
+- New details: Warren G's words a year after the death ([XXL](https://www.xxlmag.com/warren-g-remembers-nate-dogg/)); Eminem dedicating ''Till I Collapse' to him on stage; the BET Awards tribute; a reported trust fund set up by Snoop Dogg for the family (not verified further).
+- Birthplace and Japan rows: two more supporting mentions (LAist for Long Beach; Apple Music's biography for Marine service in Japan).
+
+**Why**
+- The owner asked who still mourns him.
 
 ## v0.4.57 — 2026-12-10
 **Summary:** Nate Dogg page: the "enemy" chapter corrected after the owner opened BlackPast's biography, which reports a mid-1990s fight with two rappers from the rival label Ruthless Records.  
