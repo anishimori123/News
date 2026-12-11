@@ -13,14 +13,14 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Item | Detail |
 |---|---|
 | Real name | Nathaniel Dwayne Hale |
-| Born | 19 August 1969. Long Beach, California (most obituaries) or Clarksdale, Mississippi (XXL, City of Clarksdale): not settled |
+| Born | 19 August 1969, most likely in Long Beach, California: his hometown paper says he was born there, moved to Mississippi with his family and came back at 14. XXL and the City of Clarksdale say he was born in Clarksdale, Mississippi |
 | Died | 15 March 2011, Long Beach, aged 41, of complications of two strokes |
 | What he did | Singer and songwriter of rap choruses ('hooks'); occasional producer (five tracks on his own 1998 album) |
 | Group | 213, with Snoop Dogg and Warren G |
 | Labels | Death Row (1993–98), Breakaway / The Dogg Foundation (1998), Elektra (2001–03), TVT with 213 (2004) |
 | Hot 100 songs | 18 by Billboard's count (22 on a wider count); one No. 1, three top-ten |
 | Biggest song today | ''Till I Collapse' with Eminem: 8× Platinum in the US, about 2.6 billion Spotify plays (estimate) |
-| Grammy nominations | 3 on the Recording Academy's own page, no wins (often reported as 4; the fourth, 'The Next Episode', did not carry his name) |
+| Grammy nominations | 3 on the Recording Academy's own page, no wins (his hometown paper and Wikipedia say 4, counting 'The Next Episode', which did not carry his name) |
 | Manager | Rod McGrew |
 | Family | Married in 2008; nine children recognised by the court; no will |
 | Social media | None in the modern sense; a MySpace page that was hacked in 2008 |
@@ -58,10 +58,10 @@ The short version: church, choir, a strict father, a move across the country at 
 #### Childhood and family
 | Topic | What sources say | How sure | Source |
 |---|---|---|---|
-| Born | 19 August 1969. Place: Long Beach, California, say the Guardian and AP obituaries; Clarksdale, Mississippi, say XXL magazine's long 2011 feature and the City of Clarksdale's own website. Not settled. Both sides agree he spent much of his childhood in Clarksdale. | ❓ birthplace; ✅ date | [link](https://www.xxlmag.com/nate-dogg-free-my-soul-may-2011-magazine-story-excerpt/) |
+| Born | 19 August 1969. The Long Beach Press-Telegram, his hometown paper, reporting from a family event in 2020, says he was born in Long Beach, that the family moved to Mississippi, and that he came back to Long Beach at 14. That one sentence explains both stories. The Guardian and AP also say Long Beach. XXL magazine and the City of Clarksdale's website say he was born in Clarksdale. | 🟡 Long Beach now the better-supported answer; ✅ date | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
 | Father | A strict preacher. XXL says the family lived above the church's main hall and that a sick child still had to listen to the service over the intercom; years later the father threw his son's solo record away because of the swearing. | ✅ preacher (Guardian, XXL, Clarksdale); 🟡 the details | [link](https://www.xxlmag.com/nate-dogg-free-my-soul-may-2011-magazine-story-excerpt/) |
 | Mother | Led the church choir, according to Clarksdale's website. | 🟡 | [link](https://www.cityofclarksdale.org/artists/nate-dogg/) |
-| Church singing | He sang in the choir at Life Line Baptist Church in Clarksdale and at New Hope Baptist Church in Long Beach. Wikipedia says his first performance was at age four; the page it cites did not show that detail when checked. | ✅ New Hope; 🟡 Life Line; ⚪ age four | [link](https://www.cityofclarksdale.org/artists/nate-dogg/) |
+| Church singing | He sang in the choir at Life Line Baptist Church in Clarksdale, and at New Hope Baptist Church in Long Beach, where the Press-Telegram says he sang alongside his family. Wikipedia says his first performance was at age four; the page it cites did not show that detail when checked. | ✅ New Hope; 🟡 Life Line; ⚪ age four | [link](https://www.cityofclarksdale.org/artists/nate-dogg/) |
 | Parents' divorce | His parents divorced when he was 14 and he moved to Long Beach with his mother and five brothers and sisters. In his own 2004 account he had spent every summer at his grandmother's house on Lime Avenue in east Long Beach and moved in at 14. | ✅ | [link](https://www.vice.com/en/article/how-v11n7/) |
 | Music at home | He said his family listened only to gospel and that this is where his voice came from. His idols: Marvin Gaye, Stevie Wonder, Maurice White of Earth, Wind & Fire; among rappers LL Cool J, Run-DMC and Special Ed. | ✅ his own words, 2004 | [link](https://www.vice.com/en/article/how-v11n7/) |
 | Parents' names | Not given by the reliable outlets opened, and not recorded here. |  |  |
@@ -71,11 +71,11 @@ The short version: church, choir, a strict father, a move across the country at 
 |---|---|---|---|
 | School | Long Beach Polytechnic High School, where he sang in the choir. He said the group 213 'was born' there. | ✅ | [link](https://www.vice.com/en/article/how-v11n7/) |
 | Meeting Snoop Dogg | His own version: through church picnics and basketball games at about 13 or 14; he was two years older. XXL's version: at Poly High, trading rhymes in the gym. Snoop said at the funeral that they connected at Poly in 1986. | ✅ friends by the mid-1980s; 🟡 where | [link](https://www.vice.com/en/article/how-v11n7/) |
-| Are he and Snoop cousins? | The Guardian and others say so. But in his own 2004 account he describes meeting Snoop as a teenager through church and does not call him a cousin, and AP calls them friends. Treat as 'often described as cousins; not confirmed'. | ⚪ | [link](https://www.theguardian.com/music/2011/mar/16/nate-dogg-obituary) |
+| Are he and Snoop cousins? | The Guardian and his hometown paper, the Press-Telegram (2020), both call Snoop his cousin. But in his own 2004 account he describes meeting Snoop as a teenager through church and does not call him a cousin, and AP calls them friends. Reported by good outlets; the exact family link has never been explained. | 🟡 | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
 | Warren G | Went to a different school, Jordan High. Warren G says all three were childhood friends. | 🟡 | [link](https://www.vice.com/en/article/warren-g-g-funk-interview-2018) |
 | Leaving school | Obituaries say he dropped out at 16 or 17 to join the Marines. He himself said in 2004 that he joined 30 days after high school graduation. Not resolved. | ❓ | [link](https://www.today.com/popculture/five-things-know-about-late-rapper-nate-dogg-wbna42114404) |
-| US Marine Corps | About three years. Reported job: ammunition specialist. | ✅ three years (Guardian, XXL, E!); 🟡 the job | [link](https://www.cityofclarksdale.org/artists/nate-dogg/) |
-| Okinawa, Japan | Wikipedia says he was stationed at Camp Schwab in Okinawa with the Materiel Readiness Battalion, 3rd Force Service Support Group. This traces back to one website (BlackPast). No obituary opened, no Marine Corps source and no Japanese source mentions it, and he did not mention it in his 2004 account. See chapter 19. | ⚪ single source | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
+| US Marine Corps | About three years, served overseas according to the Press-Telegram. Reported job: ammunition specialist. | ✅ three years; 🟡 'overseas' and the job | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
+| Okinawa, Japan | Wikipedia says he was stationed at Camp Schwab in Okinawa with the Materiel Readiness Battalion, 3rd Force Service Support Group. This traces back to one website (BlackPast). No obituary opened, no Marine Corps source and no Japanese source mentions it, and he did not mention it in his 2004 account. His hometown paper says only 'overseas', which fits Okinawa but does not name it. See chapter 19. | ⚪ single source | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
 | How he left the Marines | Sources conflict: 'honorably discharged in 1989' (BlackPast) against 'dishonorably discharged' (an AP-based obituary and XXL). XXL adds an unattributed story about why, which is not repeated here because it has no named source. | ❓ | [link](https://abc7news.com/archive/8018111/) |
 | After the Marines | He said his mother told him he was grown and had to move out; he and Snoop lived in hotels, made about $100 a day, spent $75 and put the rest into music. He said the crime ended once they had record deals. | 🟡 his own words, 2004 | [link](https://www.vice.com/en/article/how-v11n7/) |
 
@@ -438,7 +438,7 @@ The owner asked about his personal difficulties. These are public court and medi
 | January 2010 | Warren G said he was in therapy, improving slowly, relearning basic movement 'like starting over'. | 🟡 | [link](https://theboombox.com/warren-g-says-nate-dogg-is-recovering-well-from-second-stroke/) |
 | 15 March 2011 | Died in Long Beach at 41. His manager said he had been making real progress and that his memory and awareness had returned, so the death was unexpected. Cause given by the family's side: complications of the strokes. | ✅ | [link](https://www.mtv.com/news/t0cnfu/nate-dogg-death) |
 | 26 March 2011 | Memorial at the Queen Mary Dome in Long Beach. Snoop Dogg, Dr. Dre, Warren G, The Game, DJ Quik and Mack 10 attended. | ✅ | [link](https://www.cbsnews.com/news/snoop-dogg-warren-g-lead-mourners-at-nate-doggs-funeral) |
-| Feb–Mar 2020 | A new headstone at Forest Lawn in Long Beach, carved with 'King of Hooks'; about 100 people came, including Daz Dillinger. Who paid is not reported. | 🟡 | [link](https://www.tmz.com/2020/03/02/nate-dogg-new-headstone-cemetery-long-beach-king-of-hooks/) |
+| 29 Feb 2020 | A new headstone unveiled at Forest Lawn in Long Beach, before more than 100 family members and friends. It was designed by Tim Morris, known online as 'Cemetery Tim', who also made markers for Eazy-E and Lisa 'Left Eye' Lopes. His sister called it a work of art that shows his music, his city, his style and his military service. Who paid is not reported. | ✅ Press-Telegram, read by the owner | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
 
 #### Other difficulties
 | Topic | What is reported | How sure | Source |
@@ -499,7 +499,7 @@ Checked because the site's owner is Japanese and because the Okinawa story is re
 | Topic | Finding | How sure | Source |
 |---|---|---|---|
 | Marine service in Okinawa | English Wikipedia places him at Camp Schwab (キャンプ・シュワブ) in Okinawa. The claim traces to one website; no Japanese-language source found mentions it, and Japanese Wikipedia says nothing about the Marines at all. | ⚪ single source | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
-| His family on his service | At the 2020 headstone unveiling a relative said the stone was meant to express, among other things, his military service. | 🟡 HIP HOP DNA, citing the Press-Telegram | [link](https://hiphopdna.jp/news/9711) |
+| His family on his service | At the 2020 headstone unveiling his sister said the design captures every part of him, including his military service. The same report says he served three years as a Marine 'overseas', without naming a country. | ✅ Press-Telegram, read by the owner | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
 | Japanese news of his death | 「ラッパーのネイト・ドッグ死去、スヌープ・ドッグが追悼」 = 'Rapper Nate Dogg dies; Snoop Dogg pays tribute' (AFPBB, 17 Mar 2011). Billboard JAPAN reported the funeral date on 23 March. He died four days after the Tohoku earthquake, and Japanese coverage found was thin. | 🟡 | [link](https://www.afpbb.com/articles/-/2790935) |
 | How Japanese writers see him | 「【入門】ヒップホップの客演王ネイト・ドッグ。彼が参加したベスト・ソング11選」 = 'Beginner's guide: Nate Dogg, hip hop's king of guest spots; his 11 best appearances' (HIP HOP DNA, 20 Aug 2020). Its case: his choruses carried records far beyond the West Coast. | 🟡 | [link](https://hiphopdna.jp/news/11972) |
 | Clarksdale, in Japanese | In a 2019 Yahoo! News Japan column by the music writer Tomoyuki Yamazaki, the young blues guitarist Christone 'Kingfish' Ingram says he likes Nate Dogg, who came from Clarksdale, Mississippi, like him. (Search preview only.) | 🟡 preview only | [link](https://news.yahoo.co.jp/search?p=%E3%83%8D%E3%82%A4%E3%83%88%E3%83%BB%E3%83%89%E3%83%83%E3%82%B0&ei=utf-8) |
@@ -511,9 +511,11 @@ Checked because the site's owner is Japanese and because the Okinawa story is re
 | Item | Detail | How sure | Source |
 |---|---|---|---|
 | The title | 'King of Hooks', used by the press and carved on his headstone. | ✅ | [link](https://www.tmz.com/2020/03/02/nate-dogg-new-headstone-cemetery-long-beach-king-of-hooks/) |
+| His family's view | His sister, who called him by the family nickname Buddy, said much of who he was is in his music, and that hearing his voice on the radio is a blessing. | ✅ Press-Telegram | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
 | Critics | Nelson George: nobody before him had made hook singing an art form. Charlie Wilson: he brought real R&B into hip hop. | 🟡 XXL | [link](https://www.xxlmag.com/nate-dogg-free-my-soul-may-2011-magazine-story-excerpt/) |
 | Heirs to the style | Snoop reportedly called Ty Dolla $ign his reincarnation (2020), which Ty said honoured him; a son said people once wanted Akon to replace his father. | ✅ | [link](https://www.complex.com/music/2020/11/nate-doggs-song-responds-to-snoop-dogg-claiming-ty-dolla-sign-is-reincarnation-of-father) |
 | Still on the charts | A 2024 UK hit sampled him; ''Till I Collapse' keeps growing. | 🟡 | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
+| A Grammy-winning album after his death | His voice was used on an Anderson .Paak album that won the Grammy for best R&B album in January 2020. | ✅ Press-Telegram, 29 Feb 2020 | [link](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) |
 | Unheard music | Warren G said in 2011 that he held about eight finished songs with Nate on old tapes; some came out in 2012 and 2015 and one more is promised. A posthumous album announced in 2012 never appeared. His son says about 500 recordings are missing. | 🟡 | [link](https://www.xxlmag.com/warren-g-discusses-upcoming-nate-dogg-album/) |
 | Gospel | Warren G says the producer Fredwreck holds a gospel project Nate recorded; one headline says he had hoped to make gospel music. | 🟡 | [link](https://www.xxlmag.com/warren-g-discusses-upcoming-nate-dogg-album/) |
 | A son in music | One son performs as NHale. | ✅ | [link](https://www.complex.com/music/a/jaelaniturnerwilliams/nate-dogg-son-speaks-out-widow-four-million-settlement) |
@@ -528,7 +530,7 @@ Tabloids, podcasts and family claims are kept here and nowhere else. Nothing in 
 | Snoop Dogg took about 500 unreleased master tapes from the grandmother's house. | His son, on a podcast in February 2026, repeating what an uncle told him. | Against: by the son's own account Snoop denies it; no court filing; no other family member has confirmed it publicly. For: nothing independent. Status: open. | [link](https://thesource.com/2026/02/11/nate-doggs-son-accuses-snoop-dogg-of-taking-his-fathers-masters/) |
 | He lost $5 million in the Death Row bankruptcy. | A BET article, quoted second-hand by another site. | His own court claim said at least $10 million. Neither figure was ever awarded as far as found. | [link](https://www.cheatsheet.com/entertainment/nate-dogg-millionaire-net-worth-time-death.html) |
 | A hologram of him would perform at Coachella 2012. | TMZ's unnamed sources. | A Tupac projection did appear that weekend; no report was found confirming one of Nate Dogg. | [link](https://www.spinmagazine.com/2012/04/nate-dogg-play-coachella-grave-hologram/) |
-| He was the cousin of Snoop Dogg. | Many obituaries and both Wikipedias. | His own 2004 account describes meeting Snoop as a teenager through church. Not confirmed either way. | [link](https://www.vice.com/en/article/how-v11n7/) |
+| He was the cousin of Snoop Dogg. | Many obituaries, both Wikipedias, and his hometown paper in 2020. | Reported as fact by good outlets, so this is more than a rumour; but his own 2004 account describes meeting Snoop as a teenager, and nobody has explained the family link. Kept here until it is explained. | [link](https://www.vice.com/en/article/how-v11n7/) |
 | He had 'over 40 charting singles' and 'more than 60 gold and platinum records'. | Repeated online, including on Japanese Wikipedia. | No reliable source found. Billboard's own Hot 100 count is 18. | [link](https://www.billboard.com/artist/nate-dogg/chart-history/hsi/) |
 | Warren G's first album earned over $100 million and saved the Def Jam label. | Warren G himself, in 2025. | The outlet that reported it did not verify it. The album is certified 3× Platinum. | [link](https://afrotech.com/warren-g-singlehandedly-took-def-jam-of-debt) |
 
@@ -567,7 +569,7 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - Los Angeles Times obituary, 17 Mar 2011 (blocked). Expected: birthplace, family, survivors. ([source](https://www.latimes.com/archives/la-xpm-2011-mar-17-la-me-nate-dogg-20110317-story.html))
 - New York Times obituary by Jon Caramanica, 17 Mar 2011 (blocked and paid). Expected: birthplace, Mississippi childhood. ([source](https://www.nytimes.com/2011/03/17/arts/music/nate-dogg-hip-hop-collaborator-dies-at-41.html))
 - Los Angeles Times, 28 Nov 2012, on the posthumous album that never appeared (blocked). ([source](https://www.latimes.com/entertainment/music/la-xpm-2012-nov-28-la-et-ms-posthumous-nate-dogg-album-20121128-story.html))
-- Long Beach Press-Telegram: death report (2011) and headstone report (29 Feb 2020) (blocked). Expected: childhood details, cousins, who paid for the stone. ([source](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/))
+- Long Beach Press-Telegram death report, 15 Mar 2011 (blocked; not yet read). ([source](https://www.presstelegram.com/2011/03/15/rapper-nathaniel-hale-nate-dogg-dies-at-41/))
 - BlackPast's biography (site error for two helpers; opened for a third). The likely origin of the Okinawa and 'honorably discharged' details: please check what it cites. ([source](https://blackpast.org/african-american-history/nate-dogg-nathaniel-dwayne-hale-1969-2011/))
 - The Times (London), 'Lives in brief: Nate Dogg', 19 Mar 2011 (not tried; probably paid). A possible second source for Okinawa. ([source](https://www.thetimes.com/world/us-world/article/lives-in-brief-nate-dogg-x65dnrvqr9r))
 - Old MTV News pages now redirect to MTV's front page: the June 2000 arrest, the charges dropped, the 1998 album news. Try the Internet Archive. ([source](https://www.mtv.com/news/1432599/nate-doggs-classics-to-see-light-of-day/))
@@ -580,6 +582,7 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 
 #### Checked by the owner
 - 10 Dec 2026: Los Angeles Times, 'Nate Dogg Unleashed', 6 Aug 1998. The owner opened it inside the Claude desktop app and pasted most of the text (the opening lines were not included). It gives his own reason for leaving Death Row (breach of contract over accounting), the founding of Dogg Foundation Records in late 1997, the album's 31 songs and second-disc title, and his plans. Summarised in my words in chapters 6, 11, 14 and 17. ([source](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html))
+- 10 Dec 2026: Long Beach Press-Telegram, 'Nate Dogg receives a new headstone at Forest Lawn Cemetery in Long Beach', 29 Feb 2020. The owner opened it and pasted the text (the last lines were cut off). It says he was born in Long Beach, moved to Mississippi and returned at 14; served three years as a Marine overseas; calls Snoop his cousin; and names the headstone's designer. It says four Grammy nominations, where the Recording Academy's page shows three. Summarised in my words in chapters 3, 15, 19 and 20. ([source](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/))
 
 ## 🔗 26. Related pages on this site
 - Warren G: the friend who carried the tape to Dr. Dre, and producer of 'Regulate' ([source](https://anishimori123.github.io/News/agents/music/producer/warren-g.html))
@@ -587,8 +590,8 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - Who gets a player to 100%? The people around Japanese athletes abroad: the same question (who opens the door, who pays) asked about sport ([source](https://anishimori123.github.io/News/agents/support-circle.html))
 
 ## ❓ Not verified / sources disagree
-- Birthplace: Long Beach (Guardian, AP, Wikipedia) or Clarksdale, Mississippi (XXL, City of Clarksdale, and the blues guitarist Kingfish in a Japanese interview).
-- Whether he and Snoop Dogg are cousins. His own 2004 account describes meeting Snoop as a teenager.
+- Birthplace: Long Beach (his hometown paper, the Guardian, AP) is now the better-supported answer; XXL, the City of Clarksdale and the blues guitarist Kingfish say Clarksdale, Mississippi. No birth record was seen.
+- How he and Snoop Dogg are related. Good outlets call them cousins; his own 2004 account describes meeting Snoop as a teenager.
 - Whether he dropped out of school at 16 or 17 (obituaries) or graduated (his own words).
 - Camp Schwab, Okinawa, his unit and 'ammunition specialist': traced to one website. No Marine Corps or Japanese source found.
 - How he left the Marines: 'honorably' (BlackPast) or 'dishonorably' (an AP-based obituary and XXL), and the year (1989 or about 1991).

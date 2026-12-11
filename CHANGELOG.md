@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.56** | 2026-12-10 |  | Nate Dogg page: his hometown paper's 2020 headstone report, read by the owner, makes Long Beach the better-supported birthplace and adds his sister's words. | 25 | 152,559 | about 10 minutes (no helpers) |
 | **v0.4.55** | 2026-12-10 |  | Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted. | 25 | 152,209 | about 10 minutes (no helpers) |
 | **v0.4.54** | 2026-12-10 |  | Nate Dogg page: Grammy nominations corrected from four to three after the Recording Academy's own page opened on a second try. | 25 | 151,704 | about 5 minutes (no helpers) |
 | **v0.4.53** | 2026-12-10 | 🆕 **💿 Death Row Records, 🎤 Nate Dogg, 🚪 Warren G** | New category Agents › Music › Producer, with its first three pages: Nate Dogg (the 'King of Hooks': childhood, discovery, every hit, money, troubles, best friend and 'enemy'), Warren G (the friend who opened the door) and Death Row Records (the label at the centre of his money story). | 25 | 151,647 | about 30 minutes of clock time (ten research helpers working in parallel, about 250 pages and searches) |
@@ -93,6 +94,24 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.56 — 2026-12-10
+**Summary:** Nate Dogg page: his hometown paper's 2020 headstone report, read by the owner, makes Long Beach the better-supported birthplace and adds his sister's words.  
+**Pages on site:** 25  
+**Words on site:** 152559  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Birthplace: the [Long Beach Press-Telegram, 29 Feb 2020](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/) says he was born in Long Beach, moved to Mississippi with his family and returned at 14. This explains why some sources say Clarksdale. Quick facts and chapter 3 updated; still marked as not fully settled.
+- Marines: the paper says three years "overseas" (no country named). Okinawa stays single-source.
+- Cousin of Snoop: the hometown paper says so too; mark raised from unverified to reported.
+- Headstone: exact date, more than 100 guests, the designer (Tim Morris, "Cemetery Tim"), and his sister's description. Siblings are not named on the page.
+- Legacy: his voice on an Anderson .Paak album that won a Grammy in January 2020.
+- Grammy count: the paper says four nominations; the Recording Academy's own page shows three. Both are now stated.
+- The article moved to "Checked by the owner".
+
+**Why**
+- The tools cannot open the Press-Telegram; the owner could.
 
 ## v0.4.55 — 2026-12-10
 **Summary:** Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted.  
