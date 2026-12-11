@@ -7,7 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
-| **v0.4.55** | 2026-12-10 |  | Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted. | 25 | 152,211 | about 10 minutes (no helpers) |
+| **v0.4.55** | 2026-12-10 |  | Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted. | 25 | 152,209 | about 10 minutes (no helpers) |
 | **v0.4.54** | 2026-12-10 |  | Nate Dogg page: Grammy nominations corrected from four to three after the Recording Academy's own page opened on a second try. | 25 | 151,704 | about 5 minutes (no helpers) |
 | **v0.4.53** | 2026-12-10 | 🆕 **💿 Death Row Records, 🎤 Nate Dogg, 🚪 Warren G** | New category Agents › Music › Producer, with its first three pages: Nate Dogg (the 'King of Hooks': childhood, discovery, every hit, money, troubles, best friend and 'enemy'), Warren G (the friend who opened the door) and Death Row Records (the label at the centre of his money story). | 25 | 151,647 | about 30 minutes of clock time (ten research helpers working in parallel, about 250 pages and searches) |
 | 🤖 **v0.4.52** | 2026-12-06 |  | Teruaki Sato page: he flew back to Japan and held a homecoming press conference at the Hanshin club office ("I will never forget Koshien"). | 22 | 135,407 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
@@ -97,7 +97,7 @@ How to add an entry: put it directly below this line, newest first. Start with `
 ## v0.4.55 — 2026-12-10
 **Summary:** Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted.  
 **Pages on site:** 25  
-**Words on site:** 152211  
+**Words on site:** 152209  
 **Time spent:** about 10 minutes (no helpers)
 
 **What changed**
