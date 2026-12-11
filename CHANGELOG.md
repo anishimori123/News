@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.54** | 2026-12-10 |  | Nate Dogg page: Grammy nominations corrected from four to three after the Recording Academy's own page opened on a second try. | 25 | 151,704 | about 5 minutes (no helpers) |
 | **v0.4.53** | 2026-12-10 | 🆕 **💿 Death Row Records, 🎤 Nate Dogg, 🚪 Warren G** | New category Agents › Music › Producer, with its first three pages: Nate Dogg (the 'King of Hooks': childhood, discovery, every hit, money, troubles, best friend and 'enemy'), Warren G (the friend who opened the door) and Death Row Records (the label at the centre of his money story). | 25 | 151,647 | about 30 minutes of clock time (ten research helpers working in parallel, about 250 pages and searches) |
 | 🤖 **v0.4.52** | 2026-12-06 |  | Teruaki Sato page: he flew back to Japan and held a homecoming press conference at the Hanshin club office ("I will never forget Koshien"). | 22 | 135,407 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
 | **v0.4.51** | 2026-12-05 | 🆕 **🎮 Fortnite and Epic Games** | New category Agents › Programming › Games, with its first page: Fortnite and Epic Games (founder, history, money, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes). | 22 | 135,173 | about 1 hour 50 minutes (eight research helpers, about 215 pages and searches) |
@@ -91,6 +92,19 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.54 — 2026-12-10
+**Summary:** Nate Dogg page: Grammy nominations corrected from four to three after the Recording Academy's own page opened on a second try.  
+**Pages on site:** 25  
+**Words on site:** 151704  
+**Time spent:** about 5 minutes (no helpers)
+
+**What changed**
+- Quick facts, the totals table and the timeline now say three nominations ('Regulate' 1995, 'Area Codes' 2002, 'Shake That' 2007), with a note that Wikipedia's fourth ('The Next Episode') did not carry his name. Source: [grammy.com](https://grammy.com/artists/nate-dogg/15636).
+- The "Sources I could not open" list is updated.
+
+**Why**
+- The owner asked why some sites could not be opened; a retry of the ones that had only given errors found this.
 
 ## v0.4.53 — 2026-12-10
 **Summary:** New category Agents › Music › Producer, with its first three pages: Nate Dogg (the 'King of Hooks': childhood, discovery, every hit, money, troubles, best friend and 'enemy'), Warren G (the friend who opened the door) and Death Row Records (the label at the centre of his money story).  

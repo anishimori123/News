@@ -42,7 +42,7 @@
   ],
   [
    "Grammy nominations",
-   "4, no wins"
+   "3 on the Recording Academy's own page, no wins (often reported as 4; the fourth, 'The Next Episode', did not carry his name)"
   ],
   [
    "Manager",
@@ -751,9 +751,9 @@
         "1995",
         "First Grammy nomination, for 'Regulate'.",
         "music",
-        "🟡 Wikipedia"
+        "✅ grammy.com"
        ],
-       "url": "https://en.wikipedia.org/wiki/Nate_Dogg"
+       "url": "https://grammy.com/artists/nate-dogg/15636"
       },
       {
        "cells": [
@@ -857,7 +857,7 @@
       {
        "cells": [
         "2006",
-        "'Shake That' with Eminem reaches No. 6; fourth Grammy nomination in 2007.",
+        "'Shake That' with Eminem reaches No. 6; a Grammy nomination follows in 2007 (his third on the official list).",
         "music",
         "✅"
        ],
@@ -1252,10 +1252,10 @@
       {
        "cells": [
         "Grammy nominations",
-        "4, no wins: 'Regulate' (1995), 'The Next Episode' (2001, uncredited), 'Area Codes' (2002), 'Shake That' (2007)",
-        "Wikipedia; grammy.com would not open"
+        "3, no wins, on the Recording Academy's own page: 'Regulate' (1995), 'Area Codes' (2002), 'Shake That' (2007). Wikipedia counts 4 by adding 'The Next Episode' (2001), where he sang without a credit",
+        "grammy.com, opened 10 Dec 2026"
        ],
-       "url": "https://en.wikipedia.org/wiki/Nate_Dogg"
+       "url": "https://grammy.com/artists/nate-dogg/15636"
       },
       {
        "cells": [
@@ -3334,8 +3334,8 @@
        "https://www.vibe.com/news/entertainment/nate-doggs-wife-children-split-estate-payout-1234846529/"
       ],
       [
-       "grammy.com's page for him (error). Expected: the official list of his four nominations.",
-       "https://www.grammy.com/artists/nate-dogg/12127"
+       "grammy.com: the first address gave an error; a second address opened later on 10 Dec 2026 and shows three nominations, not four (now used on this page).",
+       "https://grammy.com/artists/nate-dogg/15636"
       ],
       [
        "The Smoking Gun's copy of his Death Row court claim (not tried; known only through XXL).",

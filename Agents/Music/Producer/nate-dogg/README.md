@@ -20,7 +20,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Labels | Death Row (1993–98), Breakaway / The Dogg Foundation (1998), Elektra (2001–03), TVT with 213 (2004) |
 | Hot 100 songs | 18 by Billboard's count (22 on a wider count); one No. 1, three top-ten |
 | Biggest song today | ''Till I Collapse' with Eminem: 8× Platinum in the US, about 2.6 billion Spotify plays (estimate) |
-| Grammy nominations | 4, no wins |
+| Grammy nominations | 3 on the Recording Academy's own page, no wins (often reported as 4; the fourth, 'The Next Episode', did not carry his name) |
 | Manager | Rod McGrew |
 | Family | Married in 2008; nine children recognised by the court; no will |
 | Social media | None in the modern sense; a MySpace page that was hacked in 2008 |
@@ -141,7 +141,7 @@ My own division into chapters, for orientation. Dates come from the table below.
 | 15 Dec 1992 | First appears on a record: Dr. Dre's The Chronic. | music | ✅ | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
 | 1993 | Signs with Death Row Records. Sings on Snoop's Doggystyle ('Ain't No Fun') and on 'Indo Smoke', his first Hot 100 entry (No. 56). | music | 🟡 | [link](https://en.wikipedia.org/wiki/Nate_Dogg_discography) |
 | April 1994 | 'Regulate' with Warren G: enters the Hot 100 at 57 and climbs to No. 2. | music | ✅ | [link](https://en.wikipedia.org/wiki/Regulate_(song)) |
-| 1995 | First Grammy nomination, for 'Regulate'. | music | 🟡 Wikipedia | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
+| 1995 | First Grammy nomination, for 'Regulate'. | music | ✅ grammy.com | [link](https://grammy.com/artists/nate-dogg/15636) |
 | 1996 | Tried for armed robbery: acquitted on one count, jury could not agree on the other, not retried. | court | ✅ AP | [link](https://abc7news.com/archive/8018111/) |
 | 22 Oct 1996 | First single under his own name, 'Never Leave Me Alone' (No. 33). | music | 🟡 | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
 | 14 Jan 1997 | His album G-Funk Classics, Vol. 1 comes out on Death Row and is pulled from sale about a week later because of the label's legal problems. | music | 🟡 Wikipedia | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
@@ -153,7 +153,7 @@ My own division into chapters, for orientation. Dates come from the table below.
 | May 2003 | '21 Questions' with 50 Cent spends four weeks at No. 1. | music | ✅ | [link](https://en.wikipedia.org/wiki/21_Questions) |
 | 2003 | Third album, 'Nate Dogg', shelved by Elektra; it circulated unofficially. | music | ⚪ Wikipedia marks it 'citation needed' | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
 | 17 Aug 2004 | 213's only album, The Hard Way, reaches No. 4 on the Billboard 200. | music | 🟡 | [link](https://en.wikipedia.org/wiki/The_Hard_Way_(213_album)) |
-| 2006 | 'Shake That' with Eminem reaches No. 6; fourth Grammy nomination in 2007. | music | ✅ | [link](https://en.wikipedia.org/wiki/Shake_That) |
+| 2006 | 'Shake That' with Eminem reaches No. 6; a Grammy nomination follows in 2007 (his third on the official list). | music | ✅ | [link](https://en.wikipedia.org/wiki/Shake_That) |
 | About 2007 | Asks the Death Row bankruptcy court for at least $10 million in unpaid royalties. | money | 🟡 XXL, citing court papers | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
 | 19 Dec 2007 | First stroke; his left side is weakened. | health | ✅ | [link](https://www.xxlmag.com/nate-dogg-alive-and-well-says-manager/) |
 | March 2008 | Pleads guilty to battery and aggravated trespass over a 2006 incident; three years' probation. | court | 🟡 XXL, sourced to TMZ | [link](https://www.xxlmag.com/nate-dogg-pleads-guilty-to-domestic-violence-charges/) |
@@ -200,7 +200,7 @@ The Hot 100 is Billboard magazine's weekly list of the 100 most popular songs in
 | Top 10 | 3: '21 Questions' (1), 'Regulate' (2), 'Shake That' (6) | tally | [link](https://en.wikipedia.org/wiki/Nate_Dogg_discography) |
 | Top 40 | 9 on Billboard's count; 10 with 'The Next Episode' | tally | [link](https://en.wikipedia.org/wiki/Nate_Dogg_discography) |
 | Number ones | 1: '21 Questions' (2003) | Wikipedia; Stereogum's 'The Number Ones' column | [link](https://stereogum.com/2204236/the-number-ones-50-cents-21-questions-feat-nate-dogg/columns/the-number-ones) |
-| Grammy nominations | 4, no wins: 'Regulate' (1995), 'The Next Episode' (2001, uncredited), 'Area Codes' (2002), 'Shake That' (2007) | Wikipedia; grammy.com would not open | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
+| Grammy nominations | 3, no wins, on the Recording Academy's own page: 'Regulate' (1995), 'Area Codes' (2002), 'Shake That' (2007). Wikipedia counts 4 by adding 'The Next Episode' (2001), where he sang without a credit | grammy.com, opened 10 Dec 2026 | [link](https://grammy.com/artists/nate-dogg/15636) |
 | Whole discography | 3 studio albums, 1 group album, about 60 singles, over 100 guest appearances | Wikipedia's discography page | [link](https://en.wikipedia.org/wiki/Nate_Dogg_discography) |
 
 #### How high his biggest songs climbed (101 minus the peak, so a longer bar is a bigger hit)
@@ -567,7 +567,7 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - The Times (London), 'Lives in brief: Nate Dogg', 19 Mar 2011 (not tried; probably paid). A possible second source for Okinawa. ([source](https://www.thetimes.com/world/us-world/article/lives-in-brief-nate-dogg-x65dnrvqr9r))
 - Old MTV News pages now redirect to MTV's front page: the June 2000 arrest, the charges dropped, the 1998 album news. Try the Internet Archive. ([source](https://www.mtv.com/news/1432599/nate-doggs-classics-to-see-light-of-day/))
 - Vibe, 31 Jan 2024, on the estate split (site error). ([source](https://www.vibe.com/news/entertainment/nate-doggs-wife-children-split-estate-payout-1234846529/))
-- grammy.com's page for him (error). Expected: the official list of his four nominations. ([source](https://www.grammy.com/artists/nate-dogg/12127))
+- grammy.com: the first address gave an error; a second address opened later on 10 Dec 2026 and shows three nominations, not four (now used on this page). ([source](https://grammy.com/artists/nate-dogg/15636))
 - The Smoking Gun's copy of his Death Row court claim (not tried; known only through XXL). ([source](https://www.thesmokinggun.com/))
 - Headline only: The Root, Colorlines and the Crunk Feminist Collective on the sexism in his songs. ([source](https://colorlines.com/articles/jay-smooth-remembers-all-nate-doggs-legacies-sexism-included))
 - Headline only: BET and The Source on a son saying the family was not invited to the G-Funk premiere. ([source](https://www.bet.com/article/yu3qrf/nate-dogg-s-son-speaks-out-on-snoop-dogg-and-warren-g))
