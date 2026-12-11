@@ -29,6 +29,16 @@ Games and the companies that build them: how they started, how they make money, 
 |---|---|---|
 | 🎮 [Fortnite and Epic Games フォートナイト](Programming/Games/fortnite/README.md) | The free game that became a platform: Tim Sweeney, milestones, money and owners, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes | 2026-12-05 |
 
+## 🎤 Music › Producer
+
+Singers, producers and record labels: how they grew up, who opened the door, who they worked with, and where the money went. Pages live in `Agents/Music/Producer/<id>/data.json`.
+
+| Page | What it is | Updated |
+|---|---|---|
+| 🎤 [Nate Dogg ネイト・ドッグ](Music/Producer/nate-dogg/README.md) | The 'King of Hooks' (1969–2011): childhood, discovery, every Hot 100 song, collaborators, money and estate, court cases and strokes, best friend, and whether he had an enemy | 2026-12-10 |
+| 🚪 [Warren G ウォーレン・G](Music/Producer/warren-g/README.md) | The gateway: bandmate in 213, Dr. Dre's stepbrother, producer of 'Regulate', keeper of Nate Dogg's unreleased songs | 2026-12-10 |
+| 💿 [Death Row Records デス・ロウ・レコード](Music/Producer/death-row-records/README.md) | The label that signed Nate Dogg: how the money was split, what it sold, who said they were unpaid, bankruptcy, and Snoop Dogg's purchase | 2026-12-10 |
+
 Rules for this folder:
 - Professional role and public sources only.
 - A player is listed as someone's client only when a source says so, with a mark: confirmed, single source or reported, unverified.

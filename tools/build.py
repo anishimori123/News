@@ -203,10 +203,10 @@ def chart_line(part):
     return "".join(out)
 
 
-def chart_hbars(items, unit, mx=None, fmt=str, colors=None):
+def chart_hbars(items, unit, mx=None, fmt=str, colors=None, left=190):
     """items = [(label, value)]. One horizontal bar per row with the value written at the end."""
     mx = mx or max(v for _, v in items)
-    lh, left, w = 34, 190, 760
+    lh, w = 34, 760  # "left" is the width kept for labels; a part can widen it with "label_width"
     out = [f'<svg viewBox="0 0 {w} {len(items) * lh + 8}" role="img" aria-label="{E(unit)}" class="chart">']
     for i, (lab, v) in enumerate(items):
         y = i * lh + 6
@@ -629,7 +629,8 @@ def build_md(d, sport):
     return "\n".join(o) + "\n"
 
 # ---------------------------------------------------------------- generic pages (agents, topics)
-CATEGORY_EMOJI = {"Programming/Games": "🎮", "Programming": "💻"}
+CATEGORY_ORDER = ["Programming/Games", "Music/Producer"]  # order of the sub-category headings on the home page
+CATEGORY_EMOJI = {"Programming/Games": "🎮", "Programming": "💻", "Music/Producer": "🎤", "Music": "🎵"}
 
 
 def generic_files(folder="Agents"):
@@ -656,7 +657,7 @@ def parts_html(parts):
         elif part["kind"] == "line":
             b.append(chart_line(part) + (f'<p class="small">{E(part["caption"])} {link("[source]", part["url"]) if part.get("url") else ""}</p>' if part.get("caption") else ""))
         elif part["kind"] == "hbars":
-            b.append(chart_hbars([(l, v) for l, v in part["items"]], part["unit"], colors=[SERIES[i % len(SERIES)] for i in range(len(part["items"]))])
+            b.append(chart_hbars([(l, v) for l, v in part["items"]], part["unit"], colors=[SERIES[i % len(SERIES)] for i in range(len(part["items"]))], left=part.get("label_width", 190))
                      + (f'<p class="small">{E(part["caption"])} {link("[source]", part["url"]) if part.get("url") else ""}</p>' if part.get("caption") else ""))
         else:
             b.append("<ul>" + "".join(f'<li>{E(t)} {link("[source]", u) if u else ""}</li>' for t, u in part["rows"]) + "</ul>")
@@ -929,7 +930,7 @@ def main():
     body = f"<h1>📚 People I follow</h1><p>My own database: athletes, the people around them, and how the sports business works.</p><h2>🏅 Sports</h2>{cards}"
     if ocards:
         body += f"<h2>🤝 Agents</h2>{ocards}"
-    for cat in sorted({c for _, c, _ in others if c}):  # sub-categories under Agents, each with its own heading
+    for cat in sorted({c for _, c, _ in others if c}, key=lambda c: (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, c)):  # sub-categories under Agents, each with its own heading
         body += (f'<h2>{CATEGORY_EMOJI.get(cat, "📂")} Agents › {E(cat.replace("/", " › "))}</h2>'
                  + "".join(ocard(f, c, d) for f, c, d in others if c == cat))
     cfg = ROOT / "tools" / "site_config.json"

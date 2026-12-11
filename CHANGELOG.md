@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.53** | 2026-12-10 | 🆕 **💿 Death Row Records, 🎤 Nate Dogg, 🚪 Warren G** | New category Agents › Music › Producer, with its first three pages: Nate Dogg (the 'King of Hooks': childhood, discovery, every hit, money, troubles, best friend and 'enemy'), Warren G (the friend who opened the door) and Death Row Records (the label at the centre of his money story). | 25 | 151,647 | about 30 minutes of clock time (ten research helpers working in parallel, about 250 pages and searches) |
 | 🤖 **v0.4.52** | 2026-12-06 |  | Teruaki Sato page: he flew back to Japan and held a homecoming press conference at the Hanshin club office ("I will never forget Koshien"). | 22 | 135,407 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
 | **v0.4.51** | 2026-12-05 | 🆕 **🎮 Fortnite and Epic Games** | New category Agents › Programming › Games, with its first page: Fortnite and Epic Games (founder, history, money, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes). | 22 | 135,173 | about 1 hour 50 minutes (eight research helpers, about 215 pages and searches) |
 | **v0.4.50** | 2026-12-02 |  | Teruaki Sato page: his Cubs introduction on 30 Nov (English greeting, no uniform number yet) and the start of the MLB lockout. | 21 | 124,595 | about 15 minutes (no helpers) |
@@ -90,6 +91,26 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.53 — 2026-12-10
+**Summary:** New category Agents › Music › Producer, with its first three pages: Nate Dogg (the 'King of Hooks': childhood, discovery, every hit, money, troubles, best friend and 'enemy'), Warren G (the friend who opened the door) and Death Row Records (the label at the centre of his money story).  
+**New pages:** 💿 Death Row Records, 🎤 Nate Dogg, 🚪 Warren G  
+**Pages on site:** 25  
+**Words on site:** 151647  
+**Time spent:** about 30 minutes of clock time (ten research helpers working in parallel, about 250 pages and searches)
+
+**What changed**
+- New folder `Agents/Music/Producer/` and a new home-page heading "Agents › Music › Producer" (icon added to `CATEGORY_EMOJI` in `tools/build.py`).
+- **Nate Dogg** (26 chapters): the owner's nine questions answered in one table; newest news (the February 2026 master-tapes claim against Snoop Dogg, the 2025 plan to sell his music rights); how he grew up; who discovered him, step by step; what a hook singer is and G-funk in plain words; a life chart and timeline; every Hot 100 song (18 by Billboard's count, 22 on a wider count) with a chart; famous songs that never charted; how the big songs were made; who he worked with most (chart); money, with charts of certified sales and Spotify plays and an honest "not public" on what he was paid; manager and people around him; best friend; enemy; court cases, illness and death; criticism; his own words; character; the Japan link (the Okinawa story rests on one source); legacy; a labelled rumours table; my analysis; videos; sources not opened.
+- **Warren G**: timeline, three versions of why Death Row did not sign him, songs with Nate Dogg, the unreleased tapes, money (mostly his own claims, labelled), conflicts, and what he does today.
+- **Death Row Records**: how a label, a distributor and an artist split money, in plain words; timeline from 1991 to the 2025–26 court rulings; sales chart; who said they were not paid; Nate Dogg's years there; allegations and convictions kept apart; who owns it today.
+- The folder is named Music/Producer as the owner asked. The page says plainly that Nate Dogg was mainly a singer and songwriter, with only five producer credits found.
+- No "What fans are saying" section: Yahoo! News Japan had no current article about him (one 2019 result).
+- `tools/build.py`: bar charts accept an optional `label_width` (room for long labels; default unchanged), and `CATEGORY_ORDER` sets the order of the sub-category headings on the home page (Programming › Games first, then Music › Producer).
+- `README.md` and `Agents/README.md` list the new pages.
+
+**Why**
+- The owner asked for a Music/Producer section starting with Nate Dogg: who he worked with and earned most from, his difficulties, how he grew up, who discovered him, his hits, his best friend and his enemy.
 
 ## v0.4.52 — 2026-12-06
 **🤖 Found by: weekly scheduled check**
