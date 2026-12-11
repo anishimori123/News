@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.57** | 2026-12-10 |  | Nate Dogg page: the "enemy" chapter corrected after the owner opened BlackPast's biography, which reports a mid-1990s fight with two rappers from the rival label Ruthless Records. | 25 | 152,983 | about 10 minutes (no helpers) |
 | **v0.4.56** | 2026-12-10 |  | Nate Dogg page: his hometown paper's 2020 headstone report, read by the owner, makes Long Beach the better-supported birthplace and adds his sister's words. | 25 | 152,559 | about 10 minutes (no helpers) |
 | **v0.4.55** | 2026-12-10 |  | Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted. | 25 | 152,209 | about 10 minutes (no helpers) |
 | **v0.4.54** | 2026-12-10 |  | Nate Dogg page: Grammy nominations corrected from four to three after the Recording Academy's own page opened on a second try. | 25 | 151,704 | about 5 minutes (no helpers) |
@@ -94,6 +95,21 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.57 — 2026-12-10
+**Summary:** Nate Dogg page: the "enemy" chapter corrected after the owner opened BlackPast's biography, which reports a mid-1990s fight with two rappers from the rival label Ruthless Records.  
+**Pages on site:** 25  
+**Words on site:** 152983  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Correction: the page had said no feud was found. [BlackPast](https://blackpast.org/african-american-history/nate-dogg-nathaniel-dwayne-hale-1969-2011/) (read by the owner) says Death Row and Ruthless Records artists traded insults and that Nate Dogg hit the rapper Dresta with a golf club at a video shoot; an [XXL blog post](https://www.xxlmag.com/put-put-pass/) recalls him beating B.G. Knocc Out on a Montell Jordan video set. The two disagree on details. Added to chapters 1 and 14 with a 🟡 mark.
+- Okinawa: BlackPast is confirmed as the origin of the Camp Schwab story. The text shows no source and has name errors, so the claim stays "one source".
+- BlackPast's unsourced line about drug addiction is recorded as not confirmed and not used as fact.
+- BlackPast moved to "Checked by the owner".
+
+**Why**
+- The tools could not open BlackPast; the owner could.
 
 ## v0.4.56 — 2026-12-10
 **Summary:** Nate Dogg page: his hometown paper's 2020 headstone report, read by the owner, makes Long Beach the better-supported birthplace and adds his sister's words.  
