@@ -38,7 +38,7 @@ Nate Dogg (Nathaniel Dwayne Hale, 1969–2011) sang the choruses on many of the 
 | What were his personal difficulties? | Six criminal cases between the mid-1990s and 2008 (one acquittal, three convictions by plea for a gun, marijuana, and battery with trespass, two dismissals), a long money fight with Death Row, two strokes (December 2007 and September 2008), and death at 41. He left no will, and his family has argued over his estate for 15 years. | ✅ most items from AP reports | [link](https://www.washingtontimes.com/news/2009/apr/15/stalking-charge-dropped-against-nate-dogg-1/) |
 | What are all his hit songs? | Billboard counts 18 songs on its main chart, the Hot 100, under his name; a wider count that adds four songs where he sang without a Billboard credit gives 22. Three reached the top ten: '21 Questions' (No. 1), 'Regulate' (No. 2) and 'Shake That' (No. 6). The full table is in chapter 7. | 🟡 peaks from Wikipedia's table, song list from Billboard | [link](https://www.billboard.com/artist/nate-dogg/chart-history/hsi/) |
 | Who was his best buddy? | No source names one. The record supports two: Warren G (the day-to-day partner, who says they even fought and made up the next morning) and Snoop Dogg (friends since 1986). Daz Dillinger is called his best friend in one headline. | 🟡 | [link](https://www.cbsnews.com/news/snoop-dogg-warren-g-lead-mourners-at-nate-doggs-funeral) |
-| Who was his enemy? | No personal enemy, feud or diss record was found. His one documented conflict was about money, with Suge Knight and Death Row Records. After his death, one of his sons has publicly accused Snoop Dogg over missing master tapes (February 2026); that is an unproven claim, and by the son's own account Snoop denies it. | 🟡 based on finding nothing in a limited search | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
+| Who was his enemy? | No personal enemy, feud or diss record was found. His one documented conflict was about money, with Death Row Records: he said in 1998 that the label broke his contract over accounting, and later claimed $10 million from Suge Knight in court. After his death, one of his sons has publicly accused Snoop Dogg over missing master tapes (February 2026); that is an unproven claim, and by the son's own account Snoop denies it. | 🟡 based on finding nothing in a limited search | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
 
 ## 📰 2. Newest news (2025–2026)
 He died in 2011, so the news is about his music, his estate and the people he left behind. None of it is settled.
@@ -145,7 +145,9 @@ My own division into chapters, for orientation. Dates come from the table below.
 | 1996 | Tried for armed robbery: acquitted on one count, jury could not agree on the other, not retried. | court | ✅ AP | [link](https://abc7news.com/archive/8018111/) |
 | 22 Oct 1996 | First single under his own name, 'Never Leave Me Alone' (No. 33). | music | 🟡 | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
 | 14 Jan 1997 | His album G-Funk Classics, Vol. 1 comes out on Death Row and is pulled from sale about a week later because of the label's legal problems. | music | 🟡 Wikipedia | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
+| Late 1997 | Released from his Death Row contract, by his account because the label breached it over accounting. Founds Dogg Foundation Records. | money | ✅ LA Times, 6 Aug 1998 | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 | 21 Jul 1998 | G-Funk Classics, Vol. 1 & 2 finally released by Breakaway Entertainment and his own Dogg Foundation label, as he leaves Death Row. Billboard 200 peak: 58. | music | 🟡 | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
+| 9 Aug 1998 | Sings with Warren G at a sold-out radio festival at Irvine Meadows. He is 28. | music | ✅ LA Times | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 | June 2000 | Arrested on kidnapping and arson allegations made by a former girlfriend; those charges were later dismissed and he pleaded no contest to a gun charge. Dr. Dre is reported to have posted his $1 million bond so he could join the Up in Smoke Tour. | court | ✅ outcome (AP); 🟡 the bond | [link](https://www.nme.com/news/music/nate-dogg-10-1386238) |
 | 2000–01 | The run: 'The Next Episode' (23), 'Oh No', 'Lay Low', 'Area Codes' (24), 'Can't Deny It' (25). | music | 🟡 | [link](https://en.wikipedia.org/wiki/Nate_Dogg_discography) |
 | 4 Dec 2001 | Second album, Music & Me, on Elektra Records. Billboard 200 peak 32; about 400,000 copies. | music | 🟡 | [link](https://en.wikipedia.org/wiki/Music_%26_Me_(Nate_Dogg_album)) |
@@ -202,6 +204,7 @@ The Hot 100 is Billboard magazine's weekly list of the 100 most popular songs in
 | Number ones | 1: '21 Questions' (2003) | Wikipedia; Stereogum's 'The Number Ones' column | [link](https://stereogum.com/2204236/the-number-ones-50-cents-21-questions-feat-nate-dogg/columns/the-number-ones) |
 | Grammy nominations | 3, no wins, on the Recording Academy's own page: 'Regulate' (1995), 'Area Codes' (2002), 'Shake That' (2007). Wikipedia counts 4 by adding 'The Next Episode' (2001), where he sang without a credit | grammy.com, opened 10 Dec 2026 | [link](https://grammy.com/artists/nate-dogg/15636) |
 | Whole discography | 3 studio albums, 1 group album, about 60 singles, over 100 guest appearances | Wikipedia's discography page | [link](https://en.wikipedia.org/wiki/Nate_Dogg_discography) |
+| A conflict to note | The Los Angeles Times wrote in August 1998 that 'Nobody Does It Better' had reached the national Top 10. Its Hot 100 peak is 18, so the paper probably meant another chart (for example the rap or R&B chart). Not resolved. | LA Times, 6 Aug 1998, against Wikipedia's table | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 
 #### How high his biggest songs climbed (101 minus the peak, so a longer bar is a bigger hit)
 - 21 Questions (No. 1): 100 points (No. 1 = 100)
@@ -340,9 +343,9 @@ ESTIMATE: Kworb, a third-party tracker, updated 3 Dec 2026. All his songs togeth
 #### His record deals
 | Years | Deal | Money | Label | How sure | Source |
 |---|---|---|---|---|---|
-| 1993–98 | Death Row Records | Terms not public. His album was advertised years before it appeared, released in January 1997, and pulled a week later. | REPORTED | 🟡 | [link](https://www.hotnewhiphop.com/261940-the-story-of-nate-dogg-the-king-of-hooks-news) |
+| 1993–98 | Death Row Records | Terms not public. His album was first advertised more than four years before it appeared. In August 1998 he told the Los Angeles Times he had been released because Death Row breached his contract over accounting issues; the label's lawyer declined to comment. | REPORTED (his own statement) | ✅ his statement, read by the owner | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 | About 2007 | Claim in the Death Row bankruptcy | He asked for at least $10 million in unpaid royalties; said he had not known about the September 2006 deadline for claims and could not recall signing his royalties away. Outcome not found. | REPORTED (XXL describing a court filing) | 🟡 | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
-| 1998 | Breakaway Entertainment and his own Dogg Foundation label | Released G-Funk Classics, Vol. 1 & 2. About 33,000 copies in the first week. | ESTIMATE | 🟡 | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
+| Late 1997–98 | His own label, Dogg Foundation Records (with Breakaway Entertainment) | He founded it late in 1997 after his release from Death Row. It put out G-Funk Classics, Vol. 1 & 2: two discs, 31 songs; the second disc, 'The Prodigal Son', holds what he recorded while the contract was being sorted out. About 33,000 copies in the first week. He planned a compilation of new artists and a rap musical for video; neither was found as released. | REPORTED; sales figure ESTIMATE | ✅ label story (LA Times); 🟡 sales | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 | 2001–03 | Elektra Records | Music & Me sold about 400,000 copies. No advance reported. A third album was shelved. | REPORTED | 🟡 | [link](https://en.wikipedia.org/wiki/Music_%26_Me_(Nate_Dogg_album)) |
 | 2004 | TVT Records (213, The Hard Way) | No. 4 album; Wikipedia lists about 500,000 US sales. | REPORTED | 🟡 | [link](https://en.wikipedia.org/wiki/The_Hard_Way_(213_album)) |
 | Fee per hook | Not found | No figure for what he charged to sing a chorus was found at any point in his career. |  |  |  |
@@ -350,8 +353,8 @@ ESTIMATE: Kworb, a third-party tracker, updated 3 Dec 2026. All his songs togeth
 #### Why his money changed over time
 | Period | Direction | Reason | How sure | Source |
 |---|---|---|---|---|
-| 1993–97 | ➡️ Famous but, by his account, unpaid | Death Row's artists have described going without proper royalty statements; several sued. He filed his own claim later. | 🟡 | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
-| 1998 | ⬇️ A solo album at last, but small | Released by a small label after a four-year delay, when the G-funk sound was out of fashion. | 🟡 my reading of the dates | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
+| 1993–97 | ➡️ Famous but, by his account, unpaid | He said in 1998 that Death Row broke his contract over accounting. The paper wrote that his career was put on hold as the label struggled after Dr. Dre left and Suge Knight went to prison. Other Death Row artists sued over royalties too. | ✅ his statement | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
+| 1998 | ⬇️ A solo album at last, but small | Released on his own small label after a delay of more than four years. The Los Angeles Times noted he was the label's only known name, so everything rode on this one album. | ✅ | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 | 2000–06 | ⬆️ His best years | Fourteen of his eighteen Hot 100 songs fall here. He said that after 'Oh No' artists phoned him about three times a day. | 🟡 | [link](https://urbanbridgez.com/2023/11/02/ub-celebrates-hiphop50-honoring-nate-dogg-revisit-ub-interview/) |
 | Dec 2007–2011 | ⬇️ No new work | Two strokes ended his recording career. His house in Pomona went into foreclosure. | 🟡 | [link](https://www.cheatsheet.com/entertainment/nate-dogg-millionaire-net-worth-time-death.html) |
 | After 2011 | ⬆️ The catalogue grows without him | Streaming turned ''Till I Collapse' from an album track into an 8× Platinum song. His estate was reported at $2.7 million in 2024 against a net-worth guess of $500,000 at his death. | 🟡 | [link](https://www.blackenterprise.com/nate-doggs-estate-settled-2-7-million-distribution-among-widow-and-nine-children/amp/) |
@@ -406,7 +409,7 @@ The word 'enemy' needs care. A rumour is never stated here as fact.
 
 | Possible 'enemy' | What is documented | Verdict | How sure | Source |
 |---|---|---|---|---|
-| Suge Knight and Death Row Records | A business conflict. His album was held back for years. In bankruptcy court papers he said Knight refused to account for royalties and lied to and threatened him, and he claimed at least $10 million. No public insult from Nate in an interview, and no statement by Knight about him, was found. | The only documented conflict of his life in music | 🟡 XXL describing a court filing | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
+| Suge Knight and Death Row Records | A business conflict. In 1998 he said publicly that Death Row had breached his contract over accounting and that being on a label felt like being 'a slave'; he did not name Knight. About 2007, in bankruptcy court papers, he said Knight refused to account for royalties and lied to and threatened him, and he claimed at least $10 million. No statement by Knight about him was found. | The only documented conflict of his life in music | ✅ 1998 statement (LA Times); 🟡 the court filing (XXL) | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
 | East Coast rappers (the 1990s coast feud) | Nothing ties him personally to any insult record or feud. He later sang for New York artists: Mos Def, Pharoahe Monch, Fabolous, 50 Cent, Mobb Deep, Jadakiss. | Not an enemy | 🟡 | [link](https://en.wikipedia.org/wiki/Nate_Dogg_discography) |
 | Dr. Dre, Daz, Kurupt, Snoop, Warren G | No falling-out found. Friction with Warren G was between friends (see chapter 13). | Not enemies | 🟡 | [link](https://www.complex.com/music/a/treyalston/warren-g-nate-dogg-def-jam-suge-knight) |
 | Snoop Dogg (after his death) | In November 2020 a son objected when Snoop reportedly called the singer Ty Dolla $ign Nate's 'reincarnation', adding he had nothing against either man. In February 2026 the son said Snoop took the master tapes; by the son's own account Snoop denies it. | A dispute between Snoop and an heir, not between Snoop and Nate. Unproven. | ✅ that the claims were made | [link](https://www.complex.com/music/2020/11/nate-doggs-song-responds-to-snoop-dogg-claiming-ty-dolla-sign-is-reincarnation-of-father) |
@@ -462,6 +465,10 @@ He gave few long interviews and had no blog; his MySpace page is known only beca
 
 | Topic | What he said (in my words) | Where and when | Source |
 |---|---|---|---|
+| Leaving Death Row | He said the label let him go because it had broken its contract with him over accounting, meaning how his money was counted and reported. Death Row's lawyer, David Kenner, declined to comment. | Los Angeles Times, 6 Aug 1998 (read by the owner) | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
+| Being on a label | With his own label he felt in control and free to decide for himself. In his words: 'You can be more creative when you're not feeling like a slave.' | Los Angeles Times, 6 Aug 1998 | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
+| His style | He said singing this way was the only thing he knew how to do, and he saw no reason to change what was not broken. | Los Angeles Times, 6 Aug 1998 | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
+| Nerves | Happy about the album but nervous: he knew he now had to go out and promote himself against a lot of competition. | Los Angeles Times, 6 Aug 1998 | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 | Why he sang | He wrote raps but delivered them sung, because he was a choir singer. | Vice, 2004 | [link](https://www.vice.com/en/article/how-v11n7/) |
 | Rapping | He could rap, only not as well as Snoop, so he built hooks around Snoop's verses. | to the author Nina Bhadreshwar, via XXL 2011 | [link](https://www.xxlmag.com/nate-dogg-free-my-soul-may-2011-magazine-story-excerpt/) |
 | Church | He said he grew up in church; his family listened only to gospel. | Vibe 2001 (via XXL); Vice 2004 | [link](https://www.vice.com/en/article/how-v11n7/) |
@@ -472,7 +479,6 @@ He gave few long interviews and had no blog; his MySpace page is known only beca
 | Dr. Dre | He was starstruck when they met, and wanted to work with him again. | Vice 2004; Urban Bridgez | [link](https://urbanbridgez.com/2023/11/02/ub-celebrates-hiphop50-honoring-nate-dogg-revisit-ub-interview/) |
 | Regrets | He would change nothing; every experience was a lesson. He joked he would like all his records to go platinum in one day. | Urban Bridgez | [link](https://urbanbridgez.com/2023/11/02/ub-celebrates-hiphop50-honoring-nate-dogg-revisit-ub-interview/) |
 | Early money | About $100 a day, $75 spent, the rest put into music. | Vice, 2004 | [link](https://www.vice.com/en/article/how-v11n7/) |
-| Death Row and Suge Knight | Nothing in an interview was found. His only recorded words on the subject are in the court claim. |  |  |
 
 ## 🧠 18. Character, from people who worked with him
 First-hand accounts only. Humour, Marine discipline and 'one-take' stories are often repeated online but were not confirmed.
@@ -560,7 +566,6 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 #### Could not open
 - Los Angeles Times obituary, 17 Mar 2011 (blocked). Expected: birthplace, family, survivors. ([source](https://www.latimes.com/archives/la-xpm-2011-mar-17-la-me-nate-dogg-20110317-story.html))
 - New York Times obituary by Jon Caramanica, 17 Mar 2011 (blocked and paid). Expected: birthplace, Mississippi childhood. ([source](https://www.nytimes.com/2011/03/17/arts/music/nate-dogg-hip-hop-collaborator-dies-at-41.html))
-- Los Angeles Times, 'Nate Dogg Unleashed', 6 Aug 1998 (blocked). Expected: his own account of the delayed album and of leaving Death Row. This is the most wanted one. ([source](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html))
 - Los Angeles Times, 28 Nov 2012, on the posthumous album that never appeared (blocked). ([source](https://www.latimes.com/entertainment/music/la-xpm-2012-nov-28-la-et-ms-posthumous-nate-dogg-album-20121128-story.html))
 - Long Beach Press-Telegram: death report (2011) and headstone report (29 Feb 2020) (blocked). Expected: childhood details, cousins, who paid for the stone. ([source](https://www.presstelegram.com/2020/02/29/nate-dogg-receives-a-new-headstone-at-forest-lawn-cemetery-in-long-beach/))
 - BlackPast's biography (site error for two helpers; opened for a third). The likely origin of the Okinawa and 'honorably discharged' details: please check what it cites. ([source](https://blackpast.org/african-american-history/nate-dogg-nathaniel-dwayne-hale-1969-2011/))
@@ -574,7 +579,7 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - Yahoo! News Japan column of 20 May 2019 by Tomoyuki Yamazaki (search preview only; the article address was not captured). ([source](https://news.yahoo.co.jp/search?p=%E3%83%8D%E3%82%A4%E3%83%88%E3%83%BB%E3%83%89%E3%83%83%E3%82%B0&ei=utf-8))
 
 #### Checked by the owner
-- Nothing yet. When you open one of these, paste what you find and it will be recorded here with the date.
+- 10 Dec 2026: Los Angeles Times, 'Nate Dogg Unleashed', 6 Aug 1998. The owner opened it inside the Claude desktop app and pasted most of the text (the opening lines were not included). It gives his own reason for leaving Death Row (breach of contract over accounting), the founding of Dogg Foundation Records in late 1997, the album's 31 songs and second-disc title, and his plans. Summarised in my words in chapters 6, 11, 14 and 17. ([source](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html))
 
 ## 🔗 26. Related pages on this site
 - Warren G: the friend who carried the tape to Dr. Dre, and producer of 'Regulate' ([source](https://anishimori123.github.io/News/agents/music/producer/warren-g.html))
@@ -589,7 +594,6 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - How he left the Marines: 'honorably' (BlackPast) or 'dishonorably' (an AP-based obituary and XXL), and the year (1989 or about 1991).
 - The year 213 formed (1990 or 1991) and where the first demo was really recorded.
 - Bachelor party or house party; any statement by Dr. Dre himself about discovering him.
-- The exact date he signed with Death Row (reported as 1993) and the date he left.
 - What anyone paid him: every fee, advance and royalty rate. The 'who paid him most' ranking on this page is my reading of public sales data.
 - The result of his $10 million claim against Death Row.
 - Whether he wrote his part on 'The Next Episode' (Wikipedia's credits disagree) and why '21 Questions' does not list him as a writer.
@@ -602,4 +606,7 @@ Standing rule of this site: every source that was blocked, paid, broken or seen 
 - Whether Warren G's 'I Found You!!!' has been released.
 - Who paid for the 2020 headstone.
 - His publisher, booking agent, and who manages the catalogue today.
+- The exact date he signed with Death Row (reported as 1993). He left in late 1997 by his own account; the exact date is not given.
+- Which 'national Top 10' the Los Angeles Times meant for 'Nobody Does It Better' in August 1998 (its Hot 100 peak is 18).
+- Whether Dogg Foundation Records ever released the planned compilation or the rap musical.
 

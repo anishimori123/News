@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.55** | 2026-12-10 |  | Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted. | 25 | 152,211 | about 10 minutes (no helpers) |
 | **v0.4.54** | 2026-12-10 |  | Nate Dogg page: Grammy nominations corrected from four to three after the Recording Academy's own page opened on a second try. | 25 | 151,704 | about 5 minutes (no helpers) |
 | **v0.4.53** | 2026-12-10 | 🆕 **💿 Death Row Records, 🎤 Nate Dogg, 🚪 Warren G** | New category Agents › Music › Producer, with its first three pages: Nate Dogg (the 'King of Hooks': childhood, discovery, every hit, money, troubles, best friend and 'enemy'), Warren G (the friend who opened the door) and Death Row Records (the label at the centre of his money story). | 25 | 151,647 | about 30 minutes of clock time (ten research helpers working in parallel, about 250 pages and searches) |
 | 🤖 **v0.4.52** | 2026-12-06 |  | Teruaki Sato page: he flew back to Japan and held a homecoming press conference at the Hanshin club office ("I will never forget Koshien"). | 22 | 135,407 | about 10 minutes (automatic weekly check; headlines only, no pages opened) |
@@ -92,6 +93,22 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.55 — 2026-12-10
+**Summary:** Nate Dogg and Death Row pages: his own 1998 words on why he left Death Row, from the Los Angeles Times article the owner opened and pasted.  
+**Pages on site:** 25  
+**Words on site:** 152211  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Nate Dogg said he was released because Death Row breached his contract over accounting issues, then founded Dogg Foundation Records in late 1997 ([Los Angeles Times, 6 Aug 1998](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html), read by the owner; summarised in my own words).
+- Added to the timeline, the record-deals and "why his money changed" tables, the enemy chapter and "In his own words" (four new rows, one short quote).
+- New details: the album has 31 songs, its second disc is called 'The Prodigal Son', and he planned a compilation and a rap musical.
+- A conflict noted: the paper says 'Nobody Does It Better' made the national Top 10; its Hot 100 peak is 18.
+- The article moved from "Could not open" to "Checked by the owner" on both pages.
+
+**Why**
+- The tools cannot open the Los Angeles Times; the owner could, and this was the most wanted source on the list.
 
 ## v0.4.54 — 2026-12-10
 **Summary:** Nate Dogg page: Grammy nominations corrected from four to three after the Recording Academy's own page opened on a second try.  

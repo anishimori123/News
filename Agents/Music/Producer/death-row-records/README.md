@@ -91,7 +91,7 @@ Each row is a claim made in a lawsuit unless it says otherwise. A claim is not a
 | Tupac Shakur's estate | Sued in 1997 for back royalties and his master recordings (claim reported at $150 million). | Settled; the masters went back to the estate. | ✅ | [link](https://www.rollingstone.com/music/music-news/dr-dre-the-chronic-death-row-false-reports-1317448/) |
 | Dick Griffey and The D.O.C. | Sued in 1997 saying they were cut out of profits. | Not found | 🟡 | [link](https://en.wikipedia.org/wiki/Death_Row_Records) |
 | Daz Dillinger | Sued in August 2001 saying more than $1 million was withheld. In 2023 he said Knight paid a $2.5 million debt (TMZ headline, not opened). | Not found | 🟡 | [link](https://en.wikipedia.org/wiki/Death_Row_Records) |
-| Nate Dogg | Claimed at least $10 million; said Knight refused to account for royalties and lied to and threatened him; said he could not recall signing his royalties away. | Not found. He said he had not known of the claims deadline. | 🟡 | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
+| Nate Dogg | Said in 1998 that the label breached his contract over accounting. About 2007 claimed at least $10 million; said Knight refused to account for royalties and lied to and threatened him. | Not found. He said he had not known of the claims deadline. | 🟡 | [link](https://www.xxlmag.com/nate-dogg-files-suit-against-suge-seeking-unpaid-royalties/) |
 | Creditors named in the 2006 bankruptcy | The Harrises ($107 million), the tax office ($6.9 million), Koch Records, Interscope, and 'various former artists'. | Sold at auction in 2009 for $18 million, far less than the claims. | 🟡 | [link](https://en.wikipedia.org/wiki/Death_Row_Records) |
 | Snoop, Dr. Dre, The Lady of Rage and others | Often said to have complained about royalties, and to have been given cars instead of statements. | Not confirmed in any page opened. | ❓ |  |
 
@@ -101,7 +101,7 @@ Each row is a claim made in a lawsuit unless it says otherwise. A claim is not a
 | When did he sign? | 1993. | 🟡 Wikipedia, citing LA Weekly | [link](https://en.wikipedia.org/wiki/Nate_Dogg) |
 | Which Death Row records is he on? | The Chronic, Doggystyle ('Ain't No Fun'), Above the Rim ('Regulate'), Tha Dogg Pound's Dogg Food ('Let's Play House'), 2Pac's 'All Bout U', a Christmas album, and his own singles 'Never Leave Me Alone' and 'These Days'. | 🟡 | [link](https://en.wikipedia.org/wiki/Death_Row_Records_discography) |
 | Why was his own album late? | Advertised about four years before it appeared; released on 14 January 1997 and withdrawn within about a week 'over the label's legal problems'; reissued with a second disc by Breakaway in July 1998. Wikipedia's pages disagree with each other on details. | 🟡 | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
-| When did he leave? | Around 1998. No exact date found. | ❓ | [link](https://en.wikipedia.org/wiki/G-Funk_Classics,_Vol._1_%26_2) |
+| When did he leave? | Late 1997. He told the Los Angeles Times in August 1998 that he was released because the label breached his contract over accounting issues, and that he then founded Dogg Foundation Records. Death Row's lawyer David Kenner declined to comment. | ✅ his statement (read by the owner) | [link](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html) |
 | Was Warren G right that Suge Knight signed him first? | Warren G says he wanted Nate for Def Jam and that Knight got there first. | 🟡 Warren G's account | [link](https://www.complex.com/music/a/treyalston/warren-g-nate-dogg-def-jam-suge-knight) |
 | Who owns those recordings now? | Not stated anywhere for him specifically. Snoop says his Death Row holds Doggystyle, Dogg Food and Above the Rim; Dr. Dre's lawyer says Dre owns The Chronic outright. Ownership of his own album's masters: not confirmed. | 🟡 | [link](https://www.rollingstone.com/music/music-news/dr-dre-the-chronic-death-row-false-reports-1317448/) |
 
@@ -139,7 +139,6 @@ An allegation of a crime is worded as an allegation unless there was a convictio
 - The Defiant Ones (2017 documentary series on Dr. Dre and Jimmy Iovine): no link confirmed
 
 ## 🔒 11. Sources I could not open (for you to check by hand)
-- Los Angeles Times, 'Nate Dogg Unleashed', 6 Aug 1998 (blocked). Expected: his own words on leaving the label. ([source](https://www.latimes.com/archives/la-xpm-1998-aug-06-ca-10435-story.html))
 - Billboard on the catalogue's return to streaming and the Gamma deal (paid). ([source](https://www.billboard.com/pro/death-row-catalog-streaming-again-snoop-dogg-2pac/))
 - Monterey County Now on how the $107 million was divided (headline only). ([source](https://www.montereycountynow.com/insiders/how-107-million-of-west-coast-rap-king-suge-knight-s-money-got-divvied-up/article_d46629ee-59f2-585b-acc1-838c44e0dedf.html))
 - XXL on the bankruptcy claims deadline (headline only). ([source](https://www.xxlmag.com/claims-deadline-set-in-death-row-bankruptcy-case/))
