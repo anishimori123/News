@@ -9,8 +9,8 @@
  "figure_color": "#0e3386",
  "figure_note": "No. 8: his Hanshin number (2021–26). Cubs number still not decided: he was introduced on 30 Nov 2026 in a shirt with no number, out of respect for a Cubs player who wore 8 (headlines only).",
  "emoji": "⚾",
- "updated": "2026-12-06",
- "status": "Signed with the Chicago Cubs (USA) on a 6-year contract, announced 27 Nov 2026. The reported total is $120 million, about 19.1 billion yen; one reporter says $125 million; the club has not published the money. He was introduced at Wrigley Field on 30 Nov, spoke partly in English ('Call me Teru') and wore a shirt with no number. Since then an MLB lockout has begun (owners shutting the league during a labour dispute; reported by Daily Sports on 3 Dec, Japan date), so his first game may be later than planned. He has since flown back to Japan and held a homecoming press conference at the Hanshin club office (NHK, 4 Dec), where he said he will never forget Koshien and also spoke about the lockout.",
+ "updated": "2026-12-11",
+ "status": "Signed with the Chicago Cubs (USA) on a 6-year contract, announced 27 Nov 2026. The reported total is $120 million, about 19.1 billion yen; one reporter says $125 million; the club has not published the money. He was introduced at Wrigley Field on 30 Nov, spoke partly in English ('Call me Teru') and wore a shirt with no number. Since then an MLB lockout has begun (owners shutting the league during a labour dispute; reported by Daily Sports on 3 Dec, Japan date), so his first game may be later than planned. He has since flown back to Japan and held a homecoming press conference at the Hanshin club office (NHK, 4 Dec), where he said he will never forget Koshien and also spoke about the lockout. New on 11 Dec: Japanese pitcher Hiromi Itoh has also joined the Cubs on a one-year contract (MLB.com headline), so Sato has a Japanese teammate, and the Cubs have cancelled their January fan event because of the lockout (Daily Sports, 4 Dec). His uniform number is still not decided.",
  "summary": "Left-handed power hitter from Nishinomiya, the city where Hanshin's Koshien Stadium stands. Unknown in high school, a record-breaker at Kindai University, the first pick of four clubs in the 2020 draft. In six seasons with the Hanshin Tigers he went from a rookie with 173 strikeouts, to being sent down to the farm team twice, to league MVP in 2025 and the Triple Crown (best batting average, most home runs, most runs batted in) in 2026. He left through the posting system (the rule that lets a Japanese club release a player to MLB in exchange for a fee) and got the biggest contract ever reported for a Japanese position player.",
  "photo": "images/teruaki-sato.jpg",
  "tiles": [
@@ -334,6 +334,13 @@
    "flag": "🇯🇵",
    "tag": "life",
    "event": "About 4 Dec: back in Japan, he holds a homecoming press conference at the Hanshin club office. He says 'I will never forget Koshien for the rest of my life' and also talks about the lockout (NHK headline). Sports Hochi's headline says the conference began about 30 minutes late and quotes him wishing his old teammates well. All from headlines; the articles were not opened."
+  },
+  {
+   "year": "2026",
+   "age": 27,
+   "flag": "🇺🇸",
+   "tag": "club",
+   "event": "Early Dec: pitcher Hiromi Itoh (Nippon-Ham Fighters, also through posting) joins the Cubs on a one-year contract, so Sato has a Japanese teammate (MLB.com headline; a Kyodo headline reports about 1.1 billion yen, REPORTED). 4 Dec: Daily Sports reports that the Cubs have cancelled their fan event planned for January 2027 because of the lockout, calling it a painful decision. All from headlines; the articles were not opened."
   }
  ],
  "achievements": [
@@ -504,6 +511,69 @@
   "My observation: the page leans on Daily Sports, a paper that covers Hanshin every day and is friendly to the club. Where a claim rests on a headline that I could not open, it says so."
  ],
  "headlines": [
+  {
+   "date": "2026-12-10",
+   "lang": "🇯🇵 Japanese",
+   "source": "livedoor News (summary of a THE DIGEST article)",
+   "original": "佐藤輝明に続け?カブスの次の標的に阪神・森下翔太が浮上",
+   "english": "Following Teruaki Sato? Hanshin's Shota Morishita comes up as the Cubs' next target",
+   "why": "Speculation by Chicago media, not a club statement. It is kept in the rumour table only (headline only).",
+   "url": "https://news.livedoor.com/topics/detail/33028453/"
+  },
+  {
+   "date": "2026-12 (day not checked)",
+   "lang": "🇯🇵 Japanese",
+   "source": "Chunichi Sports",
+   "original": "「カブスの佐藤輝明が本当に楽しみ」米解説者が激賞「WBCを見て『おいおい、こいつは本当にいいな』と、うならされた」",
+   "english": "'I am really looking forward to the Cubs' Teruaki Sato': a US commentator's high praise, 'Watching the WBC I thought: hey, this guy is really good'",
+   "why": "Shows how some US voices rate him before he has played a game. An opinion, not a fact; the commentator's name is not in the headline (headline only).",
+   "url": "https://www.chunichi.co.jp/article/1350745"
+  },
+  {
+   "date": "2026-12-04",
+   "lang": "🇯🇵 Japanese",
+   "source": "Daily Sports",
+   "original": "佐藤輝、伊藤大海所属のカブス、来年1月開催予定の“ファン感”中止を発表「苦渋の決断」 労使紛争の弊害 オーナー側がロックアウト発動",
+   "english": "The Cubs, club of Sato and Hiromi Itoh, announce they are cancelling the fan event planned for next January, 'a painful decision'; damage from the labour dispute; the owners have started a lockout",
+   "why": "The first concrete effect of the lockout on his new club, and it confirms Itoh as a teammate (headline only).",
+   "url": "https://www.daily.co.jp/mlb/2026/12/04/0021101999.shtml"
+  },
+  {
+   "date": "2026-12 (day not checked)",
+   "lang": "🇯🇵 Japanese",
+   "source": "Kumamoto Nichinichi Shimbun (Kyodo News)",
+   "original": "カブス合意の伊藤は単年11億円 日本ハムからポスティングで移籍",
+   "english": "Itoh, who agreed with the Cubs, gets 1.1 billion yen for one year; moving from Nippon-Ham through posting",
+   "why": "The reported size of his new Japanese teammate's contract: REPORTED, not official (headline only).",
+   "url": "https://kumanichi.com/articles/2064165"
+  },
+  {
+   "date": "2026-12 (day not checked)",
+   "lang": "🇺🇸 English",
+   "source": "MLB.com",
+   "original": "Cubs finalize one-year deal with star NPB pitcher Itoh",
+   "english": "(same)",
+   "why": "The league's own site confirming that Hiromi Itoh is a Cub (headline only).",
+   "url": "https://www.mlb.com/astros/news/hiromi-itoh-deal-cubs"
+  },
+  {
+   "date": "2026-12 (day not checked)",
+   "lang": "🇯🇵 Japanese",
+   "source": "SPREAD",
+   "original": "【MLB】佐藤輝明のカブス入団会見に地元メディアも期待膨らむ「シカゴのファンに好印象」 背番号は未定、チームの顔PCAとはNHLを観戦",
+   "english": "[MLB] Local media hopes grow after Teruaki Sato's Cubs introduction, 'a good impression on Chicago fans'; uniform number not decided; he watched an NHL (ice hockey) game with PCA, the face of the team",
+   "why": "Says the number is still open, and that he spent time with Cubs outfielder Pete Crow-Armstrong, known as PCA (headline only).",
+   "url": "https://spread-sports.jp/archives/403849"
+  },
+  {
+   "date": "2026-11-30",
+   "lang": "🇺🇸 English",
+   "source": "MLB.com",
+   "original": "New Cubs star Sato on coming to Chicago: 'Just a wonderful place'",
+   "english": "(same)",
+   "why": "MLB's own report on the press conference, with a short quote from him in the headline (headline only).",
+   "url": "https://www.mlb.com/cubs/news/teruaki-sato-introduced-by-cubs"
+  },
   {
    "date": "2026-12-04",
    "lang": "🇯🇵 Japanese",
@@ -1444,6 +1514,20 @@
       },
       {
        "cells": [
+        "Early Dec 2026",
+        "Hiromi Itoh, a pitcher from the Nippon-Ham Fighters, joins the Cubs on a one-year contract (MLB.com headline; about 1.1 billion yen is REPORTED by Kyodo). Sato will not be the only Japanese player on the team. Headline only."
+       ],
+       "url": "https://www.mlb.com/astros/news/hiromi-itoh-deal-cubs"
+      },
+      {
+       "cells": [
+        "Jan 2027",
+        "CANCELLED: the Cubs' yearly fan event, called off because of the lockout (reported 4 Dec). It would have been his first meeting with Chicago fans. Headline only."
+       ],
+       "url": "https://www.daily.co.jp/mlb/2026/12/04/0021101999.shtml"
+      },
+      {
+       "cells": [
         "Feb 2027",
         "Spring training at the Cubs' camp in Mesa, Arizona, only if the lockout has ended by then. Exact dates not confirmed."
        ],
@@ -1544,6 +1628,14 @@
         "Wrong. He signed with the Cubs."
        ],
        "url": "https://news.livedoor.com/article/detail/30216764/"
+      },
+      {
+       "cells": [
+        "The Cubs' next target from Japan could be Shota Morishita, Sato's old Hanshin teammate.",
+        "Chicago media, as retold by the Japanese site THE DIGEST (livedoor News summary, 10 Dec 2026). Headline only.",
+        "Speculation only. No signings are allowed during the lockout, Hanshin have not said they will post him, and neither club has commented."
+       ],
+       "url": "https://news.livedoor.com/topics/detail/33028453/"
       }
      ]
     },
@@ -1844,7 +1936,7 @@
   ]
  },
  "unverified": [
-  "His Chicago Cubs uniform number: still not decided as of 2 Dec 2026. He was introduced on 30 Nov with no number. A Nikkan Sports headline says he is being considerate of Happ, a free agent, and Daily Sports calls it respect for a home-grown Cubs player (I take this to be outfielder Ian Happ, who wore 8; the articles were not opened). The box at the top shows 8, his Hanshin number, until the club confirms; then change figure_number and figure_note in this file.",
+  "His Chicago Cubs uniform number: still not decided as of 11 Dec 2026 (a SPREAD headline also says 'not decided'). He was introduced on 30 Nov with no number. A Nikkan Sports headline says he is being considerate of Happ, a free agent, and Daily Sports calls it respect for a home-grown Cubs player (I take this to be outfielder Ian Happ, who wore 8; the articles were not opened). The box at the top shows 8, his Hanshin number, until the club confirms; then change figure_number and figure_note in this file.",
   "The exact contract total: $120 million (ESPN's Jeff Passan, AP 'reportedly') or $125 million (Bob Nightengale). The club has not published it.",
   "Yearly salaries, signing bonus, opt-outs, no-trade clause and incentives in the Cubs contract.",
   "The official release fee to Hanshin. About $19.9 million is a calculation from the reported total.",
@@ -1866,7 +1958,8 @@
   "National team call-ups before 2026: a 2022 friendly series and the 2023 Asia Professional Baseball Championship are listed on Wikipedia and an event page; his statistics there were not confirmed. He was reportedly left off the Nov 2025 squad.",
   "A reported 4 million yen donation after the 2025 season (headline only), and whether the planned 'Teru Seat' and 'Sato-Teru Cup' happened.",
   "Exact spring training dates and the Cubs' 2027 opening series.",
-  "The 30 Nov press conference and the lockout (added 2 Dec 2026): everything on this page about them comes from headlines seen in search results. I could not open any article, so the full words of Sato, the club president and the manager, the interpreter's name, the exact lockout start time and any official word on opening day are not checked."
+  "The 30 Nov press conference and the lockout (added 2 Dec 2026): everything on this page about them comes from headlines seen in search results. I could not open any article, so the full words of Sato, the club president and the manager, the interpreter's name, the exact lockout start time and any official word on opening day are not checked.",
+  "Hiromi Itoh and the cancelled fan event (added 11 Dec 2026): both come from headlines only. Itoh's exact signing date and his pay (about 1.1 billion yen, REPORTED by Kyodo) were not checked in a full article, and the fan event's planned dates and the club's full statement were not read. This check could not open any page."
  ],
  "videos": {
   "intro": "Links seen in search results; I did not open the videos, so channel names and dates come from the titles. No MLB.com or Cubs video about him had appeared when I looked.",

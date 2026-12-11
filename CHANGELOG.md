@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.59** | 2026-12-11 |  | Teruaki Sato page: Japanese pitcher Hiromi Itoh has joined him at the Cubs, and the Cubs cancelled their January fan event because of the lockout. | 25 | 154,270 | about 10 minutes (automatic 10-day check; no helpers; headlines only, no pages opened) |
 | **v0.4.58** | 2026-12-10 |  | Nate Dogg page: new chapter "Who still mourns him?" (family, Warren G, Snoop Dogg, Eminem and others, Long Beach, new listeners). | 25 | 153,616 | about 10 minutes (no helpers, two searches) |
 | **v0.4.57** | 2026-12-10 |  | Nate Dogg page: the "enemy" chapter corrected after the owner opened BlackPast's biography, which reports a mid-1990s fight with two rappers from the rival label Ruthless Records. | 25 | 152,983 | about 10 minutes (no helpers) |
 | **v0.4.56** | 2026-12-10 |  | Nate Dogg page: his hometown paper's 2020 headstone report, read by the owner, makes Long Beach the better-supported birthplace and adds his sister's words. | 25 | 152,559 | about 10 minutes (no helpers) |
@@ -96,6 +97,24 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.59 — 2026-12-11
+**🤖 Found by: 10-day Sato check**
+**Summary:** Teruaki Sato page: Japanese pitcher Hiromi Itoh has joined him at the Cubs, and the Cubs cancelled their January fan event because of the lockout.  
+**Pages on site:** 25  
+**Words on site:** 154270  
+**Time spent:** about 10 minutes (automatic 10-day check; no helpers; headlines only, no pages opened)
+
+**What changed**
+- New teammate: pitcher Hiromi Itoh (Nippon-Ham Fighters) joined the Cubs on a one-year contract ([MLB.com headline](https://www.mlb.com/astros/news/hiromi-itoh-deal-cubs)); about 1.1 billion yen, REPORTED ([Kyodo via Kumamoto Nichinichi](https://kumanichi.com/articles/2064165)).
+- The Cubs cancelled the fan event planned for January 2027 because of the lockout (owners shutting the league during a labour dispute) ([Daily Sports, 4 Dec](https://www.daily.co.jp/mlb/2026/12/04/0021101999.shtml)).
+- His uniform number is still not decided; he watched an ice hockey game with teammate Pete Crow-Armstrong ([SPREAD headline](https://spread-sports.jp/archives/403849)).
+- Headlines added: MLB.com's press conference report ([link](https://www.mlb.com/cubs/news/teruaki-sato-introduced-by-cubs)) and a US commentator's praise ([Chunichi Sports](https://www.chunichi.co.jp/article/1350745)).
+- Rumour table only: Chicago media name Shota Morishita as a possible next Cubs target ([livedoor News, 10 Dec](https://news.livedoor.com/topics/detail/33028453/)). Not a fact.
+- Status, timeline, "Now and next" and the "Not verified" list updated. Everything is headline-only: this check could not open any article.
+
+**Why**
+- The 10-day check found two confirmed changes around him: a Japanese teammate, and the first real effect of the lockout on his new club.
 
 ## v0.4.58 — 2026-12-10
 **Summary:** Nate Dogg page: new chapter "Who still mourns him?" (family, Warren G, Snoop Dogg, Eminem and others, Long Beach, new listeners).  
