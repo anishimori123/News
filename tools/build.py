@@ -714,7 +714,7 @@ def find_links(title, year):
             f'<a href="https://www.netflix.com/search?q={q}" target="_blank" rel="noopener">Netflix</a> · '
             f'<a href="https://www.youtube.com/results?search_query={qy}+movie" target="_blank" rel="noopener">YouTube</a><br>'
             f'<a href="https://www.youtube.com/results?search_query={qy}+official+trailer" target="_blank" rel="noopener">▶ Trailer</a> · '
-            f'<a href="https://www.google.com/search?tbm=isch&amp;q={qy}+film" target="_blank" rel="noopener">🖼 Pictures</a>')
+            f'<a href="https://www.google.com/search?tbm=isch&amp;q={qy}+original+movie+poster" target="_blank" rel="noopener">🖼 Original poster</a>')
 
 
 def checklist_html(part):
