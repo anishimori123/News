@@ -670,6 +670,7 @@ CHECK_JS = """<style>
 .chk{width:1.4rem;height:1.4rem;cursor:pointer}.note{width:100%;min-width:180px;min-height:2.6rem;font:inherit;padding:6px;border:1px solid #c9c7c0;border-radius:6px;box-sizing:border-box}
 .chkbar{margin:14px 0;padding:12px 14px;border:1px solid #c9c7c0;border-radius:8px}.chkbar button{font:inherit;padding:6px 12px;cursor:pointer;margin-right:8px}
 tr.seen td{background:rgba(27,175,122,.10)}
+.fltrow th{padding:4px 6px;font-weight:400}.colf{width:100%;min-width:3.2rem;box-sizing:border-box;font:inherit;font-size:.8rem;padding:3px 5px;border:1px solid #c9c7c0;border-radius:5px;background:#fff}@media print{.fltrow{display:none}}
 .vbox{width:92px;height:128px;border-radius:5px;padding:7px 7px 8px 9px;box-sizing:border-box;color:#fff;display:flex;flex-direction:column;justify-content:space-between;border-left:9px solid rgba(0,0,0,.38);box-shadow:3px 3px 0 rgba(0,0,0,.22);margin-bottom:8px;overflow:hidden}
 .vbox .y{font-size:.62rem;letter-spacing:.08em;opacity:.9}.vbox .e{font-size:2.3rem;line-height:1;text-align:center}.vbox .t{font-size:.63rem;font-weight:700;line-height:1.15;max-height:2.4em;overflow:hidden}@media print{.chkbar{display:none}}
 </style><script>
@@ -686,13 +687,24 @@ tr.seen td{background:rgba(27,175,122,.10)}
       var m=document.getElementById('chkmsg'); if(m) m.textContent= ok ? 'Saved on this device.' : 'Could not save on this device (the browser refused). Use the Copy button.'; }
     box.addEventListener('change', keep); note.addEventListener('input', keep); paint();
   });
-  var flt=document.getElementById('chkfilter');
-  if(flt) flt.addEventListener('input', function(){
-    var q=flt.value.trim().toLowerCase(), shown=0;
-    rows.forEach(function(tr){ var hit=!q||tr.textContent.toLowerCase().indexOf(q)>=0||tr.querySelector('.note').value.toLowerCase().indexOf(q)>=0;
+  var flt=document.getElementById('chkfilter'), colf=[].slice.call(document.querySelectorAll('.colf'));
+  function apply(){
+    var q=flt?flt.value.trim().toLowerCase():'', shown=0, any=!!q;
+    rows.forEach(function(tr){
+      var hit=!q||tr.textContent.toLowerCase().indexOf(q)>=0||tr.querySelector('.note').value.toLowerCase().indexOf(q)>=0;
+      var fs=tr.closest('table').querySelectorAll('.colf');
+      for(var i=0;i<fs.length&&hit;i++){ var f=fs[i], v=f.value.trim().toLowerCase(); if(!v) continue; any=true;
+        var kind=f.getAttribute('data-kind');
+        if(kind==='seen'){ var on=tr.querySelector('.chk').checked; hit=(v==='seen')?on:!on; }
+        else if(kind==='note'){ hit=tr.querySelector('.note').value.toLowerCase().indexOf(v)>=0; }
+        else { var td=tr.children[parseInt(f.getAttribute('data-col'),10)]; hit=!!td&&td.textContent.toLowerCase().indexOf(v)>=0; } }
       tr.style.display=hit?'':'none'; if(hit) shown++; });
-    document.getElementById('chkcount').textContent = q ? ('Showing '+shown+' of '+rows.length) : '';
-  });
+    var c=document.getElementById('chkcount'); if(c) c.textContent = any ? ('Showing '+shown+' of '+rows.length) : '';
+  }
+  if(flt) flt.addEventListener('input', apply);
+  colf.forEach(function(f){ f.addEventListener('input', apply); f.addEventListener('change', apply); });
+  var clr=document.getElementById('chkclear');
+  if(clr) clr.addEventListener('click', function(){ if(flt) flt.value=''; colf.forEach(function(f){ f.value=''; }); apply(); });
   var btn=document.getElementById('chkcopy');
   if(btn) btn.addEventListener('click', function(){
     var out=['My ticks and notes from '+document.title+':'];
@@ -730,6 +742,11 @@ def checklist_html(part):
     find = part.get("find_links")  # true = add a column of search links (never a claim about where a film is showing)
     head = ("<tr><th>" + E(part.get("check_label", "Seen?")) + "</th>" + "".join(f"<th>{E(c)}</th>" for c in cols)
             + ("<th>Find it</th>" if find else "") + "<th>My note</th></tr>")
+    # second header row: one small filter per column (the "Find it" links have none)
+    head += ('<tr class="fltrow"><th><select class="colf" data-kind="seen" aria-label="Filter: seen or not"><option value="">All</option><option value="seen">Seen</option><option value="not">Not seen</option></select></th>'
+             + "".join(f'<th><input class="colf" type="search" data-col="{i + 1}" placeholder="filter" aria-label="Filter: {E(c)}"></th>' for i, c in enumerate(cols))
+             + ("<th></th>" if find else "")
+             + '<th><input class="colf" type="search" data-kind="note" placeholder="filter" aria-label="Filter: my note"></th></tr>')
     rows = []
     for it in part["items"]:
         cells = [E(c) for c in it["cells"]]
@@ -754,7 +771,7 @@ CHECK_BAR = ('<div class="chkbar"><b>✅ How the ticks work:</b> tick a box or t
              'To keep it on the site for good (and see it on your phone too), press the button and paste the text to Claude.<br><br>'
              '<button id="chkcopy" type="button">📋 Copy my ticks and notes</button><span id="chkmsg" class="small"></span><br><br>'
              '<label for="chkfilter"><b>🔎 Filter:</b></label> <input id="chkfilter" type="search" class="note" style="width:min(100%,360px);min-height:0" placeholder="Type an actor, a title or any word"> '
-             '<span id="chkcount" class="small"></span>'
+             '<button id="chkclear" type="button">Clear filters</button><span id="chkcount" class="small"></span>'
              '<textarea id="chkout" class="note" style="display:none;margin-top:10px;min-height:7rem" readonly></textarea></div>')
 
 

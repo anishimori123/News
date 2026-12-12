@@ -16,7 +16,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Who chose them | Claude, as suggestions. They are opinions, not facts. Say 'remove' or 'move' and it is done |
 | Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · Japanese films and anime · My favorites |
 | How to add a film | Tell Claude the title and the category. It checks the title and year before adding |
-| How to filter | Type an actor's name, a title or any word in the Filter box at the top. Only matching films stay on screen |
+| How to filter | Two ways. The Filter box at the top searches every chapter at once (type an actor's name, a title or any word). Under each column heading there is also a small filter for that column only: Seen or Not seen, Film, Year, Main actors, What it is about, Age guide, and My note. 'Clear filters' shows everything again |
 | How to mark a film as seen | Tick its box and type a comment. This is saved in your browser on that device only |
 | How to keep ticks for good | Press 'Copy my ticks and notes' and paste the text to Claude. It then saves them on the site, so they show on every device |
 | Where to watch | Each film has search links: 'Where is it streaming?' (JustWatch, a free site that shows which service has a film today, including HBO Max and Netflix), Netflix and YouTube. They are searches, not promises: films move between services every month. 💲 On YouTube most films cost money to rent or buy; YouTube Premium only removes adverts and does not include films |

@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.68** | 2026-12-12 |  | Movies list: a filter under every column heading (Seen?, Film, Year, Main actors, What it is about, Age guide, My note). | 26 | 158,264 | about 10 minutes (no helpers) |
 | **v0.4.67** | 2026-12-12 |  | Movies list: the coloured "video box" tiles and symbols were removed; each film is a plain title with its source link again. | 26 | 158,228 | about 5 minutes (no helpers) |
 | **v0.4.66** | 2026-12-12 |  | Movies list: a small symbol for every film, plus "▶ Trailer" and "🖼 Pictures" links to see what each film looks like. | 26 | 158,265 | about 10 minutes (no helpers) |
 | **v0.4.65** | 2026-12-12 |  | Movies list: new chapter "Japanese films and anime" (16 films), and Your Name added to My favorites (69 films in all). | 26 | 158,185 | about 10 minutes (no helpers) |
@@ -105,6 +106,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.68 — 2026-12-12
+**Summary:** Movies list: a filter under every column heading (Seen?, Film, Year, Main actors, What it is about, Age guide, My note).  
+**Pages on site:** 26  
+**Words on site:** 158264  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Each table has a second header row with one small filter per column. "Seen?" is a choice (All, Seen, Not seen); the others are text boxes. "Find it" has none because it only holds links.
+- Column filters work together with each other and with the Filter box at the top. A "Clear filters" button resets them all.
+- `tools/build.py`: the `checklist` part draws the filter row.
+
+**Why**
+- The owner asked to filter from each column heading.
 
 ## v0.4.67 — 2026-12-12
 **Summary:** Movies list: the coloured "video box" tiles and symbols were removed; each film is a plain title with its source link again.  
