@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.71** | 2026-12-12 |  | Movies list: age guides checked for 66 of 70 films, a plain "what is in it" line for every film, and Terminator 2 added as seen. | 26 | 159,557 | about 25 minutes (no helpers; about 75 page look-ups) |
 | **v0.4.70** | 2026-12-12 |  | Movies list: the word "Claude" removed from the page, including the notes on films the owner has seen. | 26 | 158,248 | about 5 minutes (no helpers) |
 | **v0.4.69** | 2026-12-12 |  | Movies list: Japanese titles added under the 17 Japanese films (for example Your Name: Kimi no Na wa · 君の名は。). | 26 | 158,258 | about 5 minutes (no helpers) |
 | **v0.4.68** | 2026-12-12 |  | Movies list: a filter under every column heading (Seen?, Film, Year, Main actors, What it is about, Age guide, My note). | 26 | 158,264 | about 10 minutes (no helpers) |
@@ -108,6 +109,23 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.71 — 2026-12-12
+**Summary:** Movies list: age guides checked for 66 of 70 films, a plain "what is in it" line for every film, and Terminator 2 added as seen.  
+**Pages on site:** 26  
+**Words on site:** 159557  
+**Time spent:** about 25 minutes (no helpers; about 75 page look-ups)
+
+**What changed**
+- Each film's last column now reads: official US rating · the age Common Sense Media suggests · what is actually in the film, with a "[parents' guide]" link to the page it was checked on.
+- ⚠️ now has one meaning: rated R, or suggested for 13 and older (18 films). Corrections from the check: The Golden Child, Rush Hour, Lincoln, Selma, Forrest Gump, All the President's Men, Mr. Baseball, Bend It Like Beckham, Weathering with You, Summer Wars, Seven Samurai and The Social Network gained a ⚠️; Dr. Dolittle and Raiders of the Lost Ark lost theirs (suggested ages 9 and 11) but keep their warnings in words.
+- "Concerns to know about" rewritten: how to read the age guide, a table of the ⚠️ films, the 22 films suited to a youngest viewer of about 8, and the surprises.
+- Terminator 2: Judgment Day (1991) added to Adventure/Action, ticked as seen, with the owner's note.
+- Five titles could not be checked and say so.
+- `tools/build.py`: a checklist item can carry `"age_url"`.
+
+**Why**
+- The owner liked the concerns chapter and asked for both checked ratings and a "why" for each warning.
 
 ## v0.4.70 — 2026-12-12
 **Summary:** Movies list: the word "Claude" removed from the page, including the notes on films the owner has seen.  

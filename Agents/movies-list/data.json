@@ -5,16 +5,20 @@
  "home_section": "Reading/Movies list",
  "order": 12,
  "updated": "2026-12-12",
- "status": "Started 12 Dec 2026. 69 films in eight categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball (favorite sports film so far) and F1 ('was good'). Tick a film when you have seen it and leave a comment.",
+ "status": "Started 12 Dec 2026. 70 films in eight categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1 and Terminator 2. Age guides checked for 66 films.",
  "summary": "The owner's film list in eight categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.",
  "quick_facts": [
   [
    "Films listed",
-   "69: suggestions added on 12 Dec 2026, plus F1 and Your Name, which the owner added. Seen so far: F1, Moneyball and Your Name. Seven are Eddie Murphy films"
+   "70. Seen so far: Your Name, Moneyball, F1 and Terminator 2. Seven are Eddie Murphy films"
   ],
   [
    "Who chose them",
-   "Most are suggestions, not the owner's own picks. They are opinions, not facts, and any of them can be removed or moved"
+   "Most are suggestions, not the owner's own picks (his are Your Name, Moneyball, F1, Terminator 2 and Fantastic Mr. Fox). They are opinions, not facts, and any of them can be removed or moved"
+  ],
+  [
+   "Age guide",
+   "66 of 70 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older"
   ],
   [
    "Categories",
@@ -72,9 +76,10 @@
         "2003",
         "Will Ferrell, James Caan, Zooey Deschanel",
         "A man raised by Santa's elves goes to New York to find his real father. Silly enough for a young child, funny enough for a teenager and the parents. A December film.",
-        "PG. Mild rude humour."
+        "PG · age 8+ (Common Sense Media). Mild rude jokes and language; two adults get tipsy."
        ],
-       "url": "https://en.wikipedia.org/wiki/Elf_(film)"
+       "url": "https://en.wikipedia.org/wiki/Elf_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/elf"
       },
       {
        "id": "night-at-the-museum",
@@ -83,9 +88,10 @@
         "2006",
         "Ben Stiller, Robin Williams, Owen Wilson",
         "A night guard finds that everything in the museum comes alive after dark. A little history slips in.",
-        "PG."
+        "PG · age 7+ (Common Sense Media). Noisy slapstick action; some cultural stereotypes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Night_at_the_Museum"
+       "url": "https://en.wikipedia.org/wiki/Night_at_the_Museum",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/night-at-the-museum"
       },
       {
        "id": "enola-holmes",
@@ -94,9 +100,10 @@
         "2020",
         "Millie Bobby Brown, Henry Cavill, Helena Bonham Carter",
         "Sherlock Holmes's clever teenage sister runs away to solve her own mystery and talks straight to the camera. Made by Netflix.",
-        "PG-13. Some fighting. Best from about 10; a good pick for girls who want a heroine."
+        "PG-13 · age 11+ (Common Sense Media). Fights and danger on a train; one death."
        ],
-       "url": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)"
+       "url": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/enola-holmes"
       },
       {
        "id": "wonka",
@@ -105,9 +112,10 @@
         "2023",
         "Timothée Chalamet, Olivia Colman, Hugh Grant",
         "How the young Willy Wonka opened his first chocolate shop. A cheerful musical.",
-        "PG."
+        "PG · age 8+ (Common Sense Media). Mild danger and threats; running jokes about a man's weight."
        ],
-       "url": "https://en.wikipedia.org/wiki/Wonka_(film)"
+       "url": "https://en.wikipedia.org/wiki/Wonka_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/wonka"
       },
       {
        "id": "daddy-day-care",
@@ -116,9 +124,10 @@
         "2003",
         "Eddie Murphy, Jeff Garlin, Steve Zahn",
         "Two fathers lose their jobs and open a day-care centre at home. Chaos with small children.",
-        "PG. Toilet humour."
+        "PG · age 8+ (Common Sense Media). Slapstick, toilet humour, mild swearing."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/daddy-day-care"
       },
       {
        "id": "dr-dolittle",
@@ -127,9 +136,10 @@
         "1998",
         "Eddie Murphy, with animal voices by Chris Rock and Norm Macdonald",
         "A doctor finds he can hear animals talk, and they all want his help.",
-        "PG-13. ⚠️ Ruder than it looks: a lot of crude animal jokes. Better for about 10 and up."
+        "PG-13 · age 9+ (Common Sense Media). Crude humour and rude language all the way through."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/dr-dolittle-1998"
       },
       {
        "id": "paddington-2",
@@ -138,9 +148,10 @@
         "2017",
         "Hugh Grant, Sally Hawkins, Ben Whishaw (voice of Paddington)",
         "A polite bear in London is sent to prison by mistake and makes everyone there kinder. Pure delight.",
-        "PG."
+        "PG · age 6+ (Common Sense Media). Slapstick danger, a prison setting, one sad scene."
        ],
-       "url": "https://en.wikipedia.org/wiki/Paddington_2"
+       "url": "https://en.wikipedia.org/wiki/Paddington_2",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/paddington-2"
       },
       {
        "id": "home-alone",
@@ -149,9 +160,10 @@
         "1990",
         "Macaulay Culkin, Joe Pesci, Daniel Stern",
         "A boy left behind at Christmas defends his house against two clumsy burglars.",
-        "PG. Cartoon-style violence that children find hilarious; do not try it at home."
+        "PG · age 10+ (Common Sense Media). A great deal of slapstick violence; name-calling; cheeky children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Home_Alone"
+       "url": "https://en.wikipedia.org/wiki/Home_Alone",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/home-alone"
       },
       {
        "id": "school-of-rock",
@@ -160,9 +172,10 @@
         "2003",
         "Jack Black, Joan Cusack",
         "A failed rock guitarist pretends to be a teacher and turns his class into a band.",
-        "PG-13. Some rude words; fine for about 9 and up."
+        "PG-13 · age 10+ (Common Sense Media). Mild swearing, rude humour, a few drug references."
        ],
-       "url": "https://en.wikipedia.org/wiki/School_of_Rock"
+       "url": "https://en.wikipedia.org/wiki/School_of_Rock",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/school-of-rock"
       }
      ],
      "find_links": true
@@ -189,15 +202,30 @@
      "empty": "No films yet.",
      "items": [
       {
+       "id": "terminator-2-judgment-day",
+       "cells": [
+        "Terminator 2: Judgment Day",
+        "1991",
+        "Arnold Schwarzenegger, Linda Hamilton, Edward Furlong, Robert Patrick; directed by James Cameron",
+        "A machine from the future is sent back to protect the boy who will one day lead people against an artificial intelligence that turned on its makers. Made in 1991; worth watching again now that AI is in the news every day.",
+        "⚠️ R · age 15+ (Common Sense Media). Extreme violence and gore, frequent swearing, a recurring nightmare of a city and its children burning."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+       "done": true,
+       "note": "Saw it at the movie theater with my dad. Makes sense to watch it again today: it looks like it is becoming reality.",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/terminator-2-judgment-day"
+      },
+      {
        "id": "beverly-hills-cop",
        "cells": [
         "Beverly Hills Cop",
         "1984",
         "Eddie Murphy, Judge Reinhold",
         "A fast-talking Detroit policeman goes to rich Beverly Hills to find a friend's killer. The film that made Murphy a world star.",
-        "R. ⚠️ Not for children: constant swearing, shooting, a strip-club scene. For you, not for family night."
+        "⚠️ R · age 15+ (Common Sense Media). Constant swearing including a racial slur, shootings, a strip club with nudity, dated jokes about gay men."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/beverly-hills-cop"
       },
       {
        "id": "the-golden-child",
@@ -206,9 +234,10 @@
         "1986",
         "Eddie Murphy, Charlotte Lewis",
         "A Los Angeles social worker is told he is the chosen one who must rescue a magical child. Silly fantasy adventure.",
-        "PG-13. Some scary monsters and swearing."
+        "⚠️ PG-13 · age 15+ (Common Sense Media). Demonic imagery, martial-arts violence, a child in danger, sexual jokes. Stronger than its rating suggests."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-golden-child"
       },
       {
        "id": "raiders-of-the-lost-ark",
@@ -217,9 +246,10 @@
         "1981",
         "Harrison Ford, Karen Allen",
         "Indiana Jones races the Nazis to find a lost treasure. The model for every adventure film since.",
-        "PG. ⚠️ Rated before PG-13 existed: the ending is frightening for younger children."
+        "PG · age 11+ (Common Sense Media). Constant danger and fights, gory deaths at the end, dated portrayals of non-white characters. Rated before PG-13 existed."
        ],
-       "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark"
+       "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/indiana-jones-and-the-raiders-of-the-lost-ark"
       },
       {
        "id": "the-princess-bride",
@@ -228,9 +258,10 @@
         "1987",
         "Cary Elwes, Robin Wright, Mandy Patinkin, André the Giant",
         "A fairy tale with sword fights, a giant and jokes in every scene. Funny for adults and children at once.",
-        "PG."
+        "PG · age 9+ (Common Sense Media). Sword fights, a torture scene, scary creatures."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)"
+       "url": "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-princess-bride"
       },
       {
        "id": "back-to-the-future",
@@ -239,9 +270,10 @@
         "1985",
         "Michael J. Fox, Christopher Lloyd",
         "A teenager travels back to 1955 in a car built by a mad scientist and must get his parents to fall in love.",
-        "PG. Some swearing."
+        "PG · age 10+ (Common Sense Media). Swearing, a shooting, bullying and an attempted assault, an Arab-terrorist stereotype."
        ],
-       "url": "https://en.wikipedia.org/wiki/Back_to_the_Future"
+       "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/back-to-the-future"
       },
       {
        "id": "jumanji-welcome-to-the-jungle",
@@ -250,9 +282,10 @@
         "2017",
         "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan",
         "Four teenagers are pulled into a video game and wake up in the wrong bodies.",
-        "PG-13. Some crude jokes."
+        "PG-13 · age 11+ (Common Sense Media). Video-game deaths, sexual innuendo, some strong words."
        ],
-       "url": "https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
+       "url": "https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/jumanji-welcome-to-the-jungle"
       },
       {
        "id": "rush-hour",
@@ -261,9 +294,10 @@
         "1998",
         "Jackie Chan, Chris Tucker",
         "A Hong Kong detective and a loud Los Angeles policeman are forced to work together. Jackie Chan does his own stunts.",
-        "PG-13. Action violence and swearing; some jokes about race have aged badly."
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Frequent swearing with racial taunts, shoot-outs, a kidnapped child."
        ],
-       "url": "https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+       "url": "https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/rush-hour"
       }
      ],
      "find_links": true
@@ -296,9 +330,10 @@
         "2016",
         "Taraji P. Henson, Octavia Spencer, Janelle Monáe",
         "The Black women mathematicians who did the sums that put American astronauts in orbit. Warm, with real laughs.",
-        "PG. Good for children about 9 and up."
+        "PG · age 10+ (Common Sense Media). Mild language; racial segregation shown plainly."
        ],
-       "url": "https://en.wikipedia.org/wiki/Hidden_Figures"
+       "url": "https://en.wikipedia.org/wiki/Hidden_Figures",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/hidden-figures"
       },
       {
        "id": "apollo-13",
@@ -307,9 +342,10 @@
         "1995",
         "Tom Hanks, Kevin Bacon, Ed Harris",
         "A real moon mission goes wrong and engineers on the ground must invent a way home. A lesson in solving problems step by step.",
-        "PG. Tense."
+        "PG · age 11+ (Common Sense Media). Very tense; frequent swearing; smoking."
        ],
-       "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)"
+       "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/apollo-13"
       },
       {
        "id": "alphago",
@@ -318,9 +354,10 @@
         "2017",
         "Documentary: Lee Sedol, Demis Hassabis",
         "A computer program plays the world's best player at the board game Go. The clearest film about what modern AI is.",
-        "Not rated. Fine for older children. The makers put the whole film on YouTube free of charge when I last knew; please check."
+        "Not rated · age 10+ (Common Sense Media). Nothing of concern beyond brief smoking."
        ],
-       "url": "https://en.wikipedia.org/wiki/AlphaGo_(film)"
+       "url": "https://en.wikipedia.org/wiki/AlphaGo_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/alphago"
       },
       {
        "id": "the-social-network",
@@ -329,9 +366,10 @@
         "2010",
         "Jesse Eisenberg, Andrew Garfield, Justin Timberlake",
         "How a student's coding project became Facebook, and the fights over who owned it.",
-        "PG-13. Drinking and adult themes. A drama, not a documentary: some of it is invented."
+        "⚠️ PG-13 · age 14+ (Common Sense Media). Sexual content, drinking and drugs, strong language. A drama, not a documentary: some of it is invented."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Social_Network"
+       "url": "https://en.wikipedia.org/wiki/The_Social_Network",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-social-network"
       },
       {
        "id": "the-big-short",
@@ -340,9 +378,10 @@
         "2015",
         "Christian Bale, Steve Carell, Ryan Gosling",
         "A few traders see the 2008 housing crash coming. It stops to explain financial words with jokes.",
-        "R. ⚠️ Not for children: constant swearing and a strip-club scene. A film, not advice on trading."
+        "⚠️ R · age 16+ (Common Sense Media). Constant strong language, strip-club scenes with nudity, heavy drinking. A film, not advice on trading."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Big_Short_(film)"
+       "url": "https://en.wikipedia.org/wiki/The_Big_Short_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-big-short"
       }
      ],
      "find_links": true
@@ -376,9 +415,10 @@
         "2020",
         "Lin-Manuel Miranda, Leslie Odom Jr., Daveed Diggs",
         "1776–1804: the founding of the United States told as a hip-hop stage musical, filmed in the theatre. Fast, funny and moving; some events are simplified.",
-        "PG-13. Some swearing; a duel."
+        "PG-13 · age 11+ (Common Sense Media). An affair, strong language, duels and war; slavery is played down."
        ],
-       "url": "https://en.wikipedia.org/wiki/Hamilton_(2020_film)"
+       "url": "https://en.wikipedia.org/wiki/Hamilton_(2020_film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/hamilton"
       },
       {
        "id": "lincoln",
@@ -387,9 +427,10 @@
         "2012",
         "Daniel Day-Lewis, Sally Field, Tommy Lee Jones",
         "1865: President Lincoln fights to pass the law that ended slavery before the Civil War finishes. Mostly men arguing in rooms, and gripping.",
-        "PG-13. A short, grim battlefield scene."
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Battlefield carnage, period racial slurs, some strong language."
        ],
-       "url": "https://en.wikipedia.org/wiki/Lincoln_(film)"
+       "url": "https://en.wikipedia.org/wiki/Lincoln_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/lincoln"
       },
       {
        "id": "glory",
@@ -398,9 +439,10 @@
         "1989",
         "Matthew Broderick, Denzel Washington, Morgan Freeman",
         "1863: one of the first Black regiments of the Union army in the Civil War.",
-        "R. ⚠️ War violence. Not for children."
+        "⚠️ R · age 16+ (Common Sense Media). War violence, racial slurs, a whipping scene."
        ],
-       "url": "https://en.wikipedia.org/wiki/Glory_(1989_film)"
+       "url": "https://en.wikipedia.org/wiki/Glory_(1989_film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/glory"
       },
       {
        "id": "the-civil-war",
@@ -409,7 +451,7 @@
         "1990",
         "Documentary series by Ken Burns (9 episodes, shown on PBS)",
         "1861–65 told through photographs, letters and historians. The classic place to start; long, so watch an episode at a time.",
-        "Not rated (television). Photographs of the dead."
+        "Not rated (television). Photographs of the dead. (Rating not checked.)"
        ],
        "url": "https://en.wikipedia.org/wiki/The_Civil_War_(miniseries)"
       },
@@ -420,9 +462,10 @@
         "2013",
         "Chadwick Boseman, Harrison Ford",
         "1947: Jackie Robinson becomes the first Black player in modern Major League Baseball. Sport and civil rights in one story.",
-        "PG-13. ⚠️ Racist insults are shouted at him at length, as happened. Also fits Sports."
+        "PG-13 · age 11+ (Common Sense Media). Racist insults are shouted at him at length, as happened; threats. Also fits Sports."
        ],
-       "url": "https://en.wikipedia.org/wiki/42_(film)"
+       "url": "https://en.wikipedia.org/wiki/42_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/42"
       },
       {
        "id": "selma",
@@ -431,9 +474,10 @@
         "2014",
         "David Oyelowo, Carmen Ejogo, Tom Wilkinson",
         "1965: Martin Luther King Jr. and the marches in Alabama that won Black Americans the vote in practice.",
-        "PG-13. Police violence against marchers."
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Beatings and racial violence, slurs, strong language."
        ],
-       "url": "https://en.wikipedia.org/wiki/Selma_(film)"
+       "url": "https://en.wikipedia.org/wiki/Selma_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/selma"
       },
       {
        "id": "all-the-president-s-men",
@@ -442,9 +486,10 @@
         "1976",
         "Robert Redford, Dustin Hoffman",
         "1972–74: two newspaper reporters uncover the Watergate scandal that forced President Nixon to resign. Shows how reporters check a fact.",
-        "PG. Swearing."
+        "⚠️ PG · age 13+ (Common Sense Media). Strong language in spite of the PG rating; smoking and drinking; needs some background knowledge."
        ],
-       "url": "https://en.wikipedia.org/wiki/All_the_President%27s_Men_(film)"
+       "url": "https://en.wikipedia.org/wiki/All_the_President%27s_Men_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/all-the-presidents-men"
       },
       {
        "id": "forrest-gump",
@@ -453,9 +498,10 @@
         "1994",
         "Tom Hanks, Robin Wright, Gary Sinise",
         "A kind, simple man from Alabama wanders through thirty years of American history, from Elvis to Vietnam to Watergate. Fiction, but a warm and funny tour of the period.",
-        "PG-13. War scenes, drug use, adult themes."
+        "⚠️ PG-13 · age 13+ (Common Sense Media). War violence, drug use, sexual situations, child-abuse themes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Forrest_Gump"
+       "url": "https://en.wikipedia.org/wiki/Forrest_Gump",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/forrest-gump"
       },
       {
        "id": "oppenheimer",
@@ -464,9 +510,10 @@
         "2023",
         "Cillian Murphy, Emily Blunt, Robert Downey Jr.",
         "1940s–50s: the scientist who led the making of the atomic bomb, and what it cost him. Three hours long. It shows the American side; the bombing of Japan is spoken of, not shown.",
-        "R. ⚠️ Not for children: nudity and adult themes."
+        "⚠️ R · age 15+ (Common Sense Media). Sex scenes with nudity, strong language, references to suicide."
        ],
-       "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
+       "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/oppenheimer"
       }
      ]
     }
@@ -498,11 +545,12 @@
         "2025",
         "Brad Pitt, Damson Idris, Kerry Condon, Javier Bardem",
         "A retired driver returns to Formula One to help a struggling team and its young star. Filmed at real race weekends. (Also sold as 'F1: The Movie'.)",
-        "PG-13. Swearing and crashes."
+        "PG-13 · age 12+ (Common Sense Media). Strong language, crashes including a fiery one, implied sex."
        ],
        "url": "https://en.wikipedia.org/wiki/F1_(film)",
        "done": true,
-       "note": "Saw it recently. It was good."
+       "note": "Saw it recently. It was good.",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/f1-the-movie"
       },
       {
        "id": "cool-runnings",
@@ -511,9 +559,10 @@
         "1993",
         "John Candy, Leon, Doug E. Doug",
         "Four Jamaicans who have never seen snow enter the Winter Olympics in a bobsled. Loosely based on a real team.",
-        "PG."
+        "PG · age 8+ (Common Sense Media). Mild swearing, a bar brawl, crashes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Cool_Runnings"
+       "url": "https://en.wikipedia.org/wiki/Cool_Runnings",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/cool-runnings"
       },
       {
        "id": "mr-baseball",
@@ -522,9 +571,10 @@
         "1992",
         "Tom Selleck, Ken Takakura",
         "A fading American star is sent to play in Japan for the Chunichi Dragons and clashes with his manager. The reverse of the stories on this site.",
-        "PG-13. Some swearing and a little nudity."
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Sexual jokes, frequent swearing, drinking, and stereotypes about Japanese people."
        ],
-       "url": "https://en.wikipedia.org/wiki/Mr._Baseball"
+       "url": "https://en.wikipedia.org/wiki/Mr._Baseball",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/mr-baseball"
       },
       {
        "id": "the-sandlot",
@@ -533,9 +583,10 @@
         "1993",
         "Tom Guiry, Mike Vitar, James Earl Jones",
         "A summer of neighbourhood baseball in 1962 and a ball lost behind a fence guarded by a huge dog.",
-        "PG. Some old-fashioned name-calling."
+        "PG · age 9+ (Common Sense Media). A few strong words; boys chew tobacco and ogle a lifeguard."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Sandlot"
+       "url": "https://en.wikipedia.org/wiki/The_Sandlot",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-sandlot"
       },
       {
        "id": "a-league-of-their-own",
@@ -544,9 +595,10 @@
         "1992",
         "Geena Davis, Tom Hanks, Madonna",
         "The women's professional baseball league that played while the men were at war.",
-        "PG."
+        "PG · age 10+ (Common Sense Media). Sexual innuendo, crude language, drinking."
        ],
-       "url": "https://en.wikipedia.org/wiki/A_League_of_Their_Own"
+       "url": "https://en.wikipedia.org/wiki/A_League_of_Their_Own",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/a-league-of-their-own"
       },
       {
        "id": "bend-it-like-beckham",
@@ -555,9 +607,10 @@
         "2002",
         "Parminder Nagra, Keira Knightley",
         "A London girl from a strict Indian family plays football in secret.",
-        "PG-13. Mild."
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Swearing and slurs, romance, teenage drinking."
        ],
-       "url": "https://en.wikipedia.org/wiki/Bend_It_Like_Beckham"
+       "url": "https://en.wikipedia.org/wiki/Bend_It_Like_Beckham",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/bend-it-like-beckham"
       },
       {
        "id": "shaolin-soccer",
@@ -566,9 +619,10 @@
         "2001",
         "Stephen Chow",
         "Kung fu monks form a football team. Completely ridiculous, on purpose.",
-        "PG in the US (please check). Cartoon-style fighting."
+        "PG · age 10+ (Common Sense Media). Comic violence including broken legs; crude humour."
        ],
-       "url": "https://en.wikipedia.org/wiki/Shaolin_Soccer"
+       "url": "https://en.wikipedia.org/wiki/Shaolin_Soccer",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/shaolin-soccer"
       }
      ],
      "find_links": true
@@ -601,9 +655,10 @@
         "2009",
         "Voices: George Clooney, Meryl Streep, Jason Schwartzman, Bill Murray",
         "A clever fox cannot stop stealing from three nasty farmers, and his whole family pays for it. Made with puppets, frame by frame; dry, quick humour that adults enjoy as much as children.",
-        "PG. Mild peril; the animals say 'cuss' in place of swear words."
+        "PG · age 7+ (Common Sense Media). Farmers try to kill the fox; some smoking and drinking; the animals say 'cuss' in place of swear words."
        ],
-       "url": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)"
+       "url": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/fantastic-mr-fox"
       },
       {
        "id": "the-mitchells-vs-the-machines",
@@ -612,9 +667,10 @@
         "2021",
         "Voices: Abbi Jacobson, Danny McBride, Maya Rudolph",
         "A family that cannot stop arguing is the only one left to stop a robot uprising started by a phone company. Very funny about parents, teenagers and screens. Made for Netflix.",
-        "PG."
+        "PG · age 8+ (Common Sense Media). Robot danger and destruction; mild language."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines"
+       "url": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-mitchells-vs-the-machines"
       },
       {
        "id": "inside-out",
@@ -623,9 +679,10 @@
         "2015",
         "Voices: Amy Poehler, Phyllis Smith, Bill Hader",
         "The feelings inside an 11-year-old girl's head (Joy, Sadness, Anger, Fear, Disgust) try to steer her through a house move.",
-        "PG. Sad in places, in a good way."
+        "PG · age 6+ (Common Sense Media). A few scary images; one sad loss."
        ],
-       "url": "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)"
+       "url": "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/inside-out"
       },
       {
        "id": "inside-out-2",
@@ -634,9 +691,10 @@
         "2024",
         "Voices: Amy Poehler, Maya Hawke, Kensington Tallman",
         "The same girl turns 13 and a new feeling, Anxiety, takes over. Speaks directly to children entering their teens.",
-        "PG."
+        "PG · age 6+ (Common Sense Media). Suspense; anxiety and a panic attack are shown."
        ],
-       "url": "https://en.wikipedia.org/wiki/Inside_Out_2"
+       "url": "https://en.wikipedia.org/wiki/Inside_Out_2",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/inside-out-2"
       },
       {
        "id": "shrek",
@@ -645,9 +703,10 @@
         "2001",
         "Eddie Murphy (voice of Donkey), Mike Myers, Cameron Diaz",
         "A grumpy green ogre and a donkey who never stops talking rescue a princess. The donkey steals the film.",
-        "PG. A few rude jokes that go over small children's heads."
+        "PG · age 6+ (Common Sense Media). Mild swear words and innuendo; cartoon violence."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/shrek"
       },
       {
        "id": "shrek-2",
@@ -656,9 +715,10 @@
         "2004",
         "Eddie Murphy (voice), Mike Myers, Cameron Diaz, Antonio Banderas",
         "Shrek meets his wife's royal parents. Many people find it funnier than the first.",
-        "PG."
+        "PG · age 6+ (Common Sense Media). Toilet humour, innuendo, a brief drug joke."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/shrek-2"
       },
       {
        "id": "mulan",
@@ -667,9 +727,10 @@
         "1998",
         "Eddie Murphy (voice of Mushu the dragon), Ming-Na Wen",
         "A girl in old China takes her father's place in the army, helped by a tiny, loud dragon.",
-        "G. A battle scene may scare very young children."
+        "G · age 5+ (Common Sense Media). Battle scenes and a burned village."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/mulan"
       },
       {
        "id": "zootopia",
@@ -678,9 +739,10 @@
         "2016",
         "Voices: Ginnifer Goodwin, Jason Bateman, Idris Elba",
         "A rabbit police officer and a fox who lives by his wits solve a mystery in a city of animals. Another charming fox.",
-        "PG. One or two jump scares."
+        "PG · age 8+ (Common Sense Media). Jump scares; a crime boss makes threats."
        ],
-       "url": "https://en.wikipedia.org/wiki/Zootopia"
+       "url": "https://en.wikipedia.org/wiki/Zootopia",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/zootopia"
       },
       {
        "id": "toy-story",
@@ -689,9 +751,10 @@
         "1995",
         "Voices: Tom Hanks, Tim Allen",
         "A cowboy doll is jealous of the new spaceman toy. The first film made entirely by computer.",
-        "G."
+        "G · age 5+ (Common Sense Media). Some scary scenes with broken toys."
        ],
-       "url": "https://en.wikipedia.org/wiki/Toy_Story"
+       "url": "https://en.wikipedia.org/wiki/Toy_Story",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/toy-story"
       },
       {
        "id": "the-incredibles",
@@ -700,9 +763,10 @@
         "2004",
         "Voices: Craig T. Nelson, Holly Hunter, Samuel L. Jackson",
         "A family of superheroes has to pretend to be ordinary. Funny about family life.",
-        "PG. Action violence."
+        "PG · age 8+ (Common Sense Media). Long action sequences; a reference to suicide; tension in a marriage."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Incredibles"
+       "url": "https://en.wikipedia.org/wiki/The_Incredibles",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-incredibles"
       },
       {
        "id": "kung-fu-panda",
@@ -711,9 +775,10 @@
         "2008",
         "Voices: Jack Black, Dustin Hoffman, Angelina Jolie, Jackie Chan",
         "A clumsy panda who loves noodles is chosen as a kung fu hero.",
-        "PG."
+        "PG · age 6+ (Common Sense Media). Martial-arts fights, a scary villain, jokes about weight."
        ],
-       "url": "https://en.wikipedia.org/wiki/Kung_Fu_Panda_(film)"
+       "url": "https://en.wikipedia.org/wiki/Kung_Fu_Panda_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/kung-fu-panda"
       },
       {
        "id": "the-lego-movie",
@@ -722,9 +787,10 @@
         "2014",
         "Voices: Chris Pratt, Elizabeth Banks, Will Arnett, Morgan Freeman",
         "An ordinary Lego builder is mistaken for the hero who will save the world. Jokes every few seconds.",
-        "PG."
+        "PG · age 6+ (Common Sense Media). Action with explosions; mild language."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Lego_Movie"
+       "url": "https://en.wikipedia.org/wiki/The_Lego_Movie",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-lego-movie"
       },
       {
        "id": "wallace-gromit-the-curse-of-the-were-rabbit",
@@ -733,9 +799,10 @@
         "2005",
         "Voices: Peter Sallis, Helena Bonham Carter, Ralph Fiennes",
         "A cheese-loving inventor and his silent, smarter dog hunt a giant rabbit that is eating the town's vegetables. Made from clay.",
-        "G."
+        "G · age 7+ (Common Sense Media). Mildly scary monster scenes; a little innuendo."
        ],
-       "url": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit:_The_Curse_of_the_Were-Rabbit"
+       "url": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit:_The_Curse_of_the_Were-Rabbit",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/wallace-gromit-the-curse-of-the-were-rabbit"
       },
       {
        "id": "spider-man-into-the-spider-verse",
@@ -744,9 +811,10 @@
         "2018",
         "Voices: Shameik Moore, Jake Johnson, Hailee Steinfeld",
         "A Brooklyn teenager becomes Spider-Man and meets other Spider-People from other worlds. Looks like a moving comic book.",
-        "PG. Action; a death in the family."
+        "PG · age 9+ (Common Sense Media). Intense action; the death of a relative."
        ],
-       "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
+       "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/spider-man-into-the-spider-verse"
       }
      ],
      "find_links": true
@@ -780,10 +848,11 @@
         "2019",
         "Anime by Makoto Shinkai, the director of Your Name",
         "A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name.",
-        "PG-13. A gun appears; teenagers living alone."
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Suggestive material, a gun, some strong language; teenagers living alone."
        ],
        "url": "https://en.wikipedia.org/wiki/Weathering_with_You",
-       "alt": "Tenki no Ko · 天気の子"
+       "alt": "Tenki no Ko · 天気の子",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/weathering-with-you"
       },
       {
        "id": "suzume",
@@ -792,10 +861,11 @@
         "2022",
         "Anime by Makoto Shinkai",
         "A girl travels across Japan closing doors that let disasters through, with a talking chair for company. Funny and moving; it touches on the 2011 earthquake.",
-        "PG."
+        "PG · age 10+ (Common Sense Media). Images of the 2011 tsunami's aftermath; intense action."
        ],
        "url": "https://en.wikipedia.org/wiki/Suzume",
-       "alt": "Suzume no Tojimari · すずめの戸締まり"
+       "alt": "Suzume no Tojimari · すずめの戸締まり",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/suzume"
       },
       {
        "id": "kiki-s-delivery-service",
@@ -804,10 +874,11 @@
         "1989",
         "Anime by Hayao Miyazaki (Studio Ghibli)",
         "A 13-year-old witch leaves home and starts a flying delivery service. Gentle and cheerful; ideal for children.",
-        "G."
+        "G · age 5+ (Common Sense Media). Almost nothing: mild peril."
        ],
        "url": "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service",
-       "alt": "Majo no Takkyubin · 魔女の宅急便"
+       "alt": "Majo no Takkyubin · 魔女の宅急便",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/kikis-delivery-service"
       },
       {
        "id": "my-neighbor-totoro",
@@ -816,10 +887,11 @@
         "1988",
         "Animated film by Hayao Miyazaki (Studio Ghibli)",
         "Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy.",
-        "G."
+        "G · age 5+ (Common Sense Media). A mother in hospital, a lost child, a family bath scene."
        ],
        "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
-       "alt": "Tonari no Totoro · となりのトトロ"
+       "alt": "Tonari no Totoro · となりのトトロ",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/my-neighbor-totoro"
       },
       {
        "id": "spirited-away",
@@ -828,10 +900,11 @@
         "2001",
         "Animated film by Hayao Miyazaki (Studio Ghibli)",
         "A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud.",
-        "PG. Some frightening images for small children."
+        "PG · age 9+ (Common Sense Media). Creepy creatures; too scary for the very young."
        ],
        "url": "https://en.wikipedia.org/wiki/Spirited_Away",
-       "alt": "Sen to Chihiro no Kamikakushi · 千と千尋の神隠し"
+       "alt": "Sen to Chihiro no Kamikakushi · 千と千尋の神隠し",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/spirited-away"
       },
       {
        "id": "howl-s-moving-castle",
@@ -840,10 +913,11 @@
         "2004",
         "Anime by Hayao Miyazaki (Studio Ghibli)",
         "A shy girl turned into an old woman moves into a wizard's walking castle.",
-        "PG. War scenes."
+        "PG · age 8+ (Common Sense Media). War scenes and some frightening images."
        ],
        "url": "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)",
-       "alt": "Hauru no Ugoku Shiro · ハウルの動く城"
+       "alt": "Hauru no Ugoku Shiro · ハウルの動く城",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/howls-moving-castle"
       },
       {
        "id": "the-boy-and-the-heron",
@@ -852,10 +926,11 @@
         "2023",
         "Anime by Hayao Miyazaki (Studio Ghibli)",
         "A grieving boy follows a talking heron into another world. Won the Oscar for best animated film. Stranger and darker than Totoro.",
-        "PG-13. Some frightening images."
+        "PG-13 · age 10+ (Common Sense Media). A boy hurts himself and bleeds; a death by fire (not shown); frightening creatures."
        ],
        "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
-       "alt": "Kimitachi wa Do Ikiru ka · 君たちはどう生きるか"
+       "alt": "Kimitachi wa Do Ikiru ka · 君たちはどう生きるか",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-boy-and-the-heron"
       },
       {
        "id": "summer-wars",
@@ -864,10 +939,11 @@
         "2009",
         "Anime by Mamoru Hosoda",
         "A maths-loving schoolboy and a huge country family fight an artificial intelligence that has taken over the online world. Family comedy plus computers.",
-        "PG."
+        "⚠️ PG · age 13+ (Common Sense Media). Cartoon violence with some blood, brief nudity, drinking. Older than its PG suggests."
        ],
        "url": "https://en.wikipedia.org/wiki/Summer_Wars",
-       "alt": "サマーウォーズ"
+       "alt": "サマーウォーズ",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/summer-wars"
       },
       {
        "id": "the-first-slam-dunk",
@@ -876,10 +952,11 @@
         "2022",
         "Anime written and directed by Takehiko Inoue, from his basketball comic",
         "One high-school basketball game, told with the life story of the team's small point guard. Also fits Sports.",
-        "PG-13."
+        "PG-13 · age 10+ (Common Sense Media). Bullying with punches, strong language from teenagers, the death of a brother. Also fits Sports."
        ],
        "url": "https://en.wikipedia.org/wiki/The_First_Slam_Dunk",
-       "alt": "THE FIRST SLAM DUNK"
+       "alt": "THE FIRST SLAM DUNK",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-first-slam-dunk"
       },
       {
        "id": "demon-slayer-mugen-train",
@@ -888,10 +965,11 @@
         "2020",
         "Anime from the Demon Slayer series",
         "Young demon hunters fight a demon aboard a train. One of the biggest box-office hits in Japan's history; it follows the TV series, so it helps to know the story.",
-        "R. ⚠️ Bloody sword fights. Teenagers love it; not for the youngest."
+        "⚠️ R · age 14+ (Common Sense Media). Body horror, a lot of blood, a forced-suicide scene."
        ],
        "url": "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
-       "alt": "Kimetsu no Yaiba: Mugen Ressha-hen · 劇場版「鬼滅の刃」無限列車編"
+       "alt": "Kimetsu no Yaiba: Mugen Ressha-hen · 劇場版「鬼滅の刃」無限列車編",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/demon-slayer-kimetsu-no-yaiba-the-movie-mugen-train"
       },
       {
        "id": "shall-we-dance",
@@ -900,7 +978,7 @@
         "1996",
         "Koji Yakusho, Tamiyo Kusakari, Naoto Takenaka",
         "A tired office worker secretly takes ballroom dancing lessons. Warm and very funny. (The Japanese original, not the 2004 American remake.)",
-        "PG."
+        "PG. (Rating not checked.)"
        ],
        "url": "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(1996_film)",
        "alt": "Shall we ダンス?"
@@ -912,7 +990,7 @@
         "2004",
         "Juri Ueno; directed by Shinobu Yaguchi",
         "Schoolgirls who are skipping summer lessons end up forming a jazz big band. Pure fun.",
-        "Not rated in the US. Mild."
+        "Not rated in the US. Mild. (Rating not checked.)"
        ],
        "url": "https://en.wikipedia.org/wiki/Swing_Girls",
        "alt": "スウィングガールズ"
@@ -924,7 +1002,7 @@
         "1985",
         "Tsutomu Yamazaki, Nobuko Miyamoto, Ken Watanabe; directed by Juzo Itami",
         "A truck driver helps a widow make the perfect bowl of ramen, like a cowboy film about noodles.",
-        "Not rated. ⚠️ A few adult scenes about food and sex; watch it before showing children."
+        "Not rated. A few adult scenes about food and sex; watch it before showing children. (Rating not checked.)"
        ],
        "url": "https://en.wikipedia.org/wiki/Tampopo",
        "alt": "タンポポ"
@@ -936,10 +1014,11 @@
         "2023",
         "Ryunosuke Kamiki, Minami Hamabe; directed by Takashi Yamazaki",
         "Just after the war, a failed pilot faces Godzilla as it destroys Tokyo. Won the Oscar for visual effects.",
-        "PG-13. Destruction and war themes."
+        "PG-13 · age 11+ (Common Sense Media). Monster destruction with deaths; bloody wounds; war themes."
        ],
        "url": "https://en.wikipedia.org/wiki/Godzilla_Minus_One",
-       "alt": "Gojira Mainasu Wan · ゴジラ-1.0"
+       "alt": "Gojira Mainasu Wan · ゴジラ-1.0",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/godzilla-minus-one"
       },
       {
        "id": "seven-samurai",
@@ -948,10 +1027,11 @@
         "1954",
         "Toshiro Mifune, Takashi Shimura; directed by Akira Kurosawa",
         "Poor farmers hire seven masterless samurai to defend their village. The film many later action films copied. Three and a half hours, black and white.",
-        "Not rated. Battle violence."
+        "⚠️ Not rated · age 13+ (Common Sense Media). Long battles, killings, a child taken hostage, mentions of rape. Three and a half hours."
        ],
        "url": "https://en.wikipedia.org/wiki/Seven_Samurai",
-       "alt": "Shichinin no Samurai · 七人の侍"
+       "alt": "Shichinin no Samurai · 七人の侍",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/seven-samurai"
       },
       {
        "id": "perfect-days",
@@ -960,10 +1040,11 @@
         "2023",
         "Koji Yakusho; directed by Wim Wenders",
         "A man who cleans Tokyo's public toilets lives a small, orderly, contented life. Quiet delight, not laughs.",
-        "PG."
+        "PG · age 12+ (Common Sense Media). Brief male nudity in a bathhouse; smoking and beer."
        ],
        "url": "https://en.wikipedia.org/wiki/Perfect_Days",
-       "alt": "PERFECT DAYS"
+       "alt": "PERFECT DAYS",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/perfect-days"
       }
      ]
     }
@@ -995,12 +1076,13 @@
         "2016",
         "Anime by Makoto Shinkai",
         "A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made.",
-        "PG. Some body-swap humour."
+        "PG · age 12+ (Common Sense Media). Body-swap touching jokes; a disaster with many deaths."
        ],
        "url": "https://en.wikipedia.org/wiki/Your_Name",
        "done": true,
        "note": "My favorite.",
-       "alt": "Kimi no Na wa · 君の名は。"
+       "alt": "Kimi no Na wa · 君の名は。",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/your-name"
       },
       {
        "id": "moneyball",
@@ -1009,11 +1091,12 @@
         "2011",
         "Brad Pitt, Jonah Hill",
         "A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling.",
-        "PG-13. Some swearing. A sports film and a film about data."
+        "PG-13 · age 12+ (Common Sense Media). A few strong words; a man who throws things when he is angry."
        ],
        "url": "https://en.wikipedia.org/wiki/Moneyball_(film)",
        "done": true,
-       "note": "My favorite so far."
+       "note": "My favorite so far.",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/moneyball"
       }
      ],
      "find_links": true
@@ -1026,27 +1109,199 @@
    "parts": [
     {
      "kind": "list",
-     "heading": null,
+     "heading": "How to read the age guide",
      "rows": [
       [
-       "Eddie Murphy's most famous comedies are for adults. Beverly Hills Cop is rated R; so are Coming to America, Trading Places and 48 Hrs., which are not on this list because there is no grown-up comedy category yet.",
-       "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
-      ],
-      [
-       "His family films are a different person on screen: Shrek, Mulan and Daddy Day Care are safe; Dr. Dolittle is ruder than its poster suggests.",
-       "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
-      ],
-      [
-       "Older comedies (1980s and 1990s) contain jokes about race, women and gay people that many viewers now find uncomfortable. Rush Hour and Beverly Hills Cop are examples.",
+       "The first part (G, PG, PG-13, R) is the official US rating. G is for everyone; PG means some parts may not suit small children; PG-13 means some parts may not suit under-13s; R means under-17s need an adult.",
        null
       ],
       [
-       "These are suggestions (opinions). Taste in comedy is personal: remove anything that does not make you laugh.",
+       "'age 8+' is Common Sense Media's own suggestion. It is an opinion, and often stricter than the official rating. Click '[parents' guide]' on a row to read its reasons.",
+       "https://www.commonsensemedia.org/movie-reviews/elf"
+      ],
+      [
+       "⚠️ marks 18 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.",
+       null
+      ],
+      [
+       "If the youngest viewer is about 8, the films marked age 8+ or lower are the safe ones. There are 22: Elf, Night at the Museum, Wonka, Daddy Day Care, Paddington 2, Cool Runnings, Fantastic Mr. Fox, The Mitchells vs. the Machines, Inside Out, Inside Out 2, Shrek, Shrek 2, Mulan, Zootopia, Toy Story, The Incredibles, Kung Fu Panda, The Lego Movie, Wallace & Gromit: The Curse of the Were-Rabbit, Kiki's Delivery Service, My Neighbor Totoro, Howl's Moving Castle.",
+       null
+      ]
+     ]
+    },
+    {
+     "kind": "table",
+     "heading": "The ⚠️ films",
+     "headers": [
+      "Film",
+      "US rating",
+      "Suggested age"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "The Big Short",
+        "R",
+        "16+"
+       ]
+      },
+      {
+       "cells": [
+        "Glory",
+        "R",
+        "16+"
+       ]
+      },
+      {
+       "cells": [
+        "Terminator 2: Judgment Day",
+        "R",
+        "15+"
+       ]
+      },
+      {
+       "cells": [
+        "Beverly Hills Cop",
+        "R",
+        "15+"
+       ]
+      },
+      {
+       "cells": [
+        "The Golden Child",
+        "PG-13",
+        "15+"
+       ]
+      },
+      {
+       "cells": [
+        "Oppenheimer",
+        "R",
+        "15+"
+       ]
+      },
+      {
+       "cells": [
+        "The Social Network",
+        "PG-13",
+        "14+"
+       ]
+      },
+      {
+       "cells": [
+        "Demon Slayer: Mugen Train",
+        "R",
+        "14+"
+       ]
+      },
+      {
+       "cells": [
+        "Rush Hour",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Lincoln",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Selma",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "All the President's Men",
+        "PG",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Forrest Gump",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Mr. Baseball",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Bend It Like Beckham",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Weathering with You",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Summer Wars",
+        "PG",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Seven Samurai",
+        "Not rated",
+        "13+"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "heading": "Surprises from the check",
+     "rows": [
+      [
+       "A low rating does not always mean a mild film. The Golden Child is PG-13 but suggested for 15 and up; All the President's Men and Summer Wars are PG but suggested for 13 and up.",
+       "https://www.commonsensemedia.org/movie-reviews/the-golden-child"
+      ],
+      [
+       "Films from before 1984 can be rougher than their rating, because PG-13 did not exist yet. Raiders of the Lost Ark is PG and ends with gory deaths.",
+       "https://www.commonsensemedia.org/movie-reviews/indiana-jones-and-the-raiders-of-the-lost-ark"
+      ],
+      [
+       "Home Alone is suggested for 10 and up, mainly for the amount of slapstick violence. Many families watch it earlier.",
+       "https://www.commonsensemedia.org/movie-reviews/home-alone"
+      ],
+      [
+       "Eddie Murphy's most famous comedies are for adults. Beverly Hills Cop is rated R; so are Coming to America, Trading Places and 48 Hrs., which are not on this list. His family films are a different person on screen: Shrek, Mulan and Daddy Day Care are fine; Dr. Dolittle is PG-13 and crude.",
+       "https://www.commonsensemedia.org/movie-reviews/beverly-hills-cop"
+      ],
+      [
+       "Older comedies contain jokes about race, women and gay people that many viewers now find uncomfortable. Rush Hour, Beverly Hills Cop and Mr. Baseball (stereotypes about Japanese people) are examples.",
+       "https://www.commonsensemedia.org/movie-reviews/mr-baseball"
+      ],
+      [
+       "Terminator 2 is rated R and suggested for 15 and up: a film to watch again yourself before deciding about the children.",
+       "https://www.commonsensemedia.org/movie-reviews/terminator-2-judgment-day"
+      ],
+      [
+       "Most of the films on this page are suggestions (opinions). Taste in comedy is personal: remove anything that does not make you laugh.",
        null
       ]
      ]
     }
-   ]
+   ],
+   "intro": "Checked on 12 Dec 2026: 66 of the 70 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film."
   },
   {
    "emoji": "🔗",
@@ -1066,7 +1321,8 @@
   }
  ],
  "unverified": [
-  "US age ratings (G, PG, PG-13, R) were written from memory and not checked against the official ratings site. Check before watching with children, especially the rows marked ⚠️.",
+  "Age guides were not checked for five titles, because Common Sense Media's page could not be found: Shall We Dance? (1996), Swing Girls, Tampopo, the series The Civil War, and (checked from a search preview only) Dr. Dolittle.",
+  "The official US ratings shown are the ones printed on Common Sense Media's pages, not taken from the rating board's own site.",
   "The Wikipedia links for films other than Eddie Murphy's were not opened one by one. Eddie Murphy's titles, years and roles were checked against his filmography page.",
   "Where each film is streaming today (HBO Max, Netflix, YouTube TV) was not checked for any film. The links on each row are searches that show the answer when clicked.",
   "Whether the documentary AlphaGo is still free on YouTube.",
