@@ -14,7 +14,6 @@ The people behind the moves: football and baseball agents, and how Japanese play
 | 🌉 [Bridging Japanese athletes to the US 日本人選手とアメリカをつなぐ](bridging-to-the-us/README.md) | Baseball explainer: three routes to MLB, who pays for interpreter, food, housing and visas, case studies of Sasaki, Morii and Oda, and where the gaps are | 2026-11-21 |
 | 🧢 [VC Sports Group VCスポーツグループ](vc-sports-group/README.md) | American baseball agency of Mookie Betts; took Teruaki Sato to the Cubs (Nov 2026) and handled Tomoyuki Sugano. Clients, firm size, Japanese players | 2026-11-27 |
 | 🌺 [Shawn Novak ショーン・ノバック](shawn-novak/README.md) | Baseball: the Hawaii-based agent of Teruaki Sato and Tomoyuki Sugano; timeline, clients, method, and a labelled table of rumours about his talks with Hanshin | 2026-11-27 |
-| 📚 [Reading list 読書リスト](reading-list/README.md) | Books behind the stories: Robert Whiting's baseball and Japan books, with Japanese editions, renamed titles and a 'Read?' column | 2026-11-27 |
 | 🏯 [Takasago stablemaster 高砂親方（元大関朝潮）](takasago-asashio/README.md) | Sumo: not an agent but the stablemaster who recruited Asashoryu in 1998, was punished for him twice and ended estranged from him | 2026-11-28 |
 | ⚖️ [Arn Tellem アーン・テレム](arn-tellem/README.md) | Baseball: Hideki Matsui's agent for all ten MLB seasons; partner of Don Nomura for Nomo and Darvish; now a Detroit Pistons executive | 2026-11-29 |
 | 🚪 [Jean Afterman ジーン・アフターマン](jean-afterman/README.md) | Not an agent now: the Yankees assistant GM who went to Tokyo for Matsui in 2002; earlier the lawyer beside Don Nomura | 2026-11-29 |
@@ -38,6 +37,14 @@ Singers, producers and record labels: how they grew up, who opened the door, who
 | 🎤 [Nate Dogg](Music/Producer/nate-dogg/README.md) | The 'King of Hooks' (1969–2011): childhood, discovery, every Hot 100 song, collaborators, money and estate, court cases and strokes, best friend, and whether he had an enemy | 2026-12-10 |
 | 🚪 [Warren G](Music/Producer/warren-g/README.md) | The gateway: bandmate in 213, Dr. Dre's stepbrother, producer of 'Regulate', keeper of Nate Dogg's unreleased songs | 2026-12-10 |
 | 💿 [Death Row Records](Music/Producer/death-row-records/README.md) | The label that signed Nate Dogg: how the money was split, what it sold, who said they were unpaid, bankruptcy, and Snoop Dogg's purchase | 2026-12-10 |
+
+## 📚 Reading/Movies list
+
+Books (and later films) that explain the stories on this site. The page still lives in `Agents/reading-list/`; its data file sets `"home_section": "Reading/Movies list"`, which places it under this heading on the home page.
+
+| Page | What it is | Updated |
+|---|---|---|
+| 📚 [Reading list 読書リスト](reading-list/README.md) | Books behind the stories: Robert Whiting's baseball and Japan books, with Japanese editions, renamed titles and a 'Read?' column | 2026-11-27 |
 
 Rules for this folder:
 - Professional role and public sources only.

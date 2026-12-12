@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.61** | 2026-12-12 |  | The reading list now has its own home-page section, "Reading/Movies list", below Music/Producer. | 25 | 154,266 | about 10 minutes (no helpers) |
 | **v0.4.60** | 2026-12-12 |  | Section names shortened to "Programming/Games" and "Music/Producer", and katakana names removed from the four pages in those sections. | 25 | 154,266 | about 10 minutes (no helpers) |
 | **v0.4.59** | 2026-12-11 |  | Teruaki Sato page: Japanese pitcher Hiromi Itoh has joined him at the Cubs, and the Cubs cancelled their January fan event because of the lockout. | 25 | 154,270 | about 10 minutes (automatic 10-day check; no helpers; headlines only, no pages opened) |
 | **v0.4.58** | 2026-12-10 |  | Nate Dogg page: new chapter "Who still mourns him?" (family, Warren G, Snoop Dogg, Eminem and others, Long Beach, new listeners). | 25 | 153,616 | about 10 minutes (no helpers, two searches) |
@@ -98,6 +99,21 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.61 — 2026-12-12
+**Summary:** The reading list now has its own home-page section, "Reading/Movies list", below Music/Producer.  
+**Pages on site:** 25  
+**Words on site:** 154266  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Home page: new heading "📚 Reading/Movies list" after Music/Producer, holding the Reading list page. It no longer appears among the Agents cards.
+- The page's address did not change (`agents/reading-list.html`), so links from other pages still work.
+- `tools/build.py`: a data file can set `"home_section"` to choose the home-page heading it is listed under, without moving its folder.
+- `README.md` and `Agents/README.md` list it under the new heading.
+
+**Why**
+- The owner asked for the reading list to be a separate section named "Reading/Movies list".
 
 ## v0.4.60 — 2026-12-12
 **Summary:** Section names shortened to "Programming/Games" and "Music/Producer", and katakana names removed from the four pages in those sections.  

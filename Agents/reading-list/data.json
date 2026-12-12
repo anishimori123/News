@@ -3,6 +3,7 @@
  "name": "Reading list",
  "name_ja": "読書リスト",
  "emoji": "📚",
+ "home_section": "Reading/Movies list",
  "order": 11,
  "updated": "2026-11-27",
  "status": "Started 27 Nov 2026 with the baseball books of Robert Whiting. The 'Read?' column is for the owner: tell Claude when you finish a book and what you thought, and it will be recorded here.",

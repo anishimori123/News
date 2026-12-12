@@ -629,8 +629,8 @@ def build_md(d, sport):
     return "\n".join(o) + "\n"
 
 # ---------------------------------------------------------------- generic pages (agents, topics)
-CATEGORY_ORDER = ["Programming/Games", "Music/Producer"]  # order of the sub-category headings on the home page
-CATEGORY_EMOJI = {"Programming/Games": "🎮", "Programming": "💻", "Music/Producer": "🎤", "Music": "🎵"}
+CATEGORY_ORDER = ["Programming/Games", "Music/Producer", "Reading/Movies list"]  # order of the sub-category headings on the home page
+CATEGORY_EMOJI = {"Programming/Games": "🎮", "Programming": "💻", "Music/Producer": "🎤", "Music": "🎵", "Reading/Movies list": "📚"}
 
 
 def generic_files(folder="Agents"):
@@ -687,7 +687,7 @@ def parts_md(parts):
 def build_generic_html(d, folder, cat=""):
     depth = 1 + (len(cat.split("/")) if cat else 0)
     src = f"{folder}/{cat}/{d['id']}" if cat else f"{folder}/{d['id']}"
-    crumb = f' <span class="small">{E(cat)}</span>' if cat else ""
+    crumb = f' <span class="small">{E(d.get("home_section") or cat)}</span>' if (d.get("home_section") or cat) else ""
     b = [f'<nav class="top"><a href="{"../" * depth}index.html">← Home</a>{crumb}<button class="printbtn" onclick="window.print()">🖨️ Print this page</button></nav>']
     ja = f' <span class="ja">{E(d["name_ja"])}</span>' if d.get("name_ja") else ""
     b.append(f'<h1>{d.get("emoji", "")} {E(d["name"])}{ja}</h1><p>{E(d["summary"])}</p>')
@@ -919,20 +919,24 @@ def main():
                     f'<p>{E(d["summary"])}</p><p class="small">{E(s)} · updated {E(d["updated"])}{auto_badge(f"Sports/{s}/" + d["id"])}</p></div>' for s, d in people)
     others.sort(key=lambda x: (x[2].get("order", 5), x[2]["name"]))
 
+    def sect(cat, d):
+        """The home-page section a page is listed under: its sub-folder, unless the data file sets "home_section"."""
+        return d.get("home_section") or cat
+
     def ocard(f, cat, d):
         sub = (cat.lower() + "/") if cat else ""
         key = f"{f}/{cat}/{d['id']}" if cat else f"{f}/{d['id']}"
-        where = cat if cat else f
+        where = sect(cat, d) or f
         return (f'<div class="card"><h3>{d.get("emoji", "🤝")} <a href="{f.lower()}/{sub}{d["id"]}.html">{E(d["name"])} {E(d.get("name_ja", ""))}</a></h3>'
                 f'<p>{E(d["summary"])}</p><p class="small">{E(where)} · updated {E(d["updated"])}{auto_badge(key)}</p></div>')
 
-    ocards = "".join(ocard(f, cat, d) for f, cat, d in others if not cat)
+    ocards = "".join(ocard(f, cat, d) for f, cat, d in others if not sect(cat, d))
     body = f"<h1>📚 People I follow</h1><p>My own database: athletes, the people around them, and how the sports business works.</p><h2>🏅 Sports</h2>{cards}"
     if ocards:
         body += f"<h2>🤝 Agents</h2>{ocards}"
-    for cat in sorted({c for _, c, _ in others if c}, key=lambda c: (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, c)):  # sub-categories under Agents, each with its own heading
+    for cat in sorted({sect(c, d) for _, c, d in others if sect(c, d)}, key=lambda c: (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, c)):  # sub-categories under Agents, each with its own heading
         body += (f'<h2>{CATEGORY_EMOJI.get(cat, "📂")} {E(cat)}</h2>'
-                 + "".join(ocard(f, c, d) for f, c, d in others if c == cat))
+                 + "".join(ocard(f, c, d) for f, c, d in others if sect(c, d) == cat))
     cfg = ROOT / "tools" / "site_config.json"
     checks = json.loads(cfg.read_text(encoding="utf-8")).get("auto_checks", []) if cfg.exists() else []
     if checks:
