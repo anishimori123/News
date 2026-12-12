@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.67** | 2026-12-12 |  | Movies list: the coloured "video box" tiles and symbols were removed; each film is a plain title with its source link again. | 26 | 158,228 | about 5 minutes (no helpers) |
 | **v0.4.66** | 2026-12-12 |  | Movies list: a small symbol for every film, plus "▶ Trailer" and "🖼 Pictures" links to see what each film looks like. | 26 | 158,265 | about 10 minutes (no helpers) |
 | **v0.4.65** | 2026-12-12 |  | Movies list: new chapter "Japanese films and anime" (16 films), and Your Name added to My favorites (69 films in all). | 26 | 158,185 | about 10 minutes (no helpers) |
 | **v0.4.64** | 2026-12-12 |  | Movies list: seven more family films that work for mixed ages, from about 8 to the teens (54 films in all). | 26 | 157,467 | about 10 minutes (no helpers) |
@@ -104,6 +105,19 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.67 — 2026-12-12
+**Summary:** Movies list: the coloured "video box" tiles and symbols were removed; each film is a plain title with its source link again.  
+**Pages on site:** 26  
+**Words on site:** 158228  
+**Time spent:** about 5 minutes (no helpers)
+
+**What changed**
+- All 69 tiles and symbols removed from the Film column. The title and its "[source]" link (the film's Wikipedia page, which shows the poster) remain.
+- The "Find it" links (where it is streaming, trailer, original poster), the tick boxes, the comment boxes and the filter are unchanged.
+
+**Why**
+- The owner did not like the box style and asked to keep it simple.
 
 ## v0.4.66 — 2026-12-12
 **Summary:** Movies list: a small symbol for every film, plus "▶ Trailer" and "🖼 Pictures" links to see what each film looks like.  
