@@ -712,7 +712,9 @@ def find_links(title, year):
     qy = quote_plus(f"{title} {year}".strip())
     return (f'<a href="https://www.justwatch.com/us/search?q={q}" target="_blank" rel="noopener">Where is it streaming?</a><br>'
             f'<a href="https://www.netflix.com/search?q={q}" target="_blank" rel="noopener">Netflix</a> · '
-            f'<a href="https://www.youtube.com/results?search_query={qy}+movie" target="_blank" rel="noopener">YouTube</a>')
+            f'<a href="https://www.youtube.com/results?search_query={qy}+movie" target="_blank" rel="noopener">YouTube</a><br>'
+            f'<a href="https://www.youtube.com/results?search_query={qy}+official+trailer" target="_blank" rel="noopener">▶ Trailer</a> · '
+            f'<a href="https://www.google.com/search?tbm=isch&amp;q={qy}+film" target="_blank" rel="noopener">🖼 Pictures</a>')
 
 
 def checklist_html(part):
@@ -728,6 +730,8 @@ def checklist_html(part):
         cells = [E(c) for c in it["cells"]]
         if it.get("url"):
             cells[0] += " " + link("[source]", it["url"])
+        if it.get("icon"):  # a plain emoji chosen for the row; never a poster or a still from the film
+            cells[0] = f'<span style="font-size:1.9rem;line-height:1" aria-hidden="true">{E(it["icon"])}</span><br>' + cells[0]
         key = f'{part["key"]}:{it["id"]}'
         rows.append(f'<tr data-ck="{E(key)}" data-name="{E(it["cells"][0])}"><td><input type="checkbox" class="chk" aria-label="Seen: {E(it["cells"][0])}"{" checked" if it.get("done") else ""}></td>'
                     + "".join(f"<td>{c}</td>" for c in cells)

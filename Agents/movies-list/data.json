@@ -39,6 +39,10 @@
   [
    "Where to watch",
    "Each film has search links: 'Where is it streaming?' (JustWatch, a free site that shows which service has a film today, including HBO Max and Netflix), Netflix and YouTube. They are searches, not promises: films move between services every month. 💲 On YouTube most films cost money to rent or buy; YouTube Premium only removes adverts and does not include films"
+  ],
+  [
+   "What a film looks like",
+   "Each film has a small symbol chosen by Claude, a '▶ Trailer' link (the quickest way to get the feeling of a film) and a '🖼 Pictures' link. The posters themselves are not on this page: they belong to the film studios"
   ]
  ],
  "sections": [
@@ -70,7 +74,8 @@
         "A man raised by Santa's elves goes to New York to find his real father. Silly enough for a young child, funny enough for a teenager and the parents. A December film.",
         "PG. Mild rude humour."
        ],
-       "url": "https://en.wikipedia.org/wiki/Elf_(film)"
+       "url": "https://en.wikipedia.org/wiki/Elf_(film)",
+       "icon": "🧝"
       },
       {
        "id": "night-at-the-museum",
@@ -81,7 +86,8 @@
         "A night guard finds that everything in the museum comes alive after dark. A little history slips in.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Night_at_the_Museum"
+       "url": "https://en.wikipedia.org/wiki/Night_at_the_Museum",
+       "icon": "🦖"
       },
       {
        "id": "enola-holmes",
@@ -92,7 +98,8 @@
         "Sherlock Holmes's clever teenage sister runs away to solve her own mystery and talks straight to the camera. Made by Netflix.",
         "PG-13. Some fighting. Best from about 10; a good pick for girls who want a heroine."
        ],
-       "url": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)"
+       "url": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)",
+       "icon": "🔍"
       },
       {
        "id": "wonka",
@@ -103,7 +110,8 @@
         "How the young Willy Wonka opened his first chocolate shop. A cheerful musical.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Wonka_(film)"
+       "url": "https://en.wikipedia.org/wiki/Wonka_(film)",
+       "icon": "🍫"
       },
       {
        "id": "daddy-day-care",
@@ -114,7 +122,8 @@
         "Two fathers lose their jobs and open a day-care centre at home. Chaos with small children.",
         "PG. Toilet humour."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "icon": "🧸"
       },
       {
        "id": "dr-dolittle",
@@ -125,7 +134,8 @@
         "A doctor finds he can hear animals talk, and they all want his help.",
         "PG-13. ⚠️ Ruder than it looks: a lot of crude animal jokes. Better for about 10 and up."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "icon": "🐹"
       },
       {
        "id": "paddington-2",
@@ -136,7 +146,8 @@
         "A polite bear in London is sent to prison by mistake and makes everyone there kinder. Pure delight.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Paddington_2"
+       "url": "https://en.wikipedia.org/wiki/Paddington_2",
+       "icon": "🐻"
       },
       {
        "id": "home-alone",
@@ -147,7 +158,8 @@
         "A boy left behind at Christmas defends his house against two clumsy burglars.",
         "PG. Cartoon-style violence that children find hilarious; do not try it at home."
        ],
-       "url": "https://en.wikipedia.org/wiki/Home_Alone"
+       "url": "https://en.wikipedia.org/wiki/Home_Alone",
+       "icon": "🏠"
       },
       {
        "id": "school-of-rock",
@@ -158,7 +170,8 @@
         "A failed rock guitarist pretends to be a teacher and turns his class into a band.",
         "PG-13. Some rude words; fine for about 9 and up."
        ],
-       "url": "https://en.wikipedia.org/wiki/School_of_Rock"
+       "url": "https://en.wikipedia.org/wiki/School_of_Rock",
+       "icon": "🎸"
       }
      ],
      "find_links": true
@@ -193,7 +206,8 @@
         "A fast-talking Detroit policeman goes to rich Beverly Hills to find a friend's killer. The film that made Murphy a world star.",
         "R. ⚠️ Not for children: constant swearing, shooting, a strip-club scene. For you, not for family night."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "icon": "🚓"
       },
       {
        "id": "the-golden-child",
@@ -204,7 +218,8 @@
         "A Los Angeles social worker is told he is the chosen one who must rescue a magical child. Silly fantasy adventure.",
         "PG-13. Some scary monsters and swearing."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "icon": "🧿"
       },
       {
        "id": "raiders-of-the-lost-ark",
@@ -215,7 +230,8 @@
         "Indiana Jones races the Nazis to find a lost treasure. The model for every adventure film since.",
         "PG. ⚠️ Rated before PG-13 existed: the ending is frightening for younger children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark"
+       "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+       "icon": "🤠"
       },
       {
        "id": "the-princess-bride",
@@ -226,7 +242,8 @@
         "A fairy tale with sword fights, a giant and jokes in every scene. Funny for adults and children at once.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)"
+       "url": "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+       "icon": "🤺"
       },
       {
        "id": "back-to-the-future",
@@ -237,7 +254,8 @@
         "A teenager travels back to 1955 in a car built by a mad scientist and must get his parents to fall in love.",
         "PG. Some swearing."
        ],
-       "url": "https://en.wikipedia.org/wiki/Back_to_the_Future"
+       "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+       "icon": "⏱️"
       },
       {
        "id": "jumanji-welcome-to-the-jungle",
@@ -248,7 +266,8 @@
         "Four teenagers are pulled into a video game and wake up in the wrong bodies.",
         "PG-13. Some crude jokes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
+       "url": "https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+       "icon": "🌴"
       },
       {
        "id": "rush-hour",
@@ -259,7 +278,8 @@
         "A Hong Kong detective and a loud Los Angeles policeman are forced to work together. Jackie Chan does his own stunts.",
         "PG-13. Action violence and swearing; some jokes about race have aged badly."
        ],
-       "url": "https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
+       "url": "https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)",
+       "icon": "🥋"
       }
      ],
      "find_links": true
@@ -294,7 +314,8 @@
         "The Black women mathematicians who did the sums that put American astronauts in orbit. Warm, with real laughs.",
         "PG. Good for children about 9 and up."
        ],
-       "url": "https://en.wikipedia.org/wiki/Hidden_Figures"
+       "url": "https://en.wikipedia.org/wiki/Hidden_Figures",
+       "icon": "🧮"
       },
       {
        "id": "apollo-13",
@@ -305,7 +326,8 @@
         "A real moon mission goes wrong and engineers on the ground must invent a way home. A lesson in solving problems step by step.",
         "PG. Tense."
        ],
-       "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)"
+       "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)",
+       "icon": "🚀"
       },
       {
        "id": "alphago",
@@ -316,7 +338,8 @@
         "A computer program plays the world's best player at the board game Go. The clearest film about what modern AI is.",
         "Not rated. Fine for older children. The makers put the whole film on YouTube free of charge when I last knew; please check."
        ],
-       "url": "https://en.wikipedia.org/wiki/AlphaGo_(film)"
+       "url": "https://en.wikipedia.org/wiki/AlphaGo_(film)",
+       "icon": "⚫"
       },
       {
        "id": "the-social-network",
@@ -327,7 +350,8 @@
         "How a student's coding project became Facebook, and the fights over who owned it.",
         "PG-13. Drinking and adult themes. A drama, not a documentary: some of it is invented."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Social_Network"
+       "url": "https://en.wikipedia.org/wiki/The_Social_Network",
+       "icon": "💻"
       },
       {
        "id": "the-big-short",
@@ -338,7 +362,8 @@
         "A few traders see the 2008 housing crash coming. It stops to explain financial words with jokes.",
         "R. ⚠️ Not for children: constant swearing and a strip-club scene. A film, not advice on trading."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Big_Short_(film)"
+       "url": "https://en.wikipedia.org/wiki/The_Big_Short_(film)",
+       "icon": "📉"
       }
      ],
      "find_links": true
@@ -374,7 +399,8 @@
         "1776–1804: the founding of the United States told as a hip-hop stage musical, filmed in the theatre. Fast, funny and moving; some events are simplified.",
         "PG-13. Some swearing; a duel."
        ],
-       "url": "https://en.wikipedia.org/wiki/Hamilton_(2020_film)"
+       "url": "https://en.wikipedia.org/wiki/Hamilton_(2020_film)",
+       "icon": "🎭"
       },
       {
        "id": "lincoln",
@@ -385,7 +411,8 @@
         "1865: President Lincoln fights to pass the law that ended slavery before the Civil War finishes. Mostly men arguing in rooms, and gripping.",
         "PG-13. A short, grim battlefield scene."
        ],
-       "url": "https://en.wikipedia.org/wiki/Lincoln_(film)"
+       "url": "https://en.wikipedia.org/wiki/Lincoln_(film)",
+       "icon": "🎩"
       },
       {
        "id": "glory",
@@ -396,7 +423,8 @@
         "1863: one of the first Black regiments of the Union army in the Civil War.",
         "R. ⚠️ War violence. Not for children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Glory_(1989_film)"
+       "url": "https://en.wikipedia.org/wiki/Glory_(1989_film)",
+       "icon": "🎖️"
       },
       {
        "id": "the-civil-war",
@@ -407,7 +435,8 @@
         "1861–65 told through photographs, letters and historians. The classic place to start; long, so watch an episode at a time.",
         "Not rated (television). Photographs of the dead."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Civil_War_(miniseries)"
+       "url": "https://en.wikipedia.org/wiki/The_Civil_War_(miniseries)",
+       "icon": "📜"
       },
       {
        "id": "42",
@@ -418,7 +447,8 @@
         "1947: Jackie Robinson becomes the first Black player in modern Major League Baseball. Sport and civil rights in one story.",
         "PG-13. ⚠️ Racist insults are shouted at him at length, as happened. Also fits Sports."
        ],
-       "url": "https://en.wikipedia.org/wiki/42_(film)"
+       "url": "https://en.wikipedia.org/wiki/42_(film)",
+       "icon": "⚾"
       },
       {
        "id": "selma",
@@ -429,7 +459,8 @@
         "1965: Martin Luther King Jr. and the marches in Alabama that won Black Americans the vote in practice.",
         "PG-13. Police violence against marchers."
        ],
-       "url": "https://en.wikipedia.org/wiki/Selma_(film)"
+       "url": "https://en.wikipedia.org/wiki/Selma_(film)",
+       "icon": "✊"
       },
       {
        "id": "all-the-president-s-men",
@@ -440,7 +471,8 @@
         "1972–74: two newspaper reporters uncover the Watergate scandal that forced President Nixon to resign. Shows how reporters check a fact.",
         "PG. Swearing."
        ],
-       "url": "https://en.wikipedia.org/wiki/All_the_President%27s_Men_(film)"
+       "url": "https://en.wikipedia.org/wiki/All_the_President%27s_Men_(film)",
+       "icon": "📰"
       },
       {
        "id": "forrest-gump",
@@ -451,7 +483,8 @@
         "A kind, simple man from Alabama wanders through thirty years of American history, from Elvis to Vietnam to Watergate. Fiction, but a warm and funny tour of the period.",
         "PG-13. War scenes, drug use, adult themes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Forrest_Gump"
+       "url": "https://en.wikipedia.org/wiki/Forrest_Gump",
+       "icon": "🏃"
       },
       {
        "id": "oppenheimer",
@@ -462,7 +495,8 @@
         "1940s–50s: the scientist who led the making of the atomic bomb, and what it cost him. Three hours long. It shows the American side; the bombing of Japan is spoken of, not shown.",
         "R. ⚠️ Not for children: nudity and adult themes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
+       "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+       "icon": "⚛️"
       }
      ]
     }
@@ -498,7 +532,8 @@
        ],
        "url": "https://en.wikipedia.org/wiki/F1_(film)",
        "done": true,
-       "note": "Saw it recently. It was good. (told to Claude, 12 Dec 2026)"
+       "note": "Saw it recently. It was good. (told to Claude, 12 Dec 2026)",
+       "icon": "🏎️"
       },
       {
        "id": "cool-runnings",
@@ -509,7 +544,8 @@
         "Four Jamaicans who have never seen snow enter the Winter Olympics in a bobsled. Loosely based on a real team.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Cool_Runnings"
+       "url": "https://en.wikipedia.org/wiki/Cool_Runnings",
+       "icon": "🛷"
       },
       {
        "id": "mr-baseball",
@@ -520,7 +556,8 @@
         "A fading American star is sent to play in Japan for the Chunichi Dragons and clashes with his manager. The reverse of the stories on this site.",
         "PG-13. Some swearing and a little nudity."
        ],
-       "url": "https://en.wikipedia.org/wiki/Mr._Baseball"
+       "url": "https://en.wikipedia.org/wiki/Mr._Baseball",
+       "icon": "🧢"
       },
       {
        "id": "the-sandlot",
@@ -531,7 +568,8 @@
         "A summer of neighbourhood baseball in 1962 and a ball lost behind a fence guarded by a huge dog.",
         "PG. Some old-fashioned name-calling."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Sandlot"
+       "url": "https://en.wikipedia.org/wiki/The_Sandlot",
+       "icon": "🐕"
       },
       {
        "id": "a-league-of-their-own",
@@ -542,7 +580,8 @@
         "The women's professional baseball league that played while the men were at war.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/A_League_of_Their_Own"
+       "url": "https://en.wikipedia.org/wiki/A_League_of_Their_Own",
+       "icon": "🥎"
       },
       {
        "id": "bend-it-like-beckham",
@@ -553,7 +592,8 @@
         "A London girl from a strict Indian family plays football in secret.",
         "PG-13. Mild."
        ],
-       "url": "https://en.wikipedia.org/wiki/Bend_It_Like_Beckham"
+       "url": "https://en.wikipedia.org/wiki/Bend_It_Like_Beckham",
+       "icon": "⚽"
       },
       {
        "id": "shaolin-soccer",
@@ -564,7 +604,8 @@
         "Kung fu monks form a football team. Completely ridiculous, on purpose.",
         "PG in the US (please check). Cartoon-style fighting."
        ],
-       "url": "https://en.wikipedia.org/wiki/Shaolin_Soccer"
+       "url": "https://en.wikipedia.org/wiki/Shaolin_Soccer",
+       "icon": "🥅"
       }
      ],
      "find_links": true
@@ -599,7 +640,8 @@
         "A clever fox cannot stop stealing from three nasty farmers, and his whole family pays for it. Made with puppets, frame by frame; dry, quick humour that adults enjoy as much as children.",
         "PG. Mild peril; the animals say 'cuss' in place of swear words."
        ],
-       "url": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)"
+       "url": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)",
+       "icon": "🦊"
       },
       {
        "id": "the-mitchells-vs-the-machines",
@@ -610,7 +652,8 @@
         "A family that cannot stop arguing is the only one left to stop a robot uprising started by a phone company. Very funny about parents, teenagers and screens. Made for Netflix.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines"
+       "url": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines",
+       "icon": "🤖"
       },
       {
        "id": "inside-out",
@@ -621,7 +664,8 @@
         "The feelings inside an 11-year-old girl's head (Joy, Sadness, Anger, Fear, Disgust) try to steer her through a house move.",
         "PG. Sad in places, in a good way."
        ],
-       "url": "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)"
+       "url": "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)",
+       "icon": "😀"
       },
       {
        "id": "inside-out-2",
@@ -632,7 +676,8 @@
         "The same girl turns 13 and a new feeling, Anxiety, takes over. Speaks directly to children entering their teens.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Inside_Out_2"
+       "url": "https://en.wikipedia.org/wiki/Inside_Out_2",
+       "icon": "😬"
       },
       {
        "id": "shrek",
@@ -643,7 +688,8 @@
         "A grumpy green ogre and a donkey who never stops talking rescue a princess. The donkey steals the film.",
         "PG. A few rude jokes that go over small children's heads."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "icon": "🧅"
       },
       {
        "id": "shrek-2",
@@ -654,7 +700,8 @@
         "Shrek meets his wife's royal parents. Many people find it funnier than the first.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "icon": "🐴"
       },
       {
        "id": "mulan",
@@ -665,7 +712,8 @@
         "A girl in old China takes her father's place in the army, helped by a tiny, loud dragon.",
         "G. A battle scene may scare very young children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography",
+       "icon": "🐉"
       },
       {
        "id": "zootopia",
@@ -676,7 +724,8 @@
         "A rabbit police officer and a fox who lives by his wits solve a mystery in a city of animals. Another charming fox.",
         "PG. One or two jump scares."
        ],
-       "url": "https://en.wikipedia.org/wiki/Zootopia"
+       "url": "https://en.wikipedia.org/wiki/Zootopia",
+       "icon": "🐰"
       },
       {
        "id": "toy-story",
@@ -687,7 +736,8 @@
         "A cowboy doll is jealous of the new spaceman toy. The first film made entirely by computer.",
         "G."
        ],
-       "url": "https://en.wikipedia.org/wiki/Toy_Story"
+       "url": "https://en.wikipedia.org/wiki/Toy_Story",
+       "icon": "🤠"
       },
       {
        "id": "the-incredibles",
@@ -698,7 +748,8 @@
         "A family of superheroes has to pretend to be ordinary. Funny about family life.",
         "PG. Action violence."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Incredibles"
+       "url": "https://en.wikipedia.org/wiki/The_Incredibles",
+       "icon": "🦸"
       },
       {
        "id": "kung-fu-panda",
@@ -709,7 +760,8 @@
         "A clumsy panda who loves noodles is chosen as a kung fu hero.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Kung_Fu_Panda_(film)"
+       "url": "https://en.wikipedia.org/wiki/Kung_Fu_Panda_(film)",
+       "icon": "🐼"
       },
       {
        "id": "the-lego-movie",
@@ -720,7 +772,8 @@
         "An ordinary Lego builder is mistaken for the hero who will save the world. Jokes every few seconds.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Lego_Movie"
+       "url": "https://en.wikipedia.org/wiki/The_Lego_Movie",
+       "icon": "🧱"
       },
       {
        "id": "wallace-gromit-the-curse-of-the-were-rabbit",
@@ -731,7 +784,8 @@
         "A cheese-loving inventor and his silent, smarter dog hunt a giant rabbit that is eating the town's vegetables. Made from clay.",
         "G."
        ],
-       "url": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit:_The_Curse_of_the_Were-Rabbit"
+       "url": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit:_The_Curse_of_the_Were-Rabbit",
+       "icon": "🧀"
       },
       {
        "id": "spider-man-into-the-spider-verse",
@@ -742,7 +796,8 @@
         "A Brooklyn teenager becomes Spider-Man and meets other Spider-People from other worlds. Looks like a moving comic book.",
         "PG. Action; a death in the family."
        ],
-       "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
+       "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse",
+       "icon": "🕷️"
       }
      ],
      "find_links": true
@@ -778,7 +833,8 @@
         "A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name.",
         "PG-13. A gun appears; teenagers living alone."
        ],
-       "url": "https://en.wikipedia.org/wiki/Weathering_with_You"
+       "url": "https://en.wikipedia.org/wiki/Weathering_with_You",
+       "icon": "🌦️"
       },
       {
        "id": "suzume",
@@ -789,7 +845,8 @@
         "A girl travels across Japan closing doors that let disasters through, with a talking chair for company. Funny and moving; it touches on the 2011 earthquake.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Suzume"
+       "url": "https://en.wikipedia.org/wiki/Suzume",
+       "icon": "🚪"
       },
       {
        "id": "kiki-s-delivery-service",
@@ -800,7 +857,8 @@
         "A 13-year-old witch leaves home and starts a flying delivery service. Gentle and cheerful; ideal for children.",
         "G."
        ],
-       "url": "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service"
+       "url": "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service",
+       "icon": "🧹"
       },
       {
        "id": "my-neighbor-totoro",
@@ -811,7 +869,8 @@
         "Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy.",
         "G."
        ],
-       "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro"
+       "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+       "icon": "🌳"
       },
       {
        "id": "spirited-away",
@@ -822,7 +881,8 @@
         "A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud.",
         "PG. Some frightening images for small children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Spirited_Away"
+       "url": "https://en.wikipedia.org/wiki/Spirited_Away",
+       "icon": "♨️"
       },
       {
        "id": "howl-s-moving-castle",
@@ -833,7 +893,8 @@
         "A shy girl turned into an old woman moves into a wizard's walking castle.",
         "PG. War scenes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)"
+       "url": "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)",
+       "icon": "🏰"
       },
       {
        "id": "the-boy-and-the-heron",
@@ -844,7 +905,8 @@
         "A grieving boy follows a talking heron into another world. Won the Oscar for best animated film. Stranger and darker than Totoro.",
         "PG-13. Some frightening images."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+       "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+       "icon": "🪶"
       },
       {
        "id": "summer-wars",
@@ -855,7 +917,8 @@
         "A maths-loving schoolboy and a huge country family fight an artificial intelligence that has taken over the online world. Family comedy plus computers.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Summer_Wars"
+       "url": "https://en.wikipedia.org/wiki/Summer_Wars",
+       "icon": "🌻"
       },
       {
        "id": "the-first-slam-dunk",
@@ -866,7 +929,8 @@
         "One high-school basketball game, told with the life story of the team's small point guard. Also fits Sports.",
         "PG-13."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_First_Slam_Dunk"
+       "url": "https://en.wikipedia.org/wiki/The_First_Slam_Dunk",
+       "icon": "🏀"
       },
       {
        "id": "demon-slayer-mugen-train",
@@ -877,7 +941,8 @@
         "Young demon hunters fight a demon aboard a train. One of the biggest box-office hits in Japan's history; it follows the TV series, so it helps to know the story.",
         "R. ⚠️ Bloody sword fights. Teenagers love it; not for the youngest."
        ],
-       "url": "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train"
+       "url": "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
+       "icon": "🚂"
       },
       {
        "id": "shall-we-dance",
@@ -888,7 +953,8 @@
         "A tired office worker secretly takes ballroom dancing lessons. Warm and very funny. (The Japanese original, not the 2004 American remake.)",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(1996_film)"
+       "url": "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(1996_film)",
+       "icon": "💃"
       },
       {
        "id": "swing-girls",
@@ -899,7 +965,8 @@
         "Schoolgirls who are skipping summer lessons end up forming a jazz big band. Pure fun.",
         "Not rated in the US. Mild."
        ],
-       "url": "https://en.wikipedia.org/wiki/Swing_Girls"
+       "url": "https://en.wikipedia.org/wiki/Swing_Girls",
+       "icon": "🎷"
       },
       {
        "id": "tampopo",
@@ -910,7 +977,8 @@
         "A truck driver helps a widow make the perfect bowl of ramen, like a cowboy film about noodles.",
         "Not rated. ⚠️ A few adult scenes about food and sex; watch it before showing children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Tampopo"
+       "url": "https://en.wikipedia.org/wiki/Tampopo",
+       "icon": "🍜"
       },
       {
        "id": "godzilla-minus-one",
@@ -921,7 +989,8 @@
         "Just after the war, a failed pilot faces Godzilla as it destroys Tokyo. Won the Oscar for visual effects.",
         "PG-13. Destruction and war themes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Godzilla_Minus_One"
+       "url": "https://en.wikipedia.org/wiki/Godzilla_Minus_One",
+       "icon": "🦖"
       },
       {
        "id": "seven-samurai",
@@ -932,7 +1001,8 @@
         "Poor farmers hire seven masterless samurai to defend their village. The film many later action films copied. Three and a half hours, black and white.",
         "Not rated. Battle violence."
        ],
-       "url": "https://en.wikipedia.org/wiki/Seven_Samurai"
+       "url": "https://en.wikipedia.org/wiki/Seven_Samurai",
+       "icon": "⚔️"
       },
       {
        "id": "perfect-days",
@@ -943,7 +1013,8 @@
         "A man who cleans Tokyo's public toilets lives a small, orderly, contented life. Quiet delight, not laughs.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Perfect_Days"
+       "url": "https://en.wikipedia.org/wiki/Perfect_Days",
+       "icon": "🌤️"
       }
      ]
     }
@@ -979,7 +1050,8 @@
        ],
        "url": "https://en.wikipedia.org/wiki/Your_Name",
        "done": true,
-       "note": "My favorite. (told to Claude, 12 Dec 2026)"
+       "note": "My favorite. (told to Claude, 12 Dec 2026)",
+       "icon": "☄️"
       },
       {
        "id": "moneyball",
@@ -992,7 +1064,8 @@
        ],
        "url": "https://en.wikipedia.org/wiki/Moneyball_(film)",
        "done": true,
-       "note": "My favorite so far. (told to Claude, 12 Dec 2026)"
+       "note": "My favorite so far. (told to Claude, 12 Dec 2026)",
+       "icon": "📊"
       }
      ],
      "find_links": true

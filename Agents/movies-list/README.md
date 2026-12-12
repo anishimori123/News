@@ -20,6 +20,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | How to mark a film as seen | Tick its box and type a comment. This is saved in your browser on that device only |
 | How to keep ticks for good | Press 'Copy my ticks and notes' and paste the text to Claude. It then saves them on the site, so they show on every device |
 | Where to watch | Each film has search links: 'Where is it streaming?' (JustWatch, a free site that shows which service has a film today, including HBO Max and Netflix), Netflix and YouTube. They are searches, not promises: films move between services every month. 💲 On YouTube most films cost money to rent or buy; YouTube Premium only removes adverts and does not include films |
+| What a film looks like | Each film has a small symbol chosen by Claude, a '▶ Trailer' link (the quickest way to get the feeling of a film) and a '🖼 Pictures' link. The posters themselves are not on this page: they belong to the film studios |
 
 ## 👨‍👩‍👧 1. Fun with Kids
 Live-action films to laugh at together (cartoons have their own chapter). The first rows are picked to work when the children are different ages, from about 8 up to the teens. ⚠️ marks the ones to think about before showing small children.

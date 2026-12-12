@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.66** | 2026-12-12 |  | Movies list: a small symbol for every film, plus "▶ Trailer" and "🖼 Pictures" links to see what each film looks like. | 26 | 158,232 | about 10 minutes (no helpers) |
 | **v0.4.65** | 2026-12-12 |  | Movies list: new chapter "Japanese films and anime" (16 films), and Your Name added to My favorites (69 films in all). | 26 | 158,185 | about 10 minutes (no helpers) |
 | **v0.4.64** | 2026-12-12 |  | Movies list: seven more family films that work for mixed ages, from about 8 to the teens (54 films in all). | 26 | 157,467 | about 10 minutes (no helpers) |
 | **v0.4.63** | 2026-12-12 |  | Movies list: tick boxes and comment boxes, an actor filter, links to find where each film is streaming, new Cartoons and History chapters, and 47 films: 46 suggestions chosen for laughs and learning (seven with Eddie Murphy) plus F1, which the owner added. | 26 | 157,139 | about 35 minutes (no helpers) |
@@ -103,6 +104,21 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.66 — 2026-12-12
+**Summary:** Movies list: a small symbol for every film, plus "▶ Trailer" and "🖼 Pictures" links to see what each film looks like.  
+**Pages on site:** 26  
+**Words on site:** 158232  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Each of the 69 films has a symbol (an emoji chosen for it, for example 🦊 for Fantastic Mr. Fox) above its title.
+- The "Find it" column has two more search links: the film's trailer on YouTube and pictures of the film.
+- No posters or film stills were copied onto the site: they belong to the studios.
+- `tools/build.py`: a checklist item can carry `"icon"`.
+
+**Why**
+- The owner asked for a small picture for each film, to get a feeling for it.
 
 ## v0.4.65 — 2026-12-12
 **Summary:** Movies list: new chapter "Japanese films and anime" (16 films), and Your Name added to My favorites (69 films in all).  
