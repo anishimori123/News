@@ -5,12 +5,12 @@
  "home_section": "Reading/Movies list",
  "order": 12,
  "updated": "2026-12-12",
- "status": "Started 12 Dec 2026. 85 films in nine categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1, Terminator 2 and Above the Rim. Age guides checked for 81 films.",
+ "status": "Started 12 Dec 2026. 87 films in nine categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1, Terminator 2 and Above the Rim. Age guides checked for 82 films.",
  "summary": "The owner's film list in nine categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Black cinema, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment, a checked age guide and links to find where it is streaming; each column can be filtered.",
  "quick_facts": [
   [
    "Films listed",
-   "85. Seen so far: Your Name, Moneyball, F1, Terminator 2 and Above the Rim. Nine are Eddie Murphy films"
+   "87. Seen so far: Your Name, Moneyball, F1, Terminator 2 and Above the Rim. Nine are Eddie Murphy films"
   ],
   [
    "Who chose them",
@@ -18,7 +18,7 @@
   ],
   [
    "Age guide",
-   "81 of 85 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older"
+   "82 of 87 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older"
   ],
   [
    "Categories",
@@ -892,6 +892,29 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/friday"
       },
       {
+       "id": "friday-after-next",
+       "cells": [
+        "Friday After Next",
+        "2002",
+        "Ice Cube, Mike Epps, John Witherspoon",
+        "The third Friday film, set at Christmas: a thief dressed as Santa steals the cousins' rent money, so they take jobs as shopping-centre security guards. Critics disliked it; fans of the series watch it every December.",
+        "⚠️ R · age 16+ (Common Sense Media). Constant strong language, marijuana, sexual humour, jokes at the expense of gay people."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Friday_After_Next",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/friday-after-next"
+      },
+      {
+       "id": "high-school-high",
+       "cells": [
+        "High School High",
+        "1996",
+        "Jon Lovitz, Tia Carrere, Mekhi Phifer",
+        "A spoof of 'inspiring teacher' films: a hopeless private-school teacher takes a job at a rough inner-city school. The lead is the white comedian Jon Lovitz, so it sits loosely in this chapter; it is remembered mostly for its hip-hop and R&B soundtrack, which went Gold. Reviews were poor, audiences were kinder.",
+        "PG-13 as I recall it; crude humour, drug and gang jokes. (Rating not checked.)"
+       ],
+       "url": "https://en.wikipedia.org/wiki/High_School_High"
+      },
+      {
        "id": "do-the-right-thing",
        "cells": [
         "Do the Right Thing",
@@ -1326,7 +1349,7 @@
        "https://www.commonsensemedia.org/movie-reviews/elf"
       ],
       [
-       "⚠️ marks 27 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.",
+       "⚠️ marks 28 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.",
        null
       ],
       [
@@ -1349,6 +1372,13 @@
         "Boyz n the Hood",
         "R",
         "17+"
+       ]
+      },
+      {
+       "cells": [
+        "Friday After Next",
+        "R",
+        "16+"
        ]
       },
       {
@@ -1556,7 +1586,7 @@
        "https://www.commonsensemedia.org/movie-reviews/beverly-hills-cop"
       ],
       [
-       "The Black cinema chapter is the most adult on the page: six of its fifteen films are rated R, and three more are suggested for 13 and older. Sister Act, Remember the Titans, Akeelah and the Bee and Soul are the family choices there.",
+       "The Black cinema chapter is the most adult on the page: seven of its seventeen films are rated R, and three more are suggested for 13 and older. Sister Act, Remember the Titans, Akeelah and the Bee and Soul are the family choices there.",
        "https://www.commonsensemedia.org/movie-reviews/boyz-n-the-hood"
       ],
       [
@@ -1574,7 +1604,7 @@
      ]
     }
    ],
-   "intro": "Checked on 12 Dec 2026: 81 of the 85 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film."
+   "intro": "Checked on 12 Dec 2026: 82 of the 87 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film."
   },
   {
    "emoji": "🔗",
@@ -1594,7 +1624,7 @@
   }
  ],
  "unverified": [
-  "Age guides were not checked for five titles, because Common Sense Media's page could not be found: Shall We Dance? (1996), Swing Girls, Tampopo, the series The Civil War, and (checked from a search preview only) Dr. Dolittle.",
+  "Age guides were not checked for six titles, because Common Sense Media's page could not be found: Shall We Dance? (1996), Swing Girls, Tampopo, High School High, the series The Civil War, and (checked from a search preview only) Dr. Dolittle.",
   "The official US ratings shown are the ones printed on Common Sense Media's pages, not taken from the rating board's own site.",
   "The Wikipedia links for films other than Eddie Murphy's were not opened one by one. Eddie Murphy's titles, years and roles were checked against his filmography page.",
   "Where each film is streaming today (HBO Max, Netflix, YouTube TV) was not checked for any film. The links on each row are searches that show the answer when clicked.",
