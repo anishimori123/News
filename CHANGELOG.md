@@ -7,7 +7,8 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
-| **v0.4.63** | 2026-12-12 |  | Movies list: tick boxes and comment boxes, an actor filter, links to find where each film is streaming, new Cartoons and History chapters, and 48 films: 46 suggestions chosen for laughs and learning (seven with Eddie Murphy) plus two the owner has seen. | 26 | 157,139 | about 35 minutes (no helpers) |
+| **v0.4.64** | 2026-12-12 |  | Movies list: seven more family films that work for mixed ages, from about 8 to the teens (54 films in all). | 26 | 157,467 | about 10 minutes (no helpers) |
+| **v0.4.63** | 2026-12-12 |  | Movies list: tick boxes and comment boxes, an actor filter, links to find where each film is streaming, new Cartoons and History chapters, and 47 films: 46 suggestions chosen for laughs and learning (seven with Eddie Murphy) plus F1, which the owner added. | 26 | 157,139 | about 35 minutes (no helpers) |
 | **v0.4.62** | 2026-12-12 | 🆕 **🎬 Movies list** | New page "Movies list" under Reading/Movies list, with five categories ready for films. | 27 | 155,036 | about 10 minutes (no helpers) |
 | **v0.4.61** | 2026-12-12 |  | The reading list now has its own home-page section, "Reading/Movies list", below Music/Producer. | 25 | 154,265 | about 10 minutes (no helpers) |
 | **v0.4.60** | 2026-12-12 |  | Section names shortened to "Programming/Games" and "Music/Producer", and katakana names removed from the four pages in those sections. | 25 | 154,266 | about 10 minutes (no helpers) |
@@ -102,8 +103,22 @@
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
 
+## v0.4.64 — 2026-12-12
+**Summary:** Movies list: seven more family films that work for mixed ages, from about 8 to the teens (54 films in all).  
+**Pages on site:** 26  
+**Words on site:** 157467  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Fun with Kids: Elf, Night at the Museum, Enola Holmes and Wonka added at the top.
+- Cartoons: The Mitchells vs. the Machines, Inside Out and Inside Out 2 added.
+- Corrected the count in the v0.4.63 entry (47 films, not 48).
+
+**Why**
+- The owner asked which films suit children of different ages watching together.
+
 ## v0.4.63 — 2026-12-12
-**Summary:** Movies list: tick boxes and comment boxes, an actor filter, links to find where each film is streaming, new Cartoons and History chapters, and 48 films: 46 suggestions chosen for laughs and learning (seven with Eddie Murphy) plus two the owner has seen.  
+**Summary:** Movies list: tick boxes and comment boxes, an actor filter, links to find where each film is streaming, new Cartoons and History chapters, and 47 films: 46 suggestions chosen for laughs and learning (seven with Eddie Murphy) plus F1, which the owner added.  
 **Pages on site:** 26  
 **Words on site:** 157139  
 **Time spent:** about 35 minutes (no helpers)

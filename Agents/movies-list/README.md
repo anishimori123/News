@@ -3,7 +3,7 @@
 > The owner's film list in seven categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.
 
 **Last updated:** 2026-12-12  
-**📌 Status:** Started 12 Dec 2026. 47 films in seven categories, most of them Claude's suggestions. Seen so far: F1 ('was good') and Moneyball (the owner's favorite so far). Tick a film when you have seen it and leave a comment.
+**📌 Status:** Started 12 Dec 2026. 54 films in seven categories, most of them Claude's suggestions. Seen so far: F1 ('was good') and Moneyball (the owner's favorite so far). Tick a film when you have seen it and leave a comment.
 
 🖨️ **Colour web page:** `docs/agents/movies-list.html`
 
@@ -12,7 +12,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 ## Quick facts
 | Item | Detail |
 |---|---|
-| Films listed | 47: 45 suggested by Claude on 12 Dec 2026, plus F1 and Moneyball, which the owner has seen. Seven are Eddie Murphy films |
+| Films listed | 54: Claude's suggestions from 12 Dec 2026, plus F1, which the owner added. Seen so far: F1 and Moneyball. Seven are Eddie Murphy films |
 | Who chose them | Claude, as suggestions. They are opinions, not facts. Say 'remove' or 'move' and it is done |
 | Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · My favorites |
 | How to add a film | Tell Claude the title and the category. It checks the title and year before adding |
@@ -22,8 +22,12 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Where to watch | Each film has search links: 'Where is it streaming?' (JustWatch, a free site that shows which service has a film today, including HBO Max and Netflix), Netflix and YouTube. They are searches, not promises: films move between services every month. 💲 On YouTube most films cost money to rent or buy; YouTube Premium only removes adverts and does not include films |
 
 ## 👨‍👩‍👧 1. Fun with Kids
-Live-action films to laugh at together (cartoons have their own chapter). ⚠️ marks the ones to think about before showing small children.
+Live-action films to laugh at together (cartoons have their own chapter). The first rows are picked to work when the children are different ages, from about 8 up to the teens. ⚠️ marks the ones to think about before showing small children.
 
+- [ ] Elf · 2003 · Will Ferrell, James Caan, Zooey Deschanel · A man raised by Santa's elves goes to New York to find his real father. Silly enough for a young child, funny enough for a teenager and the parents. A December film. · PG. Mild rude humour.
+- [ ] Night at the Museum · 2006 · Ben Stiller, Robin Williams, Owen Wilson · A night guard finds that everything in the museum comes alive after dark. A little history slips in. · PG.
+- [ ] Enola Holmes · 2020 · Millie Bobby Brown, Henry Cavill, Helena Bonham Carter · Sherlock Holmes's clever teenage sister runs away to solve her own mystery and talks straight to the camera. Made by Netflix. · PG-13. Some fighting. Best from about 10; a good pick for girls who want a heroine.
+- [ ] Wonka · 2023 · Timothée Chalamet, Olivia Colman, Hugh Grant · How the young Willy Wonka opened his first chocolate shop. A cheerful musical. · PG.
 - [ ] Daddy Day Care · 2003 · Eddie Murphy, Jeff Garlin, Steve Zahn · Two fathers lose their jobs and open a day-care centre at home. Chaos with small children. · PG. Toilet humour.
 - [ ] Dr. Dolittle · 1998 · Eddie Murphy, with animal voices by Chris Rock and Norm Macdonald · A doctor finds he can hear animals talk, and they all want his help. · PG-13. ⚠️ Ruder than it looks: a lot of crude animal jokes. Better for about 10 and up.
 - [ ] Paddington 2 · 2017 · Hugh Grant, Sally Hawkins, Ben Whishaw (voice of Paddington) · A polite bear in London is sent to prison by mistake and makes everyone there kinder. Pure delight. · PG.
@@ -78,6 +82,9 @@ Sports films chosen for laughs and warmth, not for accuracy.
 Animated films, starting with the one the owner named: Fantastic Mr. Fox. Good for the whole family unless the age guide says otherwise.
 
 - [ ] Fantastic Mr. Fox · 2009 · Voices: George Clooney, Meryl Streep, Jason Schwartzman, Bill Murray · A clever fox cannot stop stealing from three nasty farmers, and his whole family pays for it. Made with puppets, frame by frame; dry, quick humour that adults enjoy as much as children. · PG. Mild peril; the animals say 'cuss' in place of swear words.
+- [ ] The Mitchells vs. the Machines · 2021 · Voices: Abbi Jacobson, Danny McBride, Maya Rudolph · A family that cannot stop arguing is the only one left to stop a robot uprising started by a phone company. Very funny about parents, teenagers and screens. Made for Netflix. · PG.
+- [ ] Inside Out · 2015 · Voices: Amy Poehler, Phyllis Smith, Bill Hader · The feelings inside an 11-year-old girl's head (Joy, Sadness, Anger, Fear, Disgust) try to steer her through a house move. · PG. Sad in places, in a good way.
+- [ ] Inside Out 2 · 2024 · Voices: Amy Poehler, Maya Hawke, Kensington Tallman · The same girl turns 13 and a new feeling, Anxiety, takes over. Speaks directly to children entering their teens. · PG.
 - [ ] Shrek · 2001 · Eddie Murphy (voice of Donkey), Mike Myers, Cameron Diaz · A grumpy green ogre and a donkey who never stops talking rescue a princess. The donkey steals the film. · PG. A few rude jokes that go over small children's heads.
 - [ ] Shrek 2 · 2004 · Eddie Murphy (voice), Mike Myers, Cameron Diaz, Antonio Banderas · Shrek meets his wife's royal parents. Many people find it funnier than the first. · PG.
 - [ ] Mulan · 1998 · Eddie Murphy (voice of Mushu the dragon), Ming-Na Wen · A girl in old China takes her father's place in the army, helped by a tiny, loud dragon. · G. A battle scene may scare very young children.

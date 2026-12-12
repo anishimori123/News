@@ -5,12 +5,12 @@
  "home_section": "Reading/Movies list",
  "order": 12,
  "updated": "2026-12-12",
- "status": "Started 12 Dec 2026. 47 films in seven categories, most of them Claude's suggestions. Seen so far: F1 ('was good') and Moneyball (the owner's favorite so far). Tick a film when you have seen it and leave a comment.",
+ "status": "Started 12 Dec 2026. 54 films in seven categories, most of them Claude's suggestions. Seen so far: F1 ('was good') and Moneyball (the owner's favorite so far). Tick a film when you have seen it and leave a comment.",
  "summary": "The owner's film list in seven categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.",
  "quick_facts": [
   [
    "Films listed",
-   "47: 45 suggested by Claude on 12 Dec 2026, plus F1 and Moneyball, which the owner has seen. Seven are Eddie Murphy films"
+   "54: Claude's suggestions from 12 Dec 2026, plus F1, which the owner added. Seen so far: F1 and Moneyball. Seven are Eddie Murphy films"
   ],
   [
    "Who chose them",
@@ -45,7 +45,7 @@
   {
    "emoji": "👨‍👩‍👧",
    "title": "Fun with Kids",
-   "intro": "Live-action films to laugh at together (cartoons have their own chapter). ⚠️ marks the ones to think about before showing small children.",
+   "intro": "Live-action films to laugh at together (cartoons have their own chapter). The first rows are picked to work when the children are different ages, from about 8 up to the teens. ⚠️ marks the ones to think about before showing small children.",
    "parts": [
     {
      "kind": "checklist",
@@ -61,6 +61,50 @@
      ],
      "empty": "No films yet. Tell Claude a title to add it here.",
      "items": [
+      {
+       "id": "elf",
+       "cells": [
+        "Elf",
+        "2003",
+        "Will Ferrell, James Caan, Zooey Deschanel",
+        "A man raised by Santa's elves goes to New York to find his real father. Silly enough for a young child, funny enough for a teenager and the parents. A December film.",
+        "PG. Mild rude humour."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Elf_(film)"
+      },
+      {
+       "id": "night-at-the-museum",
+       "cells": [
+        "Night at the Museum",
+        "2006",
+        "Ben Stiller, Robin Williams, Owen Wilson",
+        "A night guard finds that everything in the museum comes alive after dark. A little history slips in.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Night_at_the_Museum"
+      },
+      {
+       "id": "enola-holmes",
+       "cells": [
+        "Enola Holmes",
+        "2020",
+        "Millie Bobby Brown, Henry Cavill, Helena Bonham Carter",
+        "Sherlock Holmes's clever teenage sister runs away to solve her own mystery and talks straight to the camera. Made by Netflix.",
+        "PG-13. Some fighting. Best from about 10; a good pick for girls who want a heroine."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Enola_Holmes_(film)"
+      },
+      {
+       "id": "wonka",
+       "cells": [
+        "Wonka",
+        "2023",
+        "Timothée Chalamet, Olivia Colman, Hugh Grant",
+        "How the young Willy Wonka opened his first chocolate shop. A cheerful musical.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Wonka_(film)"
+      },
       {
        "id": "daddy-day-care",
        "cells": [
@@ -556,6 +600,39 @@
         "PG. Mild peril; the animals say 'cuss' in place of swear words."
        ],
        "url": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)"
+      },
+      {
+       "id": "the-mitchells-vs-the-machines",
+       "cells": [
+        "The Mitchells vs. the Machines",
+        "2021",
+        "Voices: Abbi Jacobson, Danny McBride, Maya Rudolph",
+        "A family that cannot stop arguing is the only one left to stop a robot uprising started by a phone company. Very funny about parents, teenagers and screens. Made for Netflix.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines"
+      },
+      {
+       "id": "inside-out",
+       "cells": [
+        "Inside Out",
+        "2015",
+        "Voices: Amy Poehler, Phyllis Smith, Bill Hader",
+        "The feelings inside an 11-year-old girl's head (Joy, Sadness, Anger, Fear, Disgust) try to steer her through a house move.",
+        "PG. Sad in places, in a good way."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)"
+      },
+      {
+       "id": "inside-out-2",
+       "cells": [
+        "Inside Out 2",
+        "2024",
+        "Voices: Amy Poehler, Maya Hawke, Kensington Tallman",
+        "The same girl turns 13 and a new feeling, Anxiety, takes over. Speaks directly to children entering their teens.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Inside_Out_2"
       },
       {
        "id": "shrek",
