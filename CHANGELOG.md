@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.69** | 2026-12-12 |  | Movies list: Japanese titles added under the 17 Japanese films (for example Your Name: Kimi no Na wa · 君の名は。). | 26 | 158,258 | about 5 minutes (no helpers) |
 | **v0.4.68** | 2026-12-12 |  | Movies list: a filter under every column heading (Seen?, Film, Year, Main actors, What it is about, Age guide, My note). | 26 | 158,264 | about 10 minutes (no helpers) |
 | **v0.4.67** | 2026-12-12 |  | Movies list: the coloured "video box" tiles and symbols were removed; each film is a plain title with its source link again. | 26 | 158,228 | about 5 minutes (no helpers) |
 | **v0.4.66** | 2026-12-12 |  | Movies list: a small symbol for every film, plus "▶ Trailer" and "🖼 Pictures" links to see what each film looks like. | 26 | 158,265 | about 10 minutes (no helpers) |
@@ -106,6 +107,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.69 — 2026-12-12
+**Summary:** Movies list: Japanese titles added under the 17 Japanese films (for example Your Name: Kimi no Na wa · 君の名は。).  
+**Pages on site:** 26  
+**Words on site:** 158258  
+**Time spent:** about 5 minutes (no helpers)
+
+**What changed**
+- Each Japanese film shows its English title, then its Japanese title in Latin letters and in Japanese script on a small second line.
+- The search links ("Find it") now use the English title only, which gives better results.
+- `tools/build.py`: a checklist item can carry `"alt"` (the title in its own language).
+
+**Why**
+- The owner asked for the Japanese titles on the Japanese films. This is an exception he asked for to his "no Japanese unless I ask" rule.
 
 ## v0.4.68 — 2026-12-12
 **Summary:** Movies list: a filter under every column heading (Seen?, Film, Year, Main actors, What it is about, Age guide, My note).  

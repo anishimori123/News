@@ -98,9 +98,9 @@ Animated films, starting with the one the owner named: Fantastic Mr. Fox. Good f
 - [ ] Spider-Man: Into the Spider-Verse · 2018 · Voices: Shameik Moore, Jake Johnson, Hailee Steinfeld · A Brooklyn teenager becomes Spider-Man and meets other Spider-People from other worlds. Looks like a moving comic book. · PG. Action; a death in the family.
 
 ## 🎌 7. Japanese films and anime
-Anime first, then live-action films. Titles are given in English, with the Japanese title in Latin letters where it is well known. Your Name (Kimi no Na wa), the owner's favorite, is under My favorites.
+Anime first, then live-action films. Each title is given in English, with the Japanese title under it in Latin letters and in Japanese. Your Name (Kimi no Na wa), the owner's favorite, is under My favorites.
 
-- [ ] Weathering with You (Tenki no Ko) · 2019 · Anime by Makoto Shinkai, the director of Your Name · A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name. · PG-13. A gun appears; teenagers living alone.
+- [ ] Weathering with You · 2019 · Anime by Makoto Shinkai, the director of Your Name · A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name. · PG-13. A gun appears; teenagers living alone.
 - [ ] Suzume · 2022 · Anime by Makoto Shinkai · A girl travels across Japan closing doors that let disasters through, with a talking chair for company. Funny and moving; it touches on the 2011 earthquake. · PG.
 - [ ] Kiki's Delivery Service · 1989 · Anime by Hayao Miyazaki (Studio Ghibli) · A 13-year-old witch leaves home and starts a flying delivery service. Gentle and cheerful; ideal for children. · G.
 - [ ] My Neighbor Totoro · 1988 · Animated film by Hayao Miyazaki (Studio Ghibli) · Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy. · G.
@@ -120,7 +120,7 @@ Anime first, then live-action films. Titles are given in English, with the Japan
 ## ⭐ 8. My favorites
 The owner's own favorites, from any category: Your Name (Kimi no Na wa) and Moneyball so far.
 
-- [x] Your Name (Kimi no Na wa) · 2016 · Anime by Makoto Shinkai · A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made. · PG. Some body-swap humour. — note: My favorite. (told to Claude, 12 Dec 2026)
+- [x] Your Name · 2016 · Anime by Makoto Shinkai · A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made. · PG. Some body-swap humour. — note: My favorite. (told to Claude, 12 Dec 2026)
 - [x] Moneyball · 2011 · Brad Pitt, Jonah Hill · A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling. · PG-13. Some swearing. A sports film and a film about data. — note: My favorite so far. (told to Claude, 12 Dec 2026)
 
 ## ⚠️ 9. Concerns to know about

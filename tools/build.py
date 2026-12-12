@@ -752,6 +752,8 @@ def checklist_html(part):
         cells = [E(c) for c in it["cells"]]
         if it.get("url"):
             cells[0] += " " + link("[source]", it["url"])
+        if it.get("alt"):  # the title in its own language, shown small under the English title
+            cells[0] += f'<br><span class="small">{E(it["alt"])}</span>'
         if it.get("icon"):  # our own "video box" tile: a colour, an emoji, the title and year. Never a poster or a still from the film
             col = VBOX_COLORS[sum(ord(ch) for ch in it["id"]) % len(VBOX_COLORS)]
             year = E(it["cells"][1]) if len(it["cells"]) > 1 else ""

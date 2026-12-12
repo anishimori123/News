@@ -756,7 +756,7 @@
   {
    "emoji": "🎌",
    "title": "Japanese films and anime",
-   "intro": "Anime first, then live-action films. Titles are given in English, with the Japanese title in Latin letters where it is well known. Your Name (Kimi no Na wa), the owner's favorite, is under My favorites.",
+   "intro": "Anime first, then live-action films. Each title is given in English, with the Japanese title under it in Latin letters and in Japanese. Your Name (Kimi no Na wa), the owner's favorite, is under My favorites.",
    "parts": [
     {
      "kind": "checklist",
@@ -776,13 +776,14 @@
       {
        "id": "weathering-with-you-tenki-no-ko",
        "cells": [
-        "Weathering with You (Tenki no Ko)",
+        "Weathering with You",
         "2019",
         "Anime by Makoto Shinkai, the director of Your Name",
         "A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name.",
         "PG-13. A gun appears; teenagers living alone."
        ],
-       "url": "https://en.wikipedia.org/wiki/Weathering_with_You"
+       "url": "https://en.wikipedia.org/wiki/Weathering_with_You",
+       "alt": "Tenki no Ko · 天気の子"
       },
       {
        "id": "suzume",
@@ -793,7 +794,8 @@
         "A girl travels across Japan closing doors that let disasters through, with a talking chair for company. Funny and moving; it touches on the 2011 earthquake.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Suzume"
+       "url": "https://en.wikipedia.org/wiki/Suzume",
+       "alt": "Suzume no Tojimari · すずめの戸締まり"
       },
       {
        "id": "kiki-s-delivery-service",
@@ -804,7 +806,8 @@
         "A 13-year-old witch leaves home and starts a flying delivery service. Gentle and cheerful; ideal for children.",
         "G."
        ],
-       "url": "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service"
+       "url": "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service",
+       "alt": "Majo no Takkyubin · 魔女の宅急便"
       },
       {
        "id": "my-neighbor-totoro",
@@ -815,7 +818,8 @@
         "Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy.",
         "G."
        ],
-       "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro"
+       "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+       "alt": "Tonari no Totoro · となりのトトロ"
       },
       {
        "id": "spirited-away",
@@ -826,7 +830,8 @@
         "A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud.",
         "PG. Some frightening images for small children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Spirited_Away"
+       "url": "https://en.wikipedia.org/wiki/Spirited_Away",
+       "alt": "Sen to Chihiro no Kamikakushi · 千と千尋の神隠し"
       },
       {
        "id": "howl-s-moving-castle",
@@ -837,7 +842,8 @@
         "A shy girl turned into an old woman moves into a wizard's walking castle.",
         "PG. War scenes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)"
+       "url": "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)",
+       "alt": "Hauru no Ugoku Shiro · ハウルの動く城"
       },
       {
        "id": "the-boy-and-the-heron",
@@ -848,7 +854,8 @@
         "A grieving boy follows a talking heron into another world. Won the Oscar for best animated film. Stranger and darker than Totoro.",
         "PG-13. Some frightening images."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+       "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+       "alt": "Kimitachi wa Do Ikiru ka · 君たちはどう生きるか"
       },
       {
        "id": "summer-wars",
@@ -859,7 +866,8 @@
         "A maths-loving schoolboy and a huge country family fight an artificial intelligence that has taken over the online world. Family comedy plus computers.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Summer_Wars"
+       "url": "https://en.wikipedia.org/wiki/Summer_Wars",
+       "alt": "サマーウォーズ"
       },
       {
        "id": "the-first-slam-dunk",
@@ -870,7 +878,8 @@
         "One high-school basketball game, told with the life story of the team's small point guard. Also fits Sports.",
         "PG-13."
        ],
-       "url": "https://en.wikipedia.org/wiki/The_First_Slam_Dunk"
+       "url": "https://en.wikipedia.org/wiki/The_First_Slam_Dunk",
+       "alt": "THE FIRST SLAM DUNK"
       },
       {
        "id": "demon-slayer-mugen-train",
@@ -881,7 +890,8 @@
         "Young demon hunters fight a demon aboard a train. One of the biggest box-office hits in Japan's history; it follows the TV series, so it helps to know the story.",
         "R. ⚠️ Bloody sword fights. Teenagers love it; not for the youngest."
        ],
-       "url": "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train"
+       "url": "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
+       "alt": "Kimetsu no Yaiba: Mugen Ressha-hen · 劇場版「鬼滅の刃」無限列車編"
       },
       {
        "id": "shall-we-dance",
@@ -892,7 +902,8 @@
         "A tired office worker secretly takes ballroom dancing lessons. Warm and very funny. (The Japanese original, not the 2004 American remake.)",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(1996_film)"
+       "url": "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(1996_film)",
+       "alt": "Shall we ダンス?"
       },
       {
        "id": "swing-girls",
@@ -903,7 +914,8 @@
         "Schoolgirls who are skipping summer lessons end up forming a jazz big band. Pure fun.",
         "Not rated in the US. Mild."
        ],
-       "url": "https://en.wikipedia.org/wiki/Swing_Girls"
+       "url": "https://en.wikipedia.org/wiki/Swing_Girls",
+       "alt": "スウィングガールズ"
       },
       {
        "id": "tampopo",
@@ -914,7 +926,8 @@
         "A truck driver helps a widow make the perfect bowl of ramen, like a cowboy film about noodles.",
         "Not rated. ⚠️ A few adult scenes about food and sex; watch it before showing children."
        ],
-       "url": "https://en.wikipedia.org/wiki/Tampopo"
+       "url": "https://en.wikipedia.org/wiki/Tampopo",
+       "alt": "タンポポ"
       },
       {
        "id": "godzilla-minus-one",
@@ -925,7 +938,8 @@
         "Just after the war, a failed pilot faces Godzilla as it destroys Tokyo. Won the Oscar for visual effects.",
         "PG-13. Destruction and war themes."
        ],
-       "url": "https://en.wikipedia.org/wiki/Godzilla_Minus_One"
+       "url": "https://en.wikipedia.org/wiki/Godzilla_Minus_One",
+       "alt": "Gojira Mainasu Wan · ゴジラ-1.0"
       },
       {
        "id": "seven-samurai",
@@ -936,7 +950,8 @@
         "Poor farmers hire seven masterless samurai to defend their village. The film many later action films copied. Three and a half hours, black and white.",
         "Not rated. Battle violence."
        ],
-       "url": "https://en.wikipedia.org/wiki/Seven_Samurai"
+       "url": "https://en.wikipedia.org/wiki/Seven_Samurai",
+       "alt": "Shichinin no Samurai · 七人の侍"
       },
       {
        "id": "perfect-days",
@@ -947,7 +962,8 @@
         "A man who cleans Tokyo's public toilets lives a small, orderly, contented life. Quiet delight, not laughs.",
         "PG."
        ],
-       "url": "https://en.wikipedia.org/wiki/Perfect_Days"
+       "url": "https://en.wikipedia.org/wiki/Perfect_Days",
+       "alt": "PERFECT DAYS"
       }
      ]
     }
@@ -975,7 +991,7 @@
       {
        "id": "your-name-kimi-no-na-wa",
        "cells": [
-        "Your Name (Kimi no Na wa)",
+        "Your Name",
         "2016",
         "Anime by Makoto Shinkai",
         "A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made.",
@@ -983,7 +999,8 @@
        ],
        "url": "https://en.wikipedia.org/wiki/Your_Name",
        "done": true,
-       "note": "My favorite. (told to Claude, 12 Dec 2026)"
+       "note": "My favorite. (told to Claude, 12 Dec 2026)",
+       "alt": "Kimi no Na wa · 君の名は。"
       },
       {
        "id": "moneyball",
