@@ -11,6 +11,7 @@ Needs only Python 3. No extra installs.
 """
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -719,6 +720,25 @@ tr.seen td{background:rgba(27,175,122,.10)}
 </script>"""
 
 
+NAME_RE = re.compile(r"(André the Giant|Beyoncé|Madonna|Eminem|Leon(?=,|$)|[A-Z][\w'’.\-]*(?: [A-Z][\w'’.\-]*)+)")
+
+
+def names_html(text):
+    """Turn each name in a cast cell into a link that opens Wikipedia's own search for it.
+    The search jumps straight to the article when one has exactly that title, so no address is guessed."""
+    from urllib.parse import quote_plus
+    out, pos = [], 0
+    for m in NAME_RE.finditer(text):
+        name = m.group(1)
+        if name.endswith(".") and not name.endswith(("Jr.", "Sr.")):
+            name = name[:-1]
+        out.append(E(text[pos:m.start()]))
+        out.append(f'<a href="https://en.wikipedia.org/wiki/Special:Search?go=Go&amp;search={quote_plus(name)}" target="_blank" rel="noopener">{E(name)}</a>')
+        pos = m.start() + len(name)
+    out.append(E(text[pos:]))
+    return "".join(out)
+
+
 def find_links(title, year):
     """Search links for a film: they open a search for the title, so they stay right when films move between services."""
     from urllib.parse import quote_plus
@@ -750,6 +770,9 @@ def checklist_html(part):
     rows = []
     for it in part["items"]:
         cells = [E(c) for c in it["cells"]]
+        nc = part.get("link_names_col")  # index of the cast column, if names there should link to Wikipedia
+        if nc is not None and nc < len(cells):
+            cells[nc] = names_html(it["cells"][nc])
         if it.get("url"):
             cells[0] += " " + link("[source]", it["url"])
         if it.get("age_url"):  # where the age guide in the last column was checked

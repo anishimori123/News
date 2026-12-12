@@ -3,7 +3,7 @@
 > The owner's film list in nine categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Black cinema, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment, a checked age guide and links to find where it is streaming; each column can be filtered.
 
 **Last updated:** 2026-12-12  
-**📌 Status:** Started 12 Dec 2026. 87 films in nine categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1, Terminator 2 and Above the Rim. Age guides checked for 82 films.
+**📌 Status:** Started 12 Dec 2026. 109 films in nine categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1, Terminator 2 and Above the Rim. Age guides checked for 100 films.
 
 🖨️ **Colour web page:** `docs/agents/movies-list.html`
 
@@ -12,12 +12,13 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 ## Quick facts
 | Item | Detail |
 |---|---|
-| Films listed | 87. Seen so far: Your Name, Moneyball, F1, Terminator 2 and Above the Rim. Nine are Eddie Murphy films |
+| Films listed | 109. Seen so far: Your Name, Moneyball, F1, Terminator 2 and Above the Rim. Nine are Eddie Murphy films |
 | Who chose them | Most are suggestions, not the owner's own picks (his are Your Name, Moneyball, F1, Terminator 2, Fantastic Mr. Fox, Above the Rim, Bad Boys and Boyz n the Hood). They are opinions, not facts, and any of them can be removed or moved |
-| Age guide | 82 of 87 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older |
+| Age guide | 100 of 109 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older |
 | Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · Black cinema · Japanese films and anime · My favorites |
 | How to add a film | Ask in the chat with the title and the category. The title and year are checked before it is added |
 | How to filter | Two ways. The Filter box at the top searches every chapter at once (type an actor's name, a title or any word). Under each column heading there is also a small filter for that column only: Seen or Not seen, Film, Year, Main actors, What it is about, Age guide, and My note. 'Clear filters' shows everything again |
+| Actors | Click any name in the 'Main actors' column to open that person's Wikipedia page in a new tab |
 | How to mark a film as seen | Tick its box and type a comment. This is saved in your browser on that device only |
 | How to keep ticks for good | Press 'Copy my ticks and notes' and paste the text into your chat. They are then saved on the site, so they show on every device |
 | Where to watch | Each film has search links: 'Where is it streaming?' (JustWatch, a free site that shows which service has a film today, including HBO Max and Netflix), Netflix and YouTube. They are searches, not promises: films move between services every month. 💲 On YouTube most films cost money to rent or buy; YouTube Premium only removes adverts and does not include films |
@@ -49,12 +50,41 @@ Adventure with a sense of fun. Check the age guide: one of these is for grown-up
 - [ ] Rush Hour · 1998 · Jackie Chan, Chris Tucker · A Hong Kong detective and a loud Los Angeles policeman are forced to work together. Jackie Chan does his own stunts. · ⚠️ PG-13 · age 13+ (Common Sense Media). Frequent swearing with racial taunts, shoot-outs, a kidnapped child.
 
 ## 🎓 3. Learning
-Films that teach something about science, computers, data or money while still being good stories.
+Films that teach something while still being good stories, in four groups. The science group is chosen for watching with children; the music group is mostly for adults.
 
+#### Science, to watch with the children
+- [ ] October Sky · 1999 · Jake Gyllenhaal, Chris Cooper, Laura Dern · 1957: a coal miner's son sees Sputnik cross the sky and starts building rockets with his friends, against his father's wishes. A true story; the best 'science is exciting' film for a family. · PG · age 10+ (Common Sense Media). Some strong words, a stepfather hits a boy, a character who drinks.
 - [ ] Hidden Figures · 2016 · Taraji P. Henson, Octavia Spencer, Janelle Monáe · The Black women mathematicians who did the sums that put American astronauts in orbit. Warm, with real laughs. · PG · age 10+ (Common Sense Media). Mild language; racial segregation shown plainly.
 - [ ] Apollo 13 · 1995 · Tom Hanks, Kevin Bacon, Ed Harris · A real moon mission goes wrong and engineers on the ground must invent a way home. A lesson in solving problems step by step. · PG · age 11+ (Common Sense Media). Very tense; frequent swearing; smoking.
+- [ ] WALL-E · 2008 · Animated (Pixar); almost no dialogue in the first half · A small robot left to clean up an empty, rubbish-covered Earth follows a visiting robot into space. A way to talk with children about waste and the planet. · G · age 5+ (Common Sense Media). Robot fights and explosions; its picture of overweight future humans has been criticised.
+- [ ] Big Hero 6 · 2014 · Voices: Ryan Potter, Scott Adsit · A boy genius in robotics and an inflatable nurse robot form a team of student inventors. Makes engineering look like the best thing a child could do. · PG · age 7+ (Common Sense Media). The hero's brother dies in a fire early on; grief; a scary villain.
+- [ ] Science Fair · 2018 · Documentary · Nine teenagers from around the world compete at the biggest science fair for school students. Funny, and it shows real young scientists at work. · PG · age 8+ (Common Sense Media). Brief hospital footage of babies affected by a virus; a little mild language.
+- [ ] My Octopus Teacher · 2020 · Documentary: Craig Foster · A diver visits the same wild octopus every day for a year and learns how it hunts, hides and thinks. Made for Netflix; won the Oscar for best documentary. · Not rated · age 8+ (Common Sense Media). Animals hunting each other; the octopus loses an arm.
+- [ ] Spare Parts · 2015 · George Lopez, Carlos PenaVega, Marisa Tomei · Four students from a poor Arizona school build an underwater robot from cheap parts and enter a contest against a famous university. Based on a true story. · PG-13 · age 11+ (Common Sense Media). Some bad language (mostly in Spanish), a fist fight, teenagers smoking.
+- [ ] The Martian · 2015 · Matt Damon, Jessica Chastain · An astronaut left behind on Mars has to grow food and fix machines with what he has. Every problem is solved with science, step by step, and he stays funny. · PG-13 · age 12+ (Common Sense Media). Frequent strong language, a bloody wound, a brief view from behind of a naked man.
+- [ ] Interstellar · 2014 · Matthew McConaughey, Anne Hathaway, Jessica Chastain · With Earth's crops failing, a pilot leaves his children to look for a new home for humanity through a wormhole. Good for teenagers who like space and big ideas; nearly three hours. · PG-13 · age 11+ (Common Sense Media). Tense danger in space, deaths (not bloody), ideas that may be too much for young children.
+- [ ] The Boy Who Harnessed the Wind · 2019 · Maxwell Simba, Chiwetel Ejiofor · A 13-year-old in Malawi builds a windmill from scrap, using a library book, to pump water during a famine. A true story; made for Netflix. · Not rated · age 12+ (Common Sense Media). A beating, a death, hunger and loss.
+
+#### Programming, computers and AI
+- [ ] WarGames · 1983 · Matthew Broderick, Ally Sheedy · A teenager who likes breaking into computers connects to a military machine that thinks it is playing a game, and nearly starts a nuclear war. A good partner to Terminator 2, and far gentler. · PG · age 11+ (Common Sense Media). Frequent swearing for a PG film; tension about nuclear war; smoking.
 - [ ] AlphaGo · 2017 · Documentary: Lee Sedol, Demis Hassabis · A computer program plays the world's best player at the board game Go. The clearest film about what modern AI is. · Not rated · age 10+ (Common Sense Media). Nothing of concern beyond brief smoking.
+- [ ] The Imitation Game · 2014 · Benedict Cumberbatch, Keira Knightley · Alan Turing builds a machine to break the German Enigma code in the Second World War: the beginning of the computer. A drama; parts of it are invented. · ⚠️ PG-13 · age 13+ (Common Sense Media). Wartime bombing, bullying, a man punished by the law for being gay.
+- [ ] Indie Game: The Movie · 2012 · Documentary: the makers of Super Meat Boy, Fez and Braid · Two or three people at a time spend years writing a video game, and wait to see if anyone buys it. The most honest film about what programming a product feels like. · Not rated. Some swearing and a lot of stress on screen. (Rating not checked.)
 - [ ] The Social Network · 2010 · Jesse Eisenberg, Andrew Garfield, Justin Timberlake · How a student's coding project became Facebook, and the fights over who owned it. · ⚠️ PG-13 · age 14+ (Common Sense Media). Sexual content, drinking and drugs, strong language. A drama, not a documentary: some of it is invented.
+- [ ] Tetris · 2023 · Taron Egerton, Nikita Efremov · How a Dutch-American game salesman went to Moscow in the 1980s to win the rights to Tetris from the Soviet state. More spy story than programming, but fun. Made for Apple TV+. · ⚠️ R · age 14+ (Common Sense Media). Strong language, some violence and threats, drinking and smoking.
+- [ ] BlackBerry · 2023 · Jay Baruchel, Glenn Howerton · Engineers in Canada invent the first smartphone, sell millions, and are flattened by the iPhone. A very funny lesson in how a tech company dies. · ⚠️ R · age 15+ (Common Sense Media). Swearing in almost every scene; shouting; greed.
+- [ ] Pirates of Silicon Valley · 1999 · Noah Wyle (Steve Jobs), Anthony Michael Hall (Bill Gates) · A television film about how Apple and Microsoft started, and who copied what from whom. · Made for television. Some swearing and drug use, as I recall it. (Rating not checked.)
+
+#### Making music
+- [ ] 20 Feet from Stardom · 2013 · Documentary: Darlene Love, Merry Clayton, Lisa Fischer · The backup singers behind famous records, whose voices everyone knows and whose names nobody does. The closest film to the story of a hook singer like Nate Dogg. Won the Oscar for best documentary. · PG-13 · age 11+ (Common Sense Media). Mild drug references; talk about sexism in the music business.
+- [ ] Sound City · 2013 · Documentary by Dave Grohl, with Tom Petty, Stevie Nicks and Paul McCartney · The story of one scruffy Los Angeles recording studio and its mixing desk, and of what was lost when computers replaced tape. Shows how a record is actually recorded. · Not rated. Some swearing. (Rating not checked.)
+- [ ] The Defiant Ones · 2017 · Documentary series (4 parts): Dr. Dre and Jimmy Iovine · How a producer from Compton and a studio engineer from Brooklyn built Death Row's distributor, Interscope, and then Beats headphones. Made for HBO. It covers the same years as this site's Nate Dogg and Death Row Records pages. · Made for television, for adults. Strong language, violence and drug use are discussed. (Rating not checked.)
+- [ ] Straight Outta Compton · 2015 · O'Shea Jackson Jr., Corey Hawkins, Jason Mitchell · The rise and break-up of the rap group N.W.A, with Dr. Dre at the mixing desk and Suge Knight arriving at the end. A drama made with the group's own members, so it is kind to them. · ⚠️ R · age 17+ (Common Sense Media). Strong language throughout, nudity and sex, brutal fights, drugs.
+- [ ] 8 Mile · 2002 · Eminem, Brittany Murphy, Mekhi Phifer · A factory worker in Detroit tries to get on stage and win rap battles. Loosely based on Eminem's own start; shows writing lyrics line by line. · ⚠️ R · age 17+ (Common Sense Media). Constant strong language, graphic sex, domestic violence, drugs.
+- [ ] Whiplash · 2014 · Miles Teller, J. K. Simmons · A young jazz drummer and a teacher who believes cruelty makes greatness. About practice and obsession more than about music. · ⚠️ R · age 15+ (Common Sense Media). Relentless swearing and slurs, a teacher who hits and humiliates a student, bloody hands.
+- [ ] Sing Street · 2016 · Ferdia Walsh-Peelo, Lucy Boynton · Dublin, 1985: a schoolboy starts a band to impress a girl, and they write a new song every week in the style of whoever they heard last. Joyful; the one music film here for a teenager. · ⚠️ PG-13 · age 13+ (Common Sense Media). Swearing including a slur, teenagers smoking, bullying, parents separating.
+
+#### Money
 - [ ] The Big Short · 2015 · Christian Bale, Steve Carell, Ryan Gosling · A few traders see the 2008 housing crash coming. It stops to explain financial words with jokes. · ⚠️ R · age 16+ (Common Sense Media). Constant strong language, strip-club scenes with nudity, heavy drinking. A film, not advice on trading.
 
 ## 🗽 4. History
@@ -147,45 +177,52 @@ The owner's own favorites, from any category: Your Name (Kimi no Na wa) and Mone
 - [x] Moneyball · 2011 · Brad Pitt, Jonah Hill · A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling. · PG-13 · age 12+ (Common Sense Media). A few strong words; a man who throws things when he is angry. — note: My favorite so far.
 
 ## ⚠️ 10. Concerns to know about
-Checked on 12 Dec 2026: 82 of the 87 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film.
+Checked on 12 Dec 2026: 100 of the 109 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film.
 
 #### How to read the age guide
 - The first part (G, PG, PG-13, R) is the official US rating. G is for everyone; PG means some parts may not suit small children; PG-13 means some parts may not suit under-13s; R means under-17s need an adult.
 - 'age 8+' is Common Sense Media's own suggestion. It is an opinion, and often stricter than the official rating. Click '[parents' guide]' on a row to read its reasons. ([source](https://www.commonsensemedia.org/movie-reviews/elf))
-- ⚠️ marks 28 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.
-- If the youngest viewer is about 8, the films marked age 8+ or lower are the safe ones. There are 24: Elf, Night at the Museum, Wonka, Daddy Day Care, Paddington 2, Cool Runnings, Fantastic Mr. Fox, The Mitchells vs. the Machines, Inside Out, Inside Out 2, Shrek, Shrek 2, Mulan, Zootopia, Toy Story, The Incredibles, Kung Fu Panda, The Lego Movie, Wallace & Gromit: The Curse of the Were-Rabbit, Akeelah and the Bee, Soul, Kiki's Delivery Service, My Neighbor Totoro, Howl's Moving Castle.
+- ⚠️ marks 35 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.
+- If the youngest viewer is about 8, the films marked age 8+ or lower are the safe ones. There are 28: Elf, Night at the Museum, Wonka, Daddy Day Care, Paddington 2, WALL-E, Big Hero 6, Science Fair, My Octopus Teacher, Cool Runnings, Fantastic Mr. Fox, The Mitchells vs. the Machines, Inside Out, Inside Out 2, Shrek, Shrek 2, Mulan, Zootopia, Toy Story, The Incredibles, Kung Fu Panda, The Lego Movie, Wallace & Gromit: The Curse of the Were-Rabbit, Akeelah and the Bee, Soul, Kiki's Delivery Service, My Neighbor Totoro, Howl's Moving Castle.
 
 #### The ⚠️ films
 | Film | US rating | Suggested age | Source |
 |---|---|---|---|
+| 8 Mile | R | 17+ |  |
 | Boyz n the Hood | R | 17+ |  |
-| Friday After Next | R | 16+ |  |
-| The Big Short | R | 16+ |  |
-| Glory | R | 16+ |  |
+| Straight Outta Compton | R | 17+ |  |
 | Above the Rim | R | 16+ |  |
 | Bad Boys | R | 16+ |  |
-| Friday | R | 16+ |  |
 | Do the Right Thing | R | 16+ |  |
-| Terminator 2: Judgment Day | R | 15+ |  |
+| Friday | R | 16+ |  |
+| Friday After Next | R | 16+ |  |
+| Glory | R | 16+ |  |
+| The Big Short | R | 16+ |  |
 | Beverly Hills Cop | R | 15+ |  |
-| The Golden Child | PG-13 | 15+ |  |
-| Oppenheimer | R | 15+ |  |
+| BlackBerry | R | 15+ |  |
 | Coming to America | R | 15+ |  |
-| The Social Network | PG-13 | 14+ |  |
+| Oppenheimer | R | 15+ |  |
+| Terminator 2: Judgment Day | R | 15+ |  |
+| The Golden Child | PG-13 | 15+ |  |
+| Whiplash | R | 15+ |  |
 | Demon Slayer: Mugen Train | R | 14+ |  |
-| Rush Hour | PG-13 | 13+ |  |
-| Lincoln | PG-13 | 13+ |  |
-| Selma | PG-13 | 13+ |  |
+| Tetris | R | 14+ |  |
+| The Social Network | PG-13 | 14+ |  |
 | All the President's Men | PG | 13+ |  |
-| Forrest Gump | PG-13 | 13+ |  |
-| Mr. Baseball | PG-13 | 13+ |  |
 | Bend It Like Beckham | PG-13 | 13+ |  |
-| The Nutty Professor | PG-13 | 13+ |  |
 | Dreamgirls | PG-13 | 13+ |  |
+| Forrest Gump | PG-13 | 13+ |  |
 | King Richard | PG-13 | 13+ |  |
-| Weathering with You | PG-13 | 13+ |  |
-| Summer Wars | PG | 13+ |  |
+| Lincoln | PG-13 | 13+ |  |
+| Mr. Baseball | PG-13 | 13+ |  |
+| Rush Hour | PG-13 | 13+ |  |
+| Selma | PG-13 | 13+ |  |
 | Seven Samurai | Not rated | 13+ |  |
+| Sing Street | PG-13 | 13+ |  |
+| Summer Wars | PG | 13+ |  |
+| The Imitation Game | PG-13 | 13+ |  |
+| The Nutty Professor | PG-13 | 13+ |  |
+| Weathering with You | PG-13 | 13+ |  |
 
 #### Surprises from the check
 - A low rating does not always mean a mild film. The Golden Child is PG-13 but suggested for 15 and up; All the President's Men and Summer Wars are PG but suggested for 13 and up. ([source](https://www.commonsensemedia.org/movie-reviews/the-golden-child))
@@ -201,7 +238,7 @@ Checked on 12 Dec 2026: 82 of the 87 films were looked up on Common Sense Media,
 - Reading list: the books behind the stories on this site ([source](https://anishimori123.github.io/News/agents/reading-list.html))
 
 ## ❓ Not verified / sources disagree
-- Age guides were not checked for six titles, because Common Sense Media's page could not be found: Shall We Dance? (1996), Swing Girls, Tampopo, High School High, the series The Civil War, and (checked from a search preview only) Dr. Dolittle.
+- Age guides were not checked for these titles, because Common Sense Media's page could not be found: Shall We Dance? (1996), Swing Girls, Tampopo, High School High, Indie Game: The Movie, Pirates of Silicon Valley, Sound City, and the series The Civil War and The Defiant Ones. Dr. Dolittle was checked from a search preview only.
 - The official US ratings shown are the ones printed on Common Sense Media's pages, not taken from the rating board's own site.
 - The Wikipedia links for films other than Eddie Murphy's were not opened one by one. Eddie Murphy's titles, years and roles were checked against his filmography page.
 - Where each film is streaming today (HBO Max, Netflix, YouTube TV) was not checked for any film. The links on each row are searches that show the answer when clicked.

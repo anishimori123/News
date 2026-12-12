@@ -5,12 +5,12 @@
  "home_section": "Reading/Movies list",
  "order": 12,
  "updated": "2026-12-12",
- "status": "Started 12 Dec 2026. 87 films in nine categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1, Terminator 2 and Above the Rim. Age guides checked for 82 films.",
+ "status": "Started 12 Dec 2026. 109 films in nine categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1, Terminator 2 and Above the Rim. Age guides checked for 100 films.",
  "summary": "The owner's film list in nine categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Black cinema, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment, a checked age guide and links to find where it is streaming; each column can be filtered.",
  "quick_facts": [
   [
    "Films listed",
-   "87. Seen so far: Your Name, Moneyball, F1, Terminator 2 and Above the Rim. Nine are Eddie Murphy films"
+   "109. Seen so far: Your Name, Moneyball, F1, Terminator 2 and Above the Rim. Nine are Eddie Murphy films"
   ],
   [
    "Who chose them",
@@ -18,7 +18,7 @@
   ],
   [
    "Age guide",
-   "82 of 87 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older"
+   "100 of 109 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older"
   ],
   [
    "Categories",
@@ -31,6 +31,10 @@
   [
    "How to filter",
    "Two ways. The Filter box at the top searches every chapter at once (type an actor's name, a title or any word). Under each column heading there is also a small filter for that column only: Seen or Not seen, Film, Year, Main actors, What it is about, Age guide, and My note. 'Clear filters' shows everything again"
+  ],
+  [
+   "Actors",
+   "Click any name in the 'Main actors' column to open that person's Wikipedia page in a new tab"
   ],
   [
    "How to mark a film as seen",
@@ -178,7 +182,8 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/school-of-rock"
       }
      ],
-     "find_links": true
+     "find_links": true,
+     "link_names_col": 2
     }
    ]
   },
@@ -300,19 +305,20 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/rush-hour"
       }
      ],
-     "find_links": true
+     "find_links": true,
+     "link_names_col": 2
     }
    ]
   },
   {
    "emoji": "🎓",
    "title": "Learning",
-   "intro": "Films that teach something about science, computers, data or money while still being good stories.",
+   "intro": "Films that teach something while still being good stories, in four groups. The science group is chosen for watching with children; the music group is mostly for adults.",
    "parts": [
     {
      "kind": "checklist",
-     "heading": null,
-     "key": "movies-learning",
+     "heading": "Science, to watch with the children",
+     "key": "movies-learning-science",
      "check_label": "Seen?",
      "columns": [
       "Film",
@@ -322,7 +328,20 @@
       "Age guide and concerns"
      ],
      "empty": "No films yet.",
+     "find_links": true,
      "items": [
+      {
+       "id": "october-sky",
+       "cells": [
+        "October Sky",
+        "1999",
+        "Jake Gyllenhaal, Chris Cooper, Laura Dern",
+        "1957: a coal miner's son sees Sputnik cross the sky and starts building rockets with his friends, against his father's wishes. A true story; the best 'science is exciting' film for a family.",
+        "PG · age 10+ (Common Sense Media). Some strong words, a stepfather hits a boy, a character who drinks."
+       ],
+       "url": "https://en.wikipedia.org/wiki/October_Sky",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/october-sky"
+      },
       {
        "id": "hidden-figures",
        "cells": [
@@ -348,6 +367,132 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/apollo-13"
       },
       {
+       "id": "wall-e",
+       "cells": [
+        "WALL-E",
+        "2008",
+        "Animated (Pixar); almost no dialogue in the first half",
+        "A small robot left to clean up an empty, rubbish-covered Earth follows a visiting robot into space. A way to talk with children about waste and the planet.",
+        "G · age 5+ (Common Sense Media). Robot fights and explosions; its picture of overweight future humans has been criticised."
+       ],
+       "url": "https://en.wikipedia.org/wiki/WALL-E",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/wall-e"
+      },
+      {
+       "id": "big-hero-6",
+       "cells": [
+        "Big Hero 6",
+        "2014",
+        "Voices: Ryan Potter, Scott Adsit",
+        "A boy genius in robotics and an inflatable nurse robot form a team of student inventors. Makes engineering look like the best thing a child could do.",
+        "PG · age 7+ (Common Sense Media). The hero's brother dies in a fire early on; grief; a scary villain."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Big_Hero_6_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/big-hero-6"
+      },
+      {
+       "id": "science-fair",
+       "cells": [
+        "Science Fair",
+        "2018",
+        "Documentary",
+        "Nine teenagers from around the world compete at the biggest science fair for school students. Funny, and it shows real young scientists at work.",
+        "PG · age 8+ (Common Sense Media). Brief hospital footage of babies affected by a virus; a little mild language."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Science_Fair_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/science-fair"
+      },
+      {
+       "id": "my-octopus-teacher",
+       "cells": [
+        "My Octopus Teacher",
+        "2020",
+        "Documentary: Craig Foster",
+        "A diver visits the same wild octopus every day for a year and learns how it hunts, hides and thinks. Made for Netflix; won the Oscar for best documentary.",
+        "Not rated · age 8+ (Common Sense Media). Animals hunting each other; the octopus loses an arm."
+       ],
+       "url": "https://en.wikipedia.org/wiki/My_Octopus_Teacher",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/my-octopus-teacher"
+      },
+      {
+       "id": "spare-parts",
+       "cells": [
+        "Spare Parts",
+        "2015",
+        "George Lopez, Carlos PenaVega, Marisa Tomei",
+        "Four students from a poor Arizona school build an underwater robot from cheap parts and enter a contest against a famous university. Based on a true story.",
+        "PG-13 · age 11+ (Common Sense Media). Some bad language (mostly in Spanish), a fist fight, teenagers smoking."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Spare_Parts_(2015_film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/spare-parts"
+      },
+      {
+       "id": "the-martian",
+       "cells": [
+        "The Martian",
+        "2015",
+        "Matt Damon, Jessica Chastain",
+        "An astronaut left behind on Mars has to grow food and fix machines with what he has. Every problem is solved with science, step by step, and he stays funny.",
+        "PG-13 · age 12+ (Common Sense Media). Frequent strong language, a bloody wound, a brief view from behind of a naked man."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Martian_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-martian"
+      },
+      {
+       "id": "interstellar",
+       "cells": [
+        "Interstellar",
+        "2014",
+        "Matthew McConaughey, Anne Hathaway, Jessica Chastain",
+        "With Earth's crops failing, a pilot leaves his children to look for a new home for humanity through a wormhole. Good for teenagers who like space and big ideas; nearly three hours.",
+        "PG-13 · age 11+ (Common Sense Media). Tense danger in space, deaths (not bloody), ideas that may be too much for young children."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Interstellar_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/interstellar"
+      },
+      {
+       "id": "the-boy-who-harnessed-the-wind",
+       "cells": [
+        "The Boy Who Harnessed the Wind",
+        "2019",
+        "Maxwell Simba, Chiwetel Ejiofor",
+        "A 13-year-old in Malawi builds a windmill from scrap, using a library book, to pump water during a famine. A true story; made for Netflix.",
+        "Not rated · age 12+ (Common Sense Media). A beating, a death, hunger and loss."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Boy_Who_Harnessed_the_Wind",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-boy-who-harnessed-the-wind"
+      }
+     ],
+     "link_names_col": 2
+    },
+    {
+     "kind": "checklist",
+     "heading": "Programming, computers and AI",
+     "key": "movies-learning",
+     "check_label": "Seen?",
+     "columns": [
+      "Film",
+      "Year",
+      "Main actors",
+      "What it is about",
+      "Age guide and concerns"
+     ],
+     "empty": "No films yet.",
+     "find_links": true,
+     "items": [
+      {
+       "id": "wargames",
+       "cells": [
+        "WarGames",
+        "1983",
+        "Matthew Broderick, Ally Sheedy",
+        "A teenager who likes breaking into computers connects to a military machine that thinks it is playing a game, and nearly starts a nuclear war. A good partner to Terminator 2, and far gentler.",
+        "PG · age 11+ (Common Sense Media). Frequent swearing for a PG film; tension about nuclear war; smoking."
+       ],
+       "url": "https://en.wikipedia.org/wiki/WarGames",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/wargames"
+      },
+      {
        "id": "alphago",
        "cells": [
         "AlphaGo",
@@ -358,6 +503,29 @@
        ],
        "url": "https://en.wikipedia.org/wiki/AlphaGo_(film)",
        "age_url": "https://www.commonsensemedia.org/movie-reviews/alphago"
+      },
+      {
+       "id": "the-imitation-game",
+       "cells": [
+        "The Imitation Game",
+        "2014",
+        "Benedict Cumberbatch, Keira Knightley",
+        "Alan Turing builds a machine to break the German Enigma code in the Second World War: the beginning of the computer. A drama; parts of it are invented.",
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Wartime bombing, bullying, a man punished by the law for being gay."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Imitation_Game",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/the-imitation-game"
+      },
+      {
+       "id": "indie-game-the-movie",
+       "cells": [
+        "Indie Game: The Movie",
+        "2012",
+        "Documentary: the makers of Super Meat Boy, Fez and Braid",
+        "Two or three people at a time spend years writing a video game, and wait to see if anyone buys it. The most honest film about what programming a product feels like.",
+        "Not rated. Some swearing and a lot of stress on screen. (Rating not checked.)"
+       ],
+       "url": "https://en.wikipedia.org/wiki/Indie_Game:_The_Movie"
       },
       {
        "id": "the-social-network",
@@ -372,6 +540,159 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/the-social-network"
       },
       {
+       "id": "tetris",
+       "cells": [
+        "Tetris",
+        "2023",
+        "Taron Egerton, Nikita Efremov",
+        "How a Dutch-American game salesman went to Moscow in the 1980s to win the rights to Tetris from the Soviet state. More spy story than programming, but fun. Made for Apple TV+.",
+        "⚠️ R · age 14+ (Common Sense Media). Strong language, some violence and threats, drinking and smoking."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Tetris_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/tetris"
+      },
+      {
+       "id": "blackberry",
+       "cells": [
+        "BlackBerry",
+        "2023",
+        "Jay Baruchel, Glenn Howerton",
+        "Engineers in Canada invent the first smartphone, sell millions, and are flattened by the iPhone. A very funny lesson in how a tech company dies.",
+        "⚠️ R · age 15+ (Common Sense Media). Swearing in almost every scene; shouting; greed."
+       ],
+       "url": "https://en.wikipedia.org/wiki/BlackBerry_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/blackberry"
+      },
+      {
+       "id": "pirates-of-silicon-valley",
+       "cells": [
+        "Pirates of Silicon Valley",
+        "1999",
+        "Noah Wyle (Steve Jobs), Anthony Michael Hall (Bill Gates)",
+        "A television film about how Apple and Microsoft started, and who copied what from whom.",
+        "Made for television. Some swearing and drug use, as I recall it. (Rating not checked.)"
+       ],
+       "url": "https://en.wikipedia.org/wiki/Pirates_of_Silicon_Valley"
+      }
+     ],
+     "link_names_col": 2
+    },
+    {
+     "kind": "checklist",
+     "heading": "Making music",
+     "key": "movies-learning-music",
+     "check_label": "Seen?",
+     "columns": [
+      "Film",
+      "Year",
+      "Main actors",
+      "What it is about",
+      "Age guide and concerns"
+     ],
+     "empty": "No films yet.",
+     "find_links": true,
+     "items": [
+      {
+       "id": "20-feet-from-stardom",
+       "cells": [
+        "20 Feet from Stardom",
+        "2013",
+        "Documentary: Darlene Love, Merry Clayton, Lisa Fischer",
+        "The backup singers behind famous records, whose voices everyone knows and whose names nobody does. The closest film to the story of a hook singer like Nate Dogg. Won the Oscar for best documentary.",
+        "PG-13 · age 11+ (Common Sense Media). Mild drug references; talk about sexism in the music business."
+       ],
+       "url": "https://en.wikipedia.org/wiki/20_Feet_from_Stardom",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/20-feet-from-stardom"
+      },
+      {
+       "id": "sound-city",
+       "cells": [
+        "Sound City",
+        "2013",
+        "Documentary by Dave Grohl, with Tom Petty, Stevie Nicks and Paul McCartney",
+        "The story of one scruffy Los Angeles recording studio and its mixing desk, and of what was lost when computers replaced tape. Shows how a record is actually recorded.",
+        "Not rated. Some swearing. (Rating not checked.)"
+       ],
+       "url": "https://en.wikipedia.org/wiki/Sound_City_(film)"
+      },
+      {
+       "id": "the-defiant-ones",
+       "cells": [
+        "The Defiant Ones",
+        "2017",
+        "Documentary series (4 parts): Dr. Dre and Jimmy Iovine",
+        "How a producer from Compton and a studio engineer from Brooklyn built Death Row's distributor, Interscope, and then Beats headphones. Made for HBO. It covers the same years as this site's Nate Dogg and Death Row Records pages.",
+        "Made for television, for adults. Strong language, violence and drug use are discussed. (Rating not checked.)"
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Defiant_Ones_(TV_series)"
+      },
+      {
+       "id": "straight-outta-compton",
+       "cells": [
+        "Straight Outta Compton",
+        "2015",
+        "O'Shea Jackson Jr., Corey Hawkins, Jason Mitchell",
+        "The rise and break-up of the rap group N.W.A, with Dr. Dre at the mixing desk and Suge Knight arriving at the end. A drama made with the group's own members, so it is kind to them.",
+        "⚠️ R · age 17+ (Common Sense Media). Strong language throughout, nudity and sex, brutal fights, drugs."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Straight_Outta_Compton_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/straight-outta-compton"
+      },
+      {
+       "id": "8-mile",
+       "cells": [
+        "8 Mile",
+        "2002",
+        "Eminem, Brittany Murphy, Mekhi Phifer",
+        "A factory worker in Detroit tries to get on stage and win rap battles. Loosely based on Eminem's own start; shows writing lyrics line by line.",
+        "⚠️ R · age 17+ (Common Sense Media). Constant strong language, graphic sex, domestic violence, drugs."
+       ],
+       "url": "https://en.wikipedia.org/wiki/8_Mile_(film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/8-mile"
+      },
+      {
+       "id": "whiplash",
+       "cells": [
+        "Whiplash",
+        "2014",
+        "Miles Teller, J. K. Simmons",
+        "A young jazz drummer and a teacher who believes cruelty makes greatness. About practice and obsession more than about music.",
+        "⚠️ R · age 15+ (Common Sense Media). Relentless swearing and slurs, a teacher who hits and humiliates a student, bloody hands."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Whiplash_(2014_film)",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/whiplash"
+      },
+      {
+       "id": "sing-street",
+       "cells": [
+        "Sing Street",
+        "2016",
+        "Ferdia Walsh-Peelo, Lucy Boynton",
+        "Dublin, 1985: a schoolboy starts a band to impress a girl, and they write a new song every week in the style of whoever they heard last. Joyful; the one music film here for a teenager.",
+        "⚠️ PG-13 · age 13+ (Common Sense Media). Swearing including a slur, teenagers smoking, bullying, parents separating."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Sing_Street",
+       "age_url": "https://www.commonsensemedia.org/movie-reviews/sing-street"
+      }
+     ],
+     "link_names_col": 2
+    },
+    {
+     "kind": "checklist",
+     "heading": "Money",
+     "key": "movies-learning-money",
+     "check_label": "Seen?",
+     "columns": [
+      "Film",
+      "Year",
+      "Main actors",
+      "What it is about",
+      "Age guide and concerns"
+     ],
+     "empty": "No films yet.",
+     "find_links": true,
+     "items": [
+      {
        "id": "the-big-short",
        "cells": [
         "The Big Short",
@@ -384,7 +705,7 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/the-big-short"
       }
      ],
-     "find_links": true
+     "link_names_col": 2
     }
    ]
   },
@@ -515,7 +836,8 @@
        "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
        "age_url": "https://www.commonsensemedia.org/movie-reviews/oppenheimer"
       }
-     ]
+     ],
+     "link_names_col": 2
     }
    ]
   },
@@ -625,7 +947,8 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/shaolin-soccer"
       }
      ],
-     "find_links": true
+     "find_links": true,
+     "link_names_col": 2
     }
    ]
   },
@@ -817,7 +1140,8 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/spider-man-into-the-spider-verse"
       }
      ],
-     "find_links": true
+     "find_links": true,
+     "link_names_col": 2
     }
    ]
   },
@@ -1046,7 +1370,8 @@
        "url": "https://en.wikipedia.org/wiki/Soul_(2020_film)",
        "age_url": "https://www.commonsensemedia.org/movie-reviews/soul"
       }
-     ]
+     ],
+     "link_names_col": 2
     }
    ]
   },
@@ -1275,7 +1600,8 @@
        "alt": "PERFECT DAYS",
        "age_url": "https://www.commonsensemedia.org/movie-reviews/perfect-days"
       }
-     ]
+     ],
+     "link_names_col": 2
     }
    ]
   },
@@ -1328,7 +1654,8 @@
        "age_url": "https://www.commonsensemedia.org/movie-reviews/moneyball"
       }
      ],
-     "find_links": true
+     "find_links": true,
+     "link_names_col": 2
     }
    ]
   },
@@ -1349,11 +1676,11 @@
        "https://www.commonsensemedia.org/movie-reviews/elf"
       ],
       [
-       "⚠️ marks 28 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.",
+       "⚠️ marks 35 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.",
        null
       ],
       [
-       "If the youngest viewer is about 8, the films marked age 8+ or lower are the safe ones. There are 24: Elf, Night at the Museum, Wonka, Daddy Day Care, Paddington 2, Cool Runnings, Fantastic Mr. Fox, The Mitchells vs. the Machines, Inside Out, Inside Out 2, Shrek, Shrek 2, Mulan, Zootopia, Toy Story, The Incredibles, Kung Fu Panda, The Lego Movie, Wallace & Gromit: The Curse of the Were-Rabbit, Akeelah and the Bee, Soul, Kiki's Delivery Service, My Neighbor Totoro, Howl's Moving Castle.",
+       "If the youngest viewer is about 8, the films marked age 8+ or lower are the safe ones. There are 28: Elf, Night at the Museum, Wonka, Daddy Day Care, Paddington 2, WALL-E, Big Hero 6, Science Fair, My Octopus Teacher, Cool Runnings, Fantastic Mr. Fox, The Mitchells vs. the Machines, Inside Out, Inside Out 2, Shrek, Shrek 2, Mulan, Zootopia, Toy Story, The Incredibles, Kung Fu Panda, The Lego Movie, Wallace & Gromit: The Curse of the Were-Rabbit, Akeelah and the Bee, Soul, Kiki's Delivery Service, My Neighbor Totoro, Howl's Moving Castle.",
        null
       ]
      ]
@@ -1369,6 +1696,13 @@
      "rows": [
       {
        "cells": [
+        "8 Mile",
+        "R",
+        "17+"
+       ]
+      },
+      {
+       "cells": [
         "Boyz n the Hood",
         "R",
         "17+"
@@ -1376,23 +1710,9 @@
       },
       {
        "cells": [
-        "Friday After Next",
+        "Straight Outta Compton",
         "R",
-        "16+"
-       ]
-      },
-      {
-       "cells": [
-        "The Big Short",
-        "R",
-        "16+"
-       ]
-      },
-      {
-       "cells": [
-        "Glory",
-        "R",
-        "16+"
+        "17+"
        ]
       },
       {
@@ -1411,13 +1731,6 @@
       },
       {
        "cells": [
-        "Friday",
-        "R",
-        "16+"
-       ]
-      },
-      {
-       "cells": [
         "Do the Right Thing",
         "R",
         "16+"
@@ -1425,9 +1738,30 @@
       },
       {
        "cells": [
-        "Terminator 2: Judgment Day",
+        "Friday",
         "R",
-        "15+"
+        "16+"
+       ]
+      },
+      {
+       "cells": [
+        "Friday After Next",
+        "R",
+        "16+"
+       ]
+      },
+      {
+       "cells": [
+        "Glory",
+        "R",
+        "16+"
+       ]
+      },
+      {
+       "cells": [
+        "The Big Short",
+        "R",
+        "16+"
        ]
       },
       {
@@ -1439,14 +1773,7 @@
       },
       {
        "cells": [
-        "The Golden Child",
-        "PG-13",
-        "15+"
-       ]
-      },
-      {
-       "cells": [
-        "Oppenheimer",
+        "BlackBerry",
         "R",
         "15+"
        ]
@@ -1460,9 +1787,30 @@
       },
       {
        "cells": [
-        "The Social Network",
+        "Oppenheimer",
+        "R",
+        "15+"
+       ]
+      },
+      {
+       "cells": [
+        "Terminator 2: Judgment Day",
+        "R",
+        "15+"
+       ]
+      },
+      {
+       "cells": [
+        "The Golden Child",
         "PG-13",
-        "14+"
+        "15+"
+       ]
+      },
+      {
+       "cells": [
+        "Whiplash",
+        "R",
+        "15+"
        ]
       },
       {
@@ -1474,23 +1822,16 @@
       },
       {
        "cells": [
-        "Rush Hour",
-        "PG-13",
-        "13+"
+        "Tetris",
+        "R",
+        "14+"
        ]
       },
       {
        "cells": [
-        "Lincoln",
+        "The Social Network",
         "PG-13",
-        "13+"
-       ]
-      },
-      {
-       "cells": [
-        "Selma",
-        "PG-13",
-        "13+"
+        "14+"
        ]
       },
       {
@@ -1502,28 +1843,7 @@
       },
       {
        "cells": [
-        "Forrest Gump",
-        "PG-13",
-        "13+"
-       ]
-      },
-      {
-       "cells": [
-        "Mr. Baseball",
-        "PG-13",
-        "13+"
-       ]
-      },
-      {
-       "cells": [
         "Bend It Like Beckham",
-        "PG-13",
-        "13+"
-       ]
-      },
-      {
-       "cells": [
-        "The Nutty Professor",
         "PG-13",
         "13+"
        ]
@@ -1537,6 +1857,13 @@
       },
       {
        "cells": [
+        "Forrest Gump",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
         "King Richard",
         "PG-13",
         "13+"
@@ -1544,7 +1871,42 @@
       },
       {
        "cells": [
-        "Weathering with You",
+        "Lincoln",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Mr. Baseball",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Rush Hour",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Selma",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Seven Samurai",
+        "Not rated",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Sing Street",
         "PG-13",
         "13+"
        ]
@@ -1558,8 +1920,22 @@
       },
       {
        "cells": [
-        "Seven Samurai",
-        "Not rated",
+        "The Imitation Game",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "The Nutty Professor",
+        "PG-13",
+        "13+"
+       ]
+      },
+      {
+       "cells": [
+        "Weathering with You",
+        "PG-13",
         "13+"
        ]
       }
@@ -1604,7 +1980,7 @@
      ]
     }
    ],
-   "intro": "Checked on 12 Dec 2026: 82 of the 87 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film."
+   "intro": "Checked on 12 Dec 2026: 100 of the 109 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film."
   },
   {
    "emoji": "🔗",
@@ -1624,7 +2000,7 @@
   }
  ],
  "unverified": [
-  "Age guides were not checked for six titles, because Common Sense Media's page could not be found: Shall We Dance? (1996), Swing Girls, Tampopo, High School High, the series The Civil War, and (checked from a search preview only) Dr. Dolittle.",
+  "Age guides were not checked for these titles, because Common Sense Media's page could not be found: Shall We Dance? (1996), Swing Girls, Tampopo, High School High, Indie Game: The Movie, Pirates of Silicon Valley, Sound City, and the series The Civil War and The Defiant Ones. Dr. Dolittle was checked from a search preview only.",
   "The official US ratings shown are the ones printed on Common Sense Media's pages, not taken from the rating board's own site.",
   "The Wikipedia links for films other than Eddie Murphy's were not opened one by one. Eddie Murphy's titles, years and roles were checked against his filmography page.",
   "Where each film is streaming today (HBO Max, Netflix, YouTube TV) was not checked for any film. The links on each row are searches that show the answer when clicked.",

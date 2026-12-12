@@ -7,6 +7,8 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.75** | 2026-12-12 |  | Movies list: every name in the "Main actors" column is now a link to that person's Wikipedia page. | 26 | 162,367 | about 10 minutes (no helpers) |
+| **v0.4.74** | 2026-12-12 |  | Movies list, Learning chapter: 22 more films in new groups for science (to watch with children), programming and computers, and making music; 109 films in all. | 26 | 162,348 | about 20 minutes (no helpers; 22 page look-ups) |
 | **v0.4.73** | 2026-12-12 |  | Fixed two chapter icons that showed as the letters "US" and "JP" on Windows. | 26 | 160,884 | about 5 minutes (no helpers) |
 | **v0.4.72** | 2026-12-12 |  | Movies list: new chapter "Black cinema" with 17 films, starting with the ones the owner named (Above the Rim, Bad Boys, Boyz n the Hood, then Friday After Next and High School High); 87 films in all. | 26 | 160,884 | about 15 minutes (no helpers; 15 page look-ups) |
 | **v0.4.71** | 2026-12-12 |  | Movies list: age guides checked for 66 of 70 films, a plain "what is in it" line for every film, and Terminator 2 added as seen. | 26 | 159,557 | about 25 minutes (no helpers; about 75 page look-ups) |
@@ -111,6 +113,36 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.75 — 2026-12-12
+**Summary:** Movies list: every name in the "Main actors" column is now a link to that person's Wikipedia page.  
+**Pages on site:** 26  
+**Words on site:** 162367  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Actors, directors and voice actors in the cast column are clickable and open in a new tab.
+- The link uses Wikipedia's own search, which jumps straight to the article when one has exactly that name. For a very common name it may show a short list to pick from. No address was guessed by hand.
+- `tools/build.py`: `link_names_col` on a checklist part turns names in that column into links.
+
+**Why**
+- The owner asked to click an actor and jump to Wikipedia.
+
+## v0.4.74 — 2026-12-12
+**Summary:** Movies list, Learning chapter: 22 more films in new groups for science (to watch with children), programming and computers, and making music; 109 films in all.  
+**Pages on site:** 26  
+**Words on site:** 162348  
+**Time spent:** about 20 minutes (no helpers; 22 page look-ups)
+
+**What changed**
+- Learning is now four groups, each with its own table: "Science, to watch with the children" (11 films), "Programming, computers and AI" (8), "Making music" (7) and "Money" (1).
+- New science films: October Sky, WALL-E, Big Hero 6, Science Fair, My Octopus Teacher, Spare Parts, The Martian, Interstellar, The Boy Who Harnessed the Wind.
+- New computer films: WarGames, The Imitation Game, Indie Game: The Movie, Tetris, BlackBerry, Pirates of Silicon Valley.
+- New music films: 20 Feet from Stardom, Sound City, The Defiant Ones, Straight Outta Compton, 8 Mile, Whiplash, Sing Street. Three of them connect to the Nate Dogg and Death Row Records pages.
+- Age guides checked for 18 of the 22; four have no Common Sense Media page and say so.
+
+**Why**
+- The owner asked for recommendations on programming and on making music, and said science films would be good to watch with the children.
 
 ## v0.4.73 — 2026-12-12
 **Summary:** Fixed two chapter icons that showed as the letters "US" and "JP" on Windows.  
