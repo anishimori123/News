@@ -1,9 +1,9 @@
 # 🎬 Movies list
 
-> The owner's film list in seven categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.
+> The owner's film list in eight categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.
 
 **Last updated:** 2026-12-12  
-**📌 Status:** Started 12 Dec 2026. 54 films in seven categories, most of them Claude's suggestions. Seen so far: F1 ('was good') and Moneyball (the owner's favorite so far). Tick a film when you have seen it and leave a comment.
+**📌 Status:** Started 12 Dec 2026. 69 films in eight categories, most of them Claude's suggestions. Seen so far: Your Name (the owner's favorite), Moneyball (favorite sports film so far) and F1 ('was good'). Tick a film when you have seen it and leave a comment.
 
 🖨️ **Colour web page:** `docs/agents/movies-list.html`
 
@@ -12,9 +12,9 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 ## Quick facts
 | Item | Detail |
 |---|---|
-| Films listed | 54: Claude's suggestions from 12 Dec 2026, plus F1, which the owner added. Seen so far: F1 and Moneyball. Seven are Eddie Murphy films |
+| Films listed | 69: Claude's suggestions from 12 Dec 2026, plus F1 and Your Name, which the owner added. Seen so far: F1, Moneyball and Your Name. Seven are Eddie Murphy films |
 | Who chose them | Claude, as suggestions. They are opinions, not facts. Say 'remove' or 'move' and it is done |
-| Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · My favorites |
+| Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · Japanese films and anime · My favorites |
 | How to add a film | Tell Claude the title and the category. It checks the title and year before adding |
 | How to filter | Type an actor's name, a title or any word in the Filter box at the top. Only matching films stay on screen |
 | How to mark a film as seen | Tick its box and type a comment. This is saved in your browser on that device only |
@@ -88,28 +88,47 @@ Animated films, starting with the one the owner named: Fantastic Mr. Fox. Good f
 - [ ] Shrek · 2001 · Eddie Murphy (voice of Donkey), Mike Myers, Cameron Diaz · A grumpy green ogre and a donkey who never stops talking rescue a princess. The donkey steals the film. · PG. A few rude jokes that go over small children's heads.
 - [ ] Shrek 2 · 2004 · Eddie Murphy (voice), Mike Myers, Cameron Diaz, Antonio Banderas · Shrek meets his wife's royal parents. Many people find it funnier than the first. · PG.
 - [ ] Mulan · 1998 · Eddie Murphy (voice of Mushu the dragon), Ming-Na Wen · A girl in old China takes her father's place in the army, helped by a tiny, loud dragon. · G. A battle scene may scare very young children.
-- [ ] My Neighbor Totoro · 1988 · Animated film by Hayao Miyazaki (Studio Ghibli) · Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy. · G.
 - [ ] Zootopia · 2016 · Voices: Ginnifer Goodwin, Jason Bateman, Idris Elba · A rabbit police officer and a fox who lives by his wits solve a mystery in a city of animals. Another charming fox. · PG. One or two jump scares.
 - [ ] Toy Story · 1995 · Voices: Tom Hanks, Tim Allen · A cowboy doll is jealous of the new spaceman toy. The first film made entirely by computer. · G.
 - [ ] The Incredibles · 2004 · Voices: Craig T. Nelson, Holly Hunter, Samuel L. Jackson · A family of superheroes has to pretend to be ordinary. Funny about family life. · PG. Action violence.
 - [ ] Kung Fu Panda · 2008 · Voices: Jack Black, Dustin Hoffman, Angelina Jolie, Jackie Chan · A clumsy panda who loves noodles is chosen as a kung fu hero. · PG.
 - [ ] The Lego Movie · 2014 · Voices: Chris Pratt, Elizabeth Banks, Will Arnett, Morgan Freeman · An ordinary Lego builder is mistaken for the hero who will save the world. Jokes every few seconds. · PG.
 - [ ] Wallace & Gromit: The Curse of the Were-Rabbit · 2005 · Voices: Peter Sallis, Helena Bonham Carter, Ralph Fiennes · A cheese-loving inventor and his silent, smarter dog hunt a giant rabbit that is eating the town's vegetables. Made from clay. · G.
-- [ ] Spirited Away · 2001 · Animated film by Hayao Miyazaki (Studio Ghibli) · A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud. · PG. Some frightening images for small children.
 - [ ] Spider-Man: Into the Spider-Verse · 2018 · Voices: Shameik Moore, Jake Johnson, Hailee Steinfeld · A Brooklyn teenager becomes Spider-Man and meets other Spider-People from other worlds. Looks like a moving comic book. · PG. Action; a death in the family.
 
-## ⭐ 7. My favorites
-The owner's own favorites, from any category. Moneyball is here because he named it as his favorite so far.
+## 🎌 7. Japanese films and anime
+Anime first, then live-action films. Titles are given in English, with the Japanese title in Latin letters where it is well known. Your Name (Kimi no Na wa), the owner's favorite, is under My favorites.
 
+- [ ] Weathering with You (Tenki no Ko) · 2019 · Anime by Makoto Shinkai, the director of Your Name · A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name. · PG-13. A gun appears; teenagers living alone.
+- [ ] Suzume · 2022 · Anime by Makoto Shinkai · A girl travels across Japan closing doors that let disasters through, with a talking chair for company. Funny and moving; it touches on the 2011 earthquake. · PG.
+- [ ] Kiki's Delivery Service · 1989 · Anime by Hayao Miyazaki (Studio Ghibli) · A 13-year-old witch leaves home and starts a flying delivery service. Gentle and cheerful; ideal for children. · G.
+- [ ] My Neighbor Totoro · 1988 · Animated film by Hayao Miyazaki (Studio Ghibli) · Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy. · G.
+- [ ] Spirited Away · 2001 · Animated film by Hayao Miyazaki (Studio Ghibli) · A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud. · PG. Some frightening images for small children.
+- [ ] Howl's Moving Castle · 2004 · Anime by Hayao Miyazaki (Studio Ghibli) · A shy girl turned into an old woman moves into a wizard's walking castle. · PG. War scenes.
+- [ ] The Boy and the Heron · 2023 · Anime by Hayao Miyazaki (Studio Ghibli) · A grieving boy follows a talking heron into another world. Won the Oscar for best animated film. Stranger and darker than Totoro. · PG-13. Some frightening images.
+- [ ] Summer Wars · 2009 · Anime by Mamoru Hosoda · A maths-loving schoolboy and a huge country family fight an artificial intelligence that has taken over the online world. Family comedy plus computers. · PG.
+- [ ] The First Slam Dunk · 2022 · Anime written and directed by Takehiko Inoue, from his basketball comic · One high-school basketball game, told with the life story of the team's small point guard. Also fits Sports. · PG-13.
+- [ ] Demon Slayer: Mugen Train · 2020 · Anime from the Demon Slayer series · Young demon hunters fight a demon aboard a train. One of the biggest box-office hits in Japan's history; it follows the TV series, so it helps to know the story. · R. ⚠️ Bloody sword fights. Teenagers love it; not for the youngest.
+- [ ] Shall We Dance? · 1996 · Koji Yakusho, Tamiyo Kusakari, Naoto Takenaka · A tired office worker secretly takes ballroom dancing lessons. Warm and very funny. (The Japanese original, not the 2004 American remake.) · PG.
+- [ ] Swing Girls · 2004 · Juri Ueno; directed by Shinobu Yaguchi · Schoolgirls who are skipping summer lessons end up forming a jazz big band. Pure fun. · Not rated in the US. Mild.
+- [ ] Tampopo · 1985 · Tsutomu Yamazaki, Nobuko Miyamoto, Ken Watanabe; directed by Juzo Itami · A truck driver helps a widow make the perfect bowl of ramen, like a cowboy film about noodles. · Not rated. ⚠️ A few adult scenes about food and sex; watch it before showing children.
+- [ ] Godzilla Minus One · 2023 · Ryunosuke Kamiki, Minami Hamabe; directed by Takashi Yamazaki · Just after the war, a failed pilot faces Godzilla as it destroys Tokyo. Won the Oscar for visual effects. · PG-13. Destruction and war themes.
+- [ ] Seven Samurai · 1954 · Toshiro Mifune, Takashi Shimura; directed by Akira Kurosawa · Poor farmers hire seven masterless samurai to defend their village. The film many later action films copied. Three and a half hours, black and white. · Not rated. Battle violence.
+- [ ] Perfect Days · 2023 · Koji Yakusho; directed by Wim Wenders · A man who cleans Tokyo's public toilets lives a small, orderly, contented life. Quiet delight, not laughs. · PG.
+
+## ⭐ 8. My favorites
+The owner's own favorites, from any category: Your Name (Kimi no Na wa) and Moneyball so far.
+
+- [x] Your Name (Kimi no Na wa) · 2016 · Anime by Makoto Shinkai · A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made. · PG. Some body-swap humour. — note: My favorite. (told to Claude, 12 Dec 2026)
 - [x] Moneyball · 2011 · Brad Pitt, Jonah Hill · A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling. · PG-13. Some swearing. A sports film and a film about data. — note: My favorite so far. (told to Claude, 12 Dec 2026)
 
-## ⚠️ 8. Concerns to know about
+## ⚠️ 9. Concerns to know about
 - Eddie Murphy's most famous comedies are for adults. Beverly Hills Cop is rated R; so are Coming to America, Trading Places and 48 Hrs., which are not on this list because there is no grown-up comedy category yet. ([source](https://en.wikipedia.org/wiki/Eddie_Murphy_filmography))
 - His family films are a different person on screen: Shrek, Mulan and Daddy Day Care are safe; Dr. Dolittle is ruder than its poster suggests. ([source](https://en.wikipedia.org/wiki/Eddie_Murphy_filmography))
 - Older comedies (1980s and 1990s) contain jokes about race, women and gay people that many viewers now find uncomfortable. Rush Hour and Beverly Hills Cop are examples.
 - These are one assistant's suggestions (my opinion). Taste in comedy is personal: remove anything that does not make you laugh.
 
-## 🔗 9. Related pages on this site
+## 🔗 10. Related pages on this site
 - Reading list: the books behind the stories on this site ([source](https://anishimori123.github.io/News/agents/reading-list.html))
 
 ## ❓ Not verified / sources disagree

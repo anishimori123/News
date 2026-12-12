@@ -5,12 +5,12 @@
  "home_section": "Reading/Movies list",
  "order": 12,
  "updated": "2026-12-12",
- "status": "Started 12 Dec 2026. 54 films in seven categories, most of them Claude's suggestions. Seen so far: F1 ('was good') and Moneyball (the owner's favorite so far). Tick a film when you have seen it and leave a comment.",
- "summary": "The owner's film list in seven categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.",
+ "status": "Started 12 Dec 2026. 69 films in eight categories, most of them Claude's suggestions. Seen so far: Your Name (the owner's favorite), Moneyball (favorite sports film so far) and F1 ('was good'). Tick a film when you have seen it and leave a comment.",
+ "summary": "The owner's film list in eight categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.",
  "quick_facts": [
   [
    "Films listed",
-   "54: Claude's suggestions from 12 Dec 2026, plus F1, which the owner added. Seen so far: F1 and Moneyball. Seven are Eddie Murphy films"
+   "69: Claude's suggestions from 12 Dec 2026, plus F1 and Your Name, which the owner added. Seen so far: F1, Moneyball and Your Name. Seven are Eddie Murphy films"
   ],
   [
    "Who chose them",
@@ -18,7 +18,7 @@
   ],
   [
    "Categories",
-   "Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · My favorites"
+   "Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · Japanese films and anime · My favorites"
   ],
   [
    "How to add a film",
@@ -668,17 +668,6 @@
        "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
       },
       {
-       "id": "my-neighbor-totoro",
-       "cells": [
-        "My Neighbor Totoro",
-        "1988",
-        "Animated film by Hayao Miyazaki (Studio Ghibli)",
-        "Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy.",
-        "G."
-       ],
-       "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro"
-      },
-      {
        "id": "zootopia",
        "cells": [
         "Zootopia",
@@ -745,17 +734,6 @@
        "url": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit:_The_Curse_of_the_Were-Rabbit"
       },
       {
-       "id": "spirited-away",
-       "cells": [
-        "Spirited Away",
-        "2001",
-        "Animated film by Hayao Miyazaki (Studio Ghibli)",
-        "A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud.",
-        "PG. Some frightening images for small children."
-       ],
-       "url": "https://en.wikipedia.org/wiki/Spirited_Away"
-      },
-      {
        "id": "spider-man-into-the-spider-verse",
        "cells": [
         "Spider-Man: Into the Spider-Verse",
@@ -772,9 +750,209 @@
    ]
   },
   {
+   "emoji": "🎌",
+   "title": "Japanese films and anime",
+   "intro": "Anime first, then live-action films. Titles are given in English, with the Japanese title in Latin letters where it is well known. Your Name (Kimi no Na wa), the owner's favorite, is under My favorites.",
+   "parts": [
+    {
+     "kind": "checklist",
+     "heading": null,
+     "key": "movies-japan",
+     "check_label": "Seen?",
+     "columns": [
+      "Film",
+      "Year",
+      "Main actors",
+      "What it is about",
+      "Age guide and concerns"
+     ],
+     "empty": "No films yet.",
+     "find_links": true,
+     "items": [
+      {
+       "id": "weathering-with-you-tenki-no-ko",
+       "cells": [
+        "Weathering with You (Tenki no Ko)",
+        "2019",
+        "Anime by Makoto Shinkai, the director of Your Name",
+        "A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name.",
+        "PG-13. A gun appears; teenagers living alone."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Weathering_with_You"
+      },
+      {
+       "id": "suzume",
+       "cells": [
+        "Suzume",
+        "2022",
+        "Anime by Makoto Shinkai",
+        "A girl travels across Japan closing doors that let disasters through, with a talking chair for company. Funny and moving; it touches on the 2011 earthquake.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Suzume"
+      },
+      {
+       "id": "kiki-s-delivery-service",
+       "cells": [
+        "Kiki's Delivery Service",
+        "1989",
+        "Anime by Hayao Miyazaki (Studio Ghibli)",
+        "A 13-year-old witch leaves home and starts a flying delivery service. Gentle and cheerful; ideal for children.",
+        "G."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service"
+      },
+      {
+       "id": "my-neighbor-totoro",
+       "cells": [
+        "My Neighbor Totoro",
+        "1988",
+        "Animated film by Hayao Miyazaki (Studio Ghibli)",
+        "Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy.",
+        "G."
+       ],
+       "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro"
+      },
+      {
+       "id": "spirited-away",
+       "cells": [
+        "Spirited Away",
+        "2001",
+        "Animated film by Hayao Miyazaki (Studio Ghibli)",
+        "A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud.",
+        "PG. Some frightening images for small children."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Spirited_Away"
+      },
+      {
+       "id": "howl-s-moving-castle",
+       "cells": [
+        "Howl's Moving Castle",
+        "2004",
+        "Anime by Hayao Miyazaki (Studio Ghibli)",
+        "A shy girl turned into an old woman moves into a wizard's walking castle.",
+        "PG. War scenes."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)"
+      },
+      {
+       "id": "the-boy-and-the-heron",
+       "cells": [
+        "The Boy and the Heron",
+        "2023",
+        "Anime by Hayao Miyazaki (Studio Ghibli)",
+        "A grieving boy follows a talking heron into another world. Won the Oscar for best animated film. Stranger and darker than Totoro.",
+        "PG-13. Some frightening images."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+      },
+      {
+       "id": "summer-wars",
+       "cells": [
+        "Summer Wars",
+        "2009",
+        "Anime by Mamoru Hosoda",
+        "A maths-loving schoolboy and a huge country family fight an artificial intelligence that has taken over the online world. Family comedy plus computers.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Summer_Wars"
+      },
+      {
+       "id": "the-first-slam-dunk",
+       "cells": [
+        "The First Slam Dunk",
+        "2022",
+        "Anime written and directed by Takehiko Inoue, from his basketball comic",
+        "One high-school basketball game, told with the life story of the team's small point guard. Also fits Sports.",
+        "PG-13."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_First_Slam_Dunk"
+      },
+      {
+       "id": "demon-slayer-mugen-train",
+       "cells": [
+        "Demon Slayer: Mugen Train",
+        "2020",
+        "Anime from the Demon Slayer series",
+        "Young demon hunters fight a demon aboard a train. One of the biggest box-office hits in Japan's history; it follows the TV series, so it helps to know the story.",
+        "R. ⚠️ Bloody sword fights. Teenagers love it; not for the youngest."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train"
+      },
+      {
+       "id": "shall-we-dance",
+       "cells": [
+        "Shall We Dance?",
+        "1996",
+        "Koji Yakusho, Tamiyo Kusakari, Naoto Takenaka",
+        "A tired office worker secretly takes ballroom dancing lessons. Warm and very funny. (The Japanese original, not the 2004 American remake.)",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(1996_film)"
+      },
+      {
+       "id": "swing-girls",
+       "cells": [
+        "Swing Girls",
+        "2004",
+        "Juri Ueno; directed by Shinobu Yaguchi",
+        "Schoolgirls who are skipping summer lessons end up forming a jazz big band. Pure fun.",
+        "Not rated in the US. Mild."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Swing_Girls"
+      },
+      {
+       "id": "tampopo",
+       "cells": [
+        "Tampopo",
+        "1985",
+        "Tsutomu Yamazaki, Nobuko Miyamoto, Ken Watanabe; directed by Juzo Itami",
+        "A truck driver helps a widow make the perfect bowl of ramen, like a cowboy film about noodles.",
+        "Not rated. ⚠️ A few adult scenes about food and sex; watch it before showing children."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Tampopo"
+      },
+      {
+       "id": "godzilla-minus-one",
+       "cells": [
+        "Godzilla Minus One",
+        "2023",
+        "Ryunosuke Kamiki, Minami Hamabe; directed by Takashi Yamazaki",
+        "Just after the war, a failed pilot faces Godzilla as it destroys Tokyo. Won the Oscar for visual effects.",
+        "PG-13. Destruction and war themes."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Godzilla_Minus_One"
+      },
+      {
+       "id": "seven-samurai",
+       "cells": [
+        "Seven Samurai",
+        "1954",
+        "Toshiro Mifune, Takashi Shimura; directed by Akira Kurosawa",
+        "Poor farmers hire seven masterless samurai to defend their village. The film many later action films copied. Three and a half hours, black and white.",
+        "Not rated. Battle violence."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Seven_Samurai"
+      },
+      {
+       "id": "perfect-days",
+       "cells": [
+        "Perfect Days",
+        "2023",
+        "Koji Yakusho; directed by Wim Wenders",
+        "A man who cleans Tokyo's public toilets lives a small, orderly, contented life. Quiet delight, not laughs.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Perfect_Days"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "emoji": "⭐",
    "title": "My favorites",
-   "intro": "The owner's own favorites, from any category. Moneyball is here because he named it as his favorite so far.",
+   "intro": "The owner's own favorites, from any category: Your Name (Kimi no Na wa) and Moneyball so far.",
    "parts": [
     {
      "kind": "checklist",
@@ -790,6 +968,19 @@
      ],
      "empty": "Empty on purpose: these are your own picks. Tell Claude a title, or say which films above belong here.",
      "items": [
+      {
+       "id": "your-name-kimi-no-na-wa",
+       "cells": [
+        "Your Name (Kimi no Na wa)",
+        "2016",
+        "Anime by Makoto Shinkai",
+        "A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made.",
+        "PG. Some body-swap humour."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Your_Name",
+       "done": true,
+       "note": "My favorite. (told to Claude, 12 Dec 2026)"
+      },
       {
        "id": "moneyball",
        "cells": [

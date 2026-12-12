@@ -45,7 +45,7 @@ Books (and later films) that explain the stories on this site. The pages live in
 | Page | What it is | Updated |
 |---|---|---|
 | 📚 [Reading list](reading-list/README.md) | Books behind the stories: Robert Whiting's baseball and Japan books, with Japanese editions, renamed titles and a 'Read?' column | 2026-11-27 |
-| 🎬 [Movies list](movies-list/README.md) | Films in seven categories (Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, My favorites) with tick boxes, comment boxes and an actor filter | 2026-12-12 |
+| 🎬 [Movies list](movies-list/README.md) | Films in eight categories (Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Japanese films and anime, My favorites) with tick boxes, comment boxes and an actor filter | 2026-12-12 |
 
 Rules for this folder:
 - Professional role and public sources only.
