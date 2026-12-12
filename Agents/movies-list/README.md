@@ -1,9 +1,9 @@
 # 🎬 Movies list
 
-> The owner's film list in eight categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.
+> The owner's film list in nine categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Black cinema, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment, a checked age guide and links to find where it is streaming; each column can be filtered.
 
 **Last updated:** 2026-12-12  
-**📌 Status:** Started 12 Dec 2026. 70 films in eight categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1 and Terminator 2. Age guides checked for 66 films.
+**📌 Status:** Started 12 Dec 2026. 85 films in nine categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball, F1, Terminator 2 and Above the Rim. Age guides checked for 81 films.
 
 🖨️ **Colour web page:** `docs/agents/movies-list.html`
 
@@ -12,10 +12,10 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 ## Quick facts
 | Item | Detail |
 |---|---|
-| Films listed | 70. Seen so far: Your Name, Moneyball, F1 and Terminator 2. Seven are Eddie Murphy films |
-| Who chose them | Most are suggestions, not the owner's own picks (his are Your Name, Moneyball, F1, Terminator 2 and Fantastic Mr. Fox). They are opinions, not facts, and any of them can be removed or moved |
-| Age guide | 66 of 70 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older |
-| Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · Japanese films and anime · My favorites |
+| Films listed | 85. Seen so far: Your Name, Moneyball, F1, Terminator 2 and Above the Rim. Nine are Eddie Murphy films |
+| Who chose them | Most are suggestions, not the owner's own picks (his are Your Name, Moneyball, F1, Terminator 2, Fantastic Mr. Fox, Above the Rim, Bad Boys and Boyz n the Hood). They are opinions, not facts, and any of them can be removed or moved |
+| Age guide | 81 of 85 films checked on 12 Dec 2026 against Common Sense Media: each row shows the US rating, a suggested age and what is in the film. ⚠️ = rated R or suggested for 13 and older |
+| Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · Black cinema · Japanese films and anime · My favorites |
 | How to add a film | Ask in the chat with the title and the category. The title and year are checked before it is added |
 | How to filter | Two ways. The Filter box at the top searches every chapter at once (type an actor's name, a title or any word). Under each column heading there is also a small filter for that column only: Seen or Not seen, Film, Year, Main actors, What it is about, Age guide, and My note. 'Clear filters' shows everything again |
 | How to mark a film as seen | Tick its box and type a comment. This is saved in your browser on that device only |
@@ -99,7 +99,26 @@ Animated films, starting with the one the owner named: Fantastic Mr. Fox. Good f
 - [ ] Wallace & Gromit: The Curse of the Were-Rabbit · 2005 · Voices: Peter Sallis, Helena Bonham Carter, Ralph Fiennes · A cheese-loving inventor and his silent, smarter dog hunt a giant rabbit that is eating the town's vegetables. Made from clay. · G · age 7+ (Common Sense Media). Mildly scary monster scenes; a little innuendo.
 - [ ] Spider-Man: Into the Spider-Verse · 2018 · Voices: Shameik Moore, Jake Johnson, Hailee Steinfeld · A Brooklyn teenager becomes Spider-Man and meets other Spider-People from other worlds. Looks like a moving comic book. · PG · age 9+ (Common Sense Media). Intense action; the death of a relative.
 
-## 🎌 7. Japanese films and anime
+## 🎞️ 7. Black cinema
+Films with Black leads, directors and stories, from Harlem and South Central Los Angeles to a kingdom in Africa. 'Black cinema' is the usual name for this; it is a way of grouping films, not one style. The first rows are the ones the owner named. Most of the comedies and dramas here are for adults: see the age guide. Films by or with Black artists elsewhere on this page: Beverly Hills Cop, Rush Hour, Hidden Figures, Glory, Selma, 42, Cool Runnings and Spider-Man: Into the Spider-Verse.
+
+- [x] Above the Rim · 1994 · Duane Martin, Tupac Shakur, Leon, Marlon Wayans · A gifted high-school basketball player in Harlem is pulled between a coach and a drug dealer. Its soundtrack carried 'Regulate' by Warren G and Nate Dogg, who has a page on this site. · ⚠️ R · age 16+ (Common Sense Media). Strong language throughout, gun violence and blood, a death, sexual talk. — note: This film was my icon.
+- [ ] Bad Boys · 1995 · Will Smith, Martin Lawrence; directed by Michael Bay · Two Miami detectives, one a smooth bachelor and one a worried family man, must swap lives to protect a witness. The film that made Will Smith a movie star; the two leads are funnier than the plot. · ⚠️ R · age 16+ (Common Sense Media). Very strong language, constant shooting with gore, drug use, women treated as decoration.
+- [ ] Boyz n the Hood · 1991 · Cuba Gooding Jr., Ice Cube, Laurence Fishburne; directed by John Singleton · Three friends grow up in South Central Los Angeles, and a father tries to keep his son out of the violence around them. A serious drama, not a comedy; one of the most important American films of its decade. · ⚠️ R · age 17+ (Common Sense Media). Heavy swearing, frequent gun violence and bloody wounds, drugs, sexual references.
+- [ ] Friday · 1995 · Ice Cube, Chris Tucker · One long, lazy day on a Los Angeles street for two friends who owe a dealer money. The comic answer to Boyz n the Hood, from the same neighbourhood. · ⚠️ R · age 16+ (Common Sense Media). Constant strong language, the lead sells and smokes marijuana, brutal fights, crude jokes about women.
+- [ ] Do the Right Thing · 1989 · Spike Lee, Danny Aiello, Ossie Davis, Ruby Dee · The hottest day of the summer on one Brooklyn block, where small arguments between neighbours build into a riot. Funny for an hour, then not funny at all. · ⚠️ R · age 16+ (Common Sense Media). Constant strong language and racial slurs, racial violence and a riot, one sexual scene.
+- [ ] Coming to America · 1988 · Eddie Murphy, Arsenio Hall, James Earl Jones · An African prince goes to Queens, New York, to find a wife who loves him for himself. Eddie Murphy at his funniest, playing several parts. · ⚠️ R · age 15+ (Common Sense Media). Frequent swearing, topless servants and sexual references, heavy drinking, jokes that treat women as objects.
+- [ ] The Nutty Professor · 1996 · Eddie Murphy (seven roles), Jada Pinkett · A kind, very overweight professor invents a potion that turns him into a thin, cruel show-off. Murphy plays the whole family at the dinner table. · ⚠️ PG-13 · age 13+ (Common Sense Media). The comedy rests on a fat suit; crude toilet and sex jokes, strong language, heavy drinking.
+- [ ] Dreamgirls · 2006 · Jamie Foxx, Beyoncé, Eddie Murphy, Jennifer Hudson · A 1960s girl group rises from Detroit, and success pulls it apart. A musical; Murphy plays a fading soul star, a rare serious part. · ⚠️ PG-13 · age 13+ (Common Sense Media). Strong language, drug use, heavy drinking, some sexual scenes.
+- [ ] King Richard · 2021 · Will Smith, Aunjanue Ellis, Saniyya Sidney · How Richard Williams coached his daughters Venus and Serena from public courts in Compton to the top of tennis. Also fits Sports. · ⚠️ PG-13 · age 13+ (Common Sense Media). A shooting, gang and police violence, strong language including slurs.
+- [ ] Black Panther · 2018 · Chadwick Boseman, Michael B. Jordan, Lupita Nyong'o; directed by Ryan Coogler · The new king of a hidden, highly advanced African country must decide whether to share its power with the world. A superhero film with real ideas. · PG-13 · age 12+ (Common Sense Media). Long, bloody hand-to-hand fights and battles; some cold-blooded killings.
+- [ ] Men in Black · 1997 · Will Smith, Tommy Lee Jones · A New York policeman joins a secret agency that manages the aliens living on Earth. Quick, silly and short. · PG-13 · age 12+ (Common Sense Media). Science-fiction violence with gross creatures, frequent swearing, a few scary scenes.
+- [ ] Sister Act · 1992 · Whoopi Goldberg, Maggie Smith · A lounge singer hides from gangsters in a convent and turns its hopeless choir into a sensation. Pure delight. · PG · age 10+ (Common Sense Media). Some swearing, a murder off screen, drinking and smoking in a casino.
+- [ ] Remember the Titans · 2000 · Denzel Washington, Will Patton · 1971: a Black coach takes over a newly mixed high-school American football team in Virginia. Also fits Sports and History. · PG · age 10+ (Common Sense Media). Racial slurs, fistfights, a brick through a family's window, a car accident.
+- [ ] Akeelah and the Bee · 2006 · Keke Palmer, Laurence Fishburne, Angela Bassett · An 11-year-old girl from South Los Angeles works her way to the national spelling contest. Warm, and good for children. · PG · age 8+ (Common Sense Media). A little swearing, bullying, the deaths of loved ones in the background.
+- [ ] Soul · 2020 · Voices: Jamie Foxx, Tina Fey · A music teacher who dreams of playing jazz falls down a manhole on his big day and has to find his way back to his body. A Pixar cartoon. · PG · age 8+ (Common Sense Media). The hero seems to have died, which may confuse small children; big questions about life.
+
+## 🎌 8. Japanese films and anime
 Anime first, then live-action films. Each title is given in English, with the Japanese title under it in Latin letters and in Japanese. Your Name (Kimi no Na wa), the owner's favorite, is under My favorites.
 
 - [ ] Weathering with You · 2019 · Anime by Makoto Shinkai, the director of Your Name · A runaway boy in rainy Tokyo meets a girl who can bring out the sun. The natural next film after Your Name. · ⚠️ PG-13 · age 13+ (Common Sense Media). Suggestive material, a gun, some strong language; teenagers living alone.
@@ -119,30 +138,36 @@ Anime first, then live-action films. Each title is given in English, with the Ja
 - [ ] Seven Samurai · 1954 · Toshiro Mifune, Takashi Shimura; directed by Akira Kurosawa · Poor farmers hire seven masterless samurai to defend their village. The film many later action films copied. Three and a half hours, black and white. · ⚠️ Not rated · age 13+ (Common Sense Media). Long battles, killings, a child taken hostage, mentions of rape. Three and a half hours.
 - [ ] Perfect Days · 2023 · Koji Yakusho; directed by Wim Wenders · A man who cleans Tokyo's public toilets lives a small, orderly, contented life. Quiet delight, not laughs. · PG · age 12+ (Common Sense Media). Brief male nudity in a bathhouse; smoking and beer.
 
-## ⭐ 8. My favorites
+## ⭐ 9. My favorites
 The owner's own favorites, from any category: Your Name (Kimi no Na wa) and Moneyball so far.
 
 - [x] Your Name · 2016 · Anime by Makoto Shinkai · A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made. · PG · age 12+ (Common Sense Media). Body-swap touching jokes; a disaster with many deaths. — note: My favorite.
 - [x] Moneyball · 2011 · Brad Pitt, Jonah Hill · A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling. · PG-13 · age 12+ (Common Sense Media). A few strong words; a man who throws things when he is angry. — note: My favorite so far.
 
-## ⚠️ 9. Concerns to know about
-Checked on 12 Dec 2026: 66 of the 70 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film.
+## ⚠️ 10. Concerns to know about
+Checked on 12 Dec 2026: 81 of the 85 films were looked up on Common Sense Media, a US non-profit that reviews films for parents. Each film's row shows the official US rating, the age Common Sense Media suggests, and what is actually in the film.
 
 #### How to read the age guide
 - The first part (G, PG, PG-13, R) is the official US rating. G is for everyone; PG means some parts may not suit small children; PG-13 means some parts may not suit under-13s; R means under-17s need an adult.
 - 'age 8+' is Common Sense Media's own suggestion. It is an opinion, and often stricter than the official rating. Click '[parents' guide]' on a row to read its reasons. ([source](https://www.commonsensemedia.org/movie-reviews/elf))
-- ⚠️ marks 18 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.
-- If the youngest viewer is about 8, the films marked age 8+ or lower are the safe ones. There are 22: Elf, Night at the Museum, Wonka, Daddy Day Care, Paddington 2, Cool Runnings, Fantastic Mr. Fox, The Mitchells vs. the Machines, Inside Out, Inside Out 2, Shrek, Shrek 2, Mulan, Zootopia, Toy Story, The Incredibles, Kung Fu Panda, The Lego Movie, Wallace & Gromit: The Curse of the Were-Rabbit, Kiki's Delivery Service, My Neighbor Totoro, Howl's Moving Castle.
+- ⚠️ marks 27 films that are rated R or that Common Sense Media puts at age 13 or older. They are not family-night films when younger children are watching.
+- If the youngest viewer is about 8, the films marked age 8+ or lower are the safe ones. There are 24: Elf, Night at the Museum, Wonka, Daddy Day Care, Paddington 2, Cool Runnings, Fantastic Mr. Fox, The Mitchells vs. the Machines, Inside Out, Inside Out 2, Shrek, Shrek 2, Mulan, Zootopia, Toy Story, The Incredibles, Kung Fu Panda, The Lego Movie, Wallace & Gromit: The Curse of the Were-Rabbit, Akeelah and the Bee, Soul, Kiki's Delivery Service, My Neighbor Totoro, Howl's Moving Castle.
 
 #### The ⚠️ films
 | Film | US rating | Suggested age | Source |
 |---|---|---|---|
+| Boyz n the Hood | R | 17+ |  |
 | The Big Short | R | 16+ |  |
 | Glory | R | 16+ |  |
+| Above the Rim | R | 16+ |  |
+| Bad Boys | R | 16+ |  |
+| Friday | R | 16+ |  |
+| Do the Right Thing | R | 16+ |  |
 | Terminator 2: Judgment Day | R | 15+ |  |
 | Beverly Hills Cop | R | 15+ |  |
 | The Golden Child | PG-13 | 15+ |  |
 | Oppenheimer | R | 15+ |  |
+| Coming to America | R | 15+ |  |
 | The Social Network | PG-13 | 14+ |  |
 | Demon Slayer: Mugen Train | R | 14+ |  |
 | Rush Hour | PG-13 | 13+ |  |
@@ -152,6 +177,9 @@ Checked on 12 Dec 2026: 66 of the 70 films were looked up on Common Sense Media,
 | Forrest Gump | PG-13 | 13+ |  |
 | Mr. Baseball | PG-13 | 13+ |  |
 | Bend It Like Beckham | PG-13 | 13+ |  |
+| The Nutty Professor | PG-13 | 13+ |  |
+| Dreamgirls | PG-13 | 13+ |  |
+| King Richard | PG-13 | 13+ |  |
 | Weathering with You | PG-13 | 13+ |  |
 | Summer Wars | PG | 13+ |  |
 | Seven Samurai | Not rated | 13+ |  |
@@ -160,12 +188,13 @@ Checked on 12 Dec 2026: 66 of the 70 films were looked up on Common Sense Media,
 - A low rating does not always mean a mild film. The Golden Child is PG-13 but suggested for 15 and up; All the President's Men and Summer Wars are PG but suggested for 13 and up. ([source](https://www.commonsensemedia.org/movie-reviews/the-golden-child))
 - Films from before 1984 can be rougher than their rating, because PG-13 did not exist yet. Raiders of the Lost Ark is PG and ends with gory deaths. ([source](https://www.commonsensemedia.org/movie-reviews/indiana-jones-and-the-raiders-of-the-lost-ark))
 - Home Alone is suggested for 10 and up, mainly for the amount of slapstick violence. Many families watch it earlier. ([source](https://www.commonsensemedia.org/movie-reviews/home-alone))
-- Eddie Murphy's most famous comedies are for adults. Beverly Hills Cop is rated R; so are Coming to America, Trading Places and 48 Hrs., which are not on this list. His family films are a different person on screen: Shrek, Mulan and Daddy Day Care are fine; Dr. Dolittle is PG-13 and crude. ([source](https://www.commonsensemedia.org/movie-reviews/beverly-hills-cop))
+- Eddie Murphy's most famous comedies are for adults. Beverly Hills Cop and Coming to America are rated R (Trading Places and 48 Hrs., not on this list, are too). His family films are a different person on screen: Shrek, Mulan and Daddy Day Care are fine; Dr. Dolittle is PG-13 and crude. ([source](https://www.commonsensemedia.org/movie-reviews/beverly-hills-cop))
+- The Black cinema chapter is the most adult on the page: six of its fifteen films are rated R, and three more are suggested for 13 and older. Sister Act, Remember the Titans, Akeelah and the Bee and Soul are the family choices there. ([source](https://www.commonsensemedia.org/movie-reviews/boyz-n-the-hood))
 - Older comedies contain jokes about race, women and gay people that many viewers now find uncomfortable. Rush Hour, Beverly Hills Cop and Mr. Baseball (stereotypes about Japanese people) are examples. ([source](https://www.commonsensemedia.org/movie-reviews/mr-baseball))
 - Terminator 2 is rated R and suggested for 15 and up: a film to watch again yourself before deciding about the children. ([source](https://www.commonsensemedia.org/movie-reviews/terminator-2-judgment-day))
 - Most of the films on this page are suggestions (opinions). Taste in comedy is personal: remove anything that does not make you laugh.
 
-## 🔗 10. Related pages on this site
+## 🔗 11. Related pages on this site
 - Reading list: the books behind the stories on this site ([source](https://anishimori123.github.io/News/agents/reading-list.html))
 
 ## ❓ Not verified / sources disagree
