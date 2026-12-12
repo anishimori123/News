@@ -3,7 +3,7 @@
 > The owner's film list in eight categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.
 
 **Last updated:** 2026-12-12  
-**📌 Status:** Started 12 Dec 2026. 69 films in eight categories, most of them Claude's suggestions. Seen so far: Your Name (the owner's favorite), Moneyball (favorite sports film so far) and F1 ('was good'). Tick a film when you have seen it and leave a comment.
+**📌 Status:** Started 12 Dec 2026. 69 films in eight categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball (favorite sports film so far) and F1 ('was good'). Tick a film when you have seen it and leave a comment.
 
 🖨️ **Colour web page:** `docs/agents/movies-list.html`
 
@@ -12,13 +12,13 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 ## Quick facts
 | Item | Detail |
 |---|---|
-| Films listed | 69: Claude's suggestions from 12 Dec 2026, plus F1 and Your Name, which the owner added. Seen so far: F1, Moneyball and Your Name. Seven are Eddie Murphy films |
-| Who chose them | Claude, as suggestions. They are opinions, not facts. Say 'remove' or 'move' and it is done |
+| Films listed | 69: suggestions added on 12 Dec 2026, plus F1 and Your Name, which the owner added. Seen so far: F1, Moneyball and Your Name. Seven are Eddie Murphy films |
+| Who chose them | Most are suggestions, not the owner's own picks. They are opinions, not facts, and any of them can be removed or moved |
 | Categories | Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · Japanese films and anime · My favorites |
-| How to add a film | Tell Claude the title and the category. It checks the title and year before adding |
+| How to add a film | Ask in the chat with the title and the category. The title and year are checked before it is added |
 | How to filter | Two ways. The Filter box at the top searches every chapter at once (type an actor's name, a title or any word). Under each column heading there is also a small filter for that column only: Seen or Not seen, Film, Year, Main actors, What it is about, Age guide, and My note. 'Clear filters' shows everything again |
 | How to mark a film as seen | Tick its box and type a comment. This is saved in your browser on that device only |
-| How to keep ticks for good | Press 'Copy my ticks and notes' and paste the text to Claude. It then saves them on the site, so they show on every device |
+| How to keep ticks for good | Press 'Copy my ticks and notes' and paste the text into your chat. They are then saved on the site, so they show on every device |
 | Where to watch | Each film has search links: 'Where is it streaming?' (JustWatch, a free site that shows which service has a film today, including HBO Max and Netflix), Netflix and YouTube. They are searches, not promises: films move between services every month. 💲 On YouTube most films cost money to rent or buy; YouTube Premium only removes adverts and does not include films |
 | What a film looks like | Click '[source]' next to a title to open the film's Wikipedia page, which shows its poster. '▶ Trailer' and '🖼 Original poster' in the 'Find it' column are one click too. No pictures are kept on this page |
 
@@ -71,7 +71,7 @@ American history, in the order the events happened, from 1776 to the 1970s. A fi
 ## 🏅 5. Sports
 Sports films chosen for laughs and warmth, not for accuracy.
 
-- [x] F1 · 2025 · Brad Pitt, Damson Idris, Kerry Condon, Javier Bardem · A retired driver returns to Formula One to help a struggling team and its young star. Filmed at real race weekends. (Also sold as 'F1: The Movie'.) · PG-13. Swearing and crashes. — note: Saw it recently. It was good. (told to Claude, 12 Dec 2026)
+- [x] F1 · 2025 · Brad Pitt, Damson Idris, Kerry Condon, Javier Bardem · A retired driver returns to Formula One to help a struggling team and its young star. Filmed at real race weekends. (Also sold as 'F1: The Movie'.) · PG-13. Swearing and crashes. — note: Saw it recently. It was good.
 - [ ] Cool Runnings · 1993 · John Candy, Leon, Doug E. Doug · Four Jamaicans who have never seen snow enter the Winter Olympics in a bobsled. Loosely based on a real team. · PG.
 - [ ] Mr. Baseball · 1992 · Tom Selleck, Ken Takakura · A fading American star is sent to play in Japan for the Chunichi Dragons and clashes with his manager. The reverse of the stories on this site. · PG-13. Some swearing and a little nudity.
 - [ ] The Sandlot · 1993 · Tom Guiry, Mike Vitar, James Earl Jones · A summer of neighbourhood baseball in 1962 and a ball lost behind a fence guarded by a huge dog. · PG. Some old-fashioned name-calling.
@@ -120,14 +120,14 @@ Anime first, then live-action films. Each title is given in English, with the Ja
 ## ⭐ 8. My favorites
 The owner's own favorites, from any category: Your Name (Kimi no Na wa) and Moneyball so far.
 
-- [x] Your Name · 2016 · Anime by Makoto Shinkai · A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made. · PG. Some body-swap humour. — note: My favorite. (told to Claude, 12 Dec 2026)
-- [x] Moneyball · 2011 · Brad Pitt, Jonah Hill · A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling. · PG-13. Some swearing. A sports film and a film about data. — note: My favorite so far. (told to Claude, 12 Dec 2026)
+- [x] Your Name · 2016 · Anime by Makoto Shinkai · A Tokyo boy and a country girl keep waking up in each other's bodies, and then something larger separates them. One of the most successful Japanese films ever made. · PG. Some body-swap humour. — note: My favorite.
+- [x] Moneyball · 2011 · Brad Pitt, Jonah Hill · A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling. · PG-13. Some swearing. A sports film and a film about data. — note: My favorite so far.
 
 ## ⚠️ 9. Concerns to know about
 - Eddie Murphy's most famous comedies are for adults. Beverly Hills Cop is rated R; so are Coming to America, Trading Places and 48 Hrs., which are not on this list because there is no grown-up comedy category yet. ([source](https://en.wikipedia.org/wiki/Eddie_Murphy_filmography))
 - His family films are a different person on screen: Shrek, Mulan and Daddy Day Care are safe; Dr. Dolittle is ruder than its poster suggests. ([source](https://en.wikipedia.org/wiki/Eddie_Murphy_filmography))
 - Older comedies (1980s and 1990s) contain jokes about race, women and gay people that many viewers now find uncomfortable. Rush Hour and Beverly Hills Cop are examples.
-- These are one assistant's suggestions (my opinion). Taste in comedy is personal: remove anything that does not make you laugh.
+- These are suggestions (opinions). Taste in comedy is personal: remove anything that does not make you laugh.
 
 ## 🔗 10. Related pages on this site
 - Reading list: the books behind the stories on this site ([source](https://anishimori123.github.io/News/agents/reading-list.html))

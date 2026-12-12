@@ -712,8 +712,8 @@ tr.seen td{background:rgba(27,175,122,.10)}
       if(box.checked||note.value.trim()) out.push('- '+tr.getAttribute('data-name')+' | '+(box.checked?'seen':'not seen')+(note.value.trim()?' | note: '+note.value.trim():'')); });
     if(out.length===1) out.push('(nothing ticked yet)');
     var text=out.join('\\n'), m=document.getElementById('chkmsg'), ta=document.getElementById('chkout');
-    function show(){ ta.style.display='block'; ta.value=text; ta.focus(); ta.select(); m.textContent='Copy the text in the box, then paste it to Claude.'; }
-    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(function(){ m.textContent='Copied. Paste it to Claude to save it on the site for good.'; }, show); } else { show(); }
+    function show(){ ta.style.display='block'; ta.value=text; ta.focus(); ta.select(); m.textContent='Copy the text in the box, then paste it into your chat.'; }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(function(){ m.textContent='Copied. Paste it into your chat to save it on the site for good.'; }, show); } else { show(); }
   });
 })();
 </script>"""
@@ -770,7 +770,7 @@ def checklist_html(part):
 
 
 CHECK_BAR = ('<div class="chkbar"><b>✅ How the ticks work:</b> tick a box or type a comment and it is saved in this browser on this device only. '
-             'To keep it on the site for good (and see it on your phone too), press the button and paste the text to Claude.<br><br>'
+             'To keep it on the site for good (and see it on your phone too), press the button and paste the text into your chat.<br><br>'
              '<button id="chkcopy" type="button">📋 Copy my ticks and notes</button><span id="chkmsg" class="small"></span><br><br>'
              '<label for="chkfilter"><b>🔎 Filter:</b></label> <input id="chkfilter" type="search" class="note" style="width:min(100%,360px);min-height:0" placeholder="Type an actor, a title or any word"> '
              '<button id="chkclear" type="button">Clear filters</button><span id="chkcount" class="small"></span>'

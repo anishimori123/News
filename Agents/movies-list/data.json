@@ -5,16 +5,16 @@
  "home_section": "Reading/Movies list",
  "order": 12,
  "updated": "2026-12-12",
- "status": "Started 12 Dec 2026. 69 films in eight categories, most of them Claude's suggestions. Seen so far: Your Name (the owner's favorite), Moneyball (favorite sports film so far) and F1 ('was good'). Tick a film when you have seen it and leave a comment.",
+ "status": "Started 12 Dec 2026. 69 films in eight categories, most of them suggestions. Seen so far: Your Name (the owner's favorite), Moneyball (favorite sports film so far) and F1 ('was good'). Tick a film when you have seen it and leave a comment.",
  "summary": "The owner's film list in eight categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons, Japanese films and anime, and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.",
  "quick_facts": [
   [
    "Films listed",
-   "69: Claude's suggestions from 12 Dec 2026, plus F1 and Your Name, which the owner added. Seen so far: F1, Moneyball and Your Name. Seven are Eddie Murphy films"
+   "69: suggestions added on 12 Dec 2026, plus F1 and Your Name, which the owner added. Seen so far: F1, Moneyball and Your Name. Seven are Eddie Murphy films"
   ],
   [
    "Who chose them",
-   "Claude, as suggestions. They are opinions, not facts. Say 'remove' or 'move' and it is done"
+   "Most are suggestions, not the owner's own picks. They are opinions, not facts, and any of them can be removed or moved"
   ],
   [
    "Categories",
@@ -22,7 +22,7 @@
   ],
   [
    "How to add a film",
-   "Tell Claude the title and the category. It checks the title and year before adding"
+   "Ask in the chat with the title and the category. The title and year are checked before it is added"
   ],
   [
    "How to filter",
@@ -34,7 +34,7 @@
   ],
   [
    "How to keep ticks for good",
-   "Press 'Copy my ticks and notes' and paste the text to Claude. It then saves them on the site, so they show on every device"
+   "Press 'Copy my ticks and notes' and paste the text into your chat. They are then saved on the site, so they show on every device"
   ],
   [
    "Where to watch",
@@ -63,7 +63,7 @@
       "What it is about",
       "Age guide and concerns"
      ],
-     "empty": "No films yet. Tell Claude a title to add it here.",
+     "empty": "No films yet.",
      "items": [
       {
        "id": "elf",
@@ -186,7 +186,7 @@
       "What it is about",
       "Age guide and concerns"
      ],
-     "empty": "No films yet. Tell Claude a title to add it here.",
+     "empty": "No films yet.",
      "items": [
       {
        "id": "beverly-hills-cop",
@@ -287,7 +287,7 @@
       "What it is about",
       "Age guide and concerns"
      ],
-     "empty": "No films yet. Tell Claude a title to add it here.",
+     "empty": "No films yet.",
      "items": [
       {
        "id": "hidden-figures",
@@ -489,7 +489,7 @@
       "What it is about",
       "Age guide and concerns"
      ],
-     "empty": "No films yet. Tell Claude a title to add it here.",
+     "empty": "No films yet.",
      "items": [
       {
        "id": "f1",
@@ -502,7 +502,7 @@
        ],
        "url": "https://en.wikipedia.org/wiki/F1_(film)",
        "done": true,
-       "note": "Saw it recently. It was good. (told to Claude, 12 Dec 2026)"
+       "note": "Saw it recently. It was good."
       },
       {
        "id": "cool-runnings",
@@ -986,7 +986,7 @@
       "What it is about",
       "Age guide and concerns"
      ],
-     "empty": "Empty on purpose: these are your own picks. Tell Claude a title, or say which films above belong here.",
+     "empty": "Empty on purpose: these are your own picks.",
      "items": [
       {
        "id": "your-name-kimi-no-na-wa",
@@ -999,7 +999,7 @@
        ],
        "url": "https://en.wikipedia.org/wiki/Your_Name",
        "done": true,
-       "note": "My favorite. (told to Claude, 12 Dec 2026)",
+       "note": "My favorite.",
        "alt": "Kimi no Na wa · 君の名は。"
       },
       {
@@ -1013,7 +1013,7 @@
        ],
        "url": "https://en.wikipedia.org/wiki/Moneyball_(film)",
        "done": true,
-       "note": "My favorite so far. (told to Claude, 12 Dec 2026)"
+       "note": "My favorite so far."
       }
      ],
      "find_links": true
@@ -1041,7 +1041,7 @@
        null
       ],
       [
-       "These are one assistant's suggestions (my opinion). Taste in comedy is personal: remove anything that does not make you laugh.",
+       "These are suggestions (opinions). Taste in comedy is personal: remove anything that does not make you laugh.",
        null
       ]
      ]

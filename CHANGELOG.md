@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.70** | 2026-12-12 |  | Movies list: the word "Claude" removed from the page, including the notes on films the owner has seen. | 26 | 158,248 | about 5 minutes (no helpers) |
 | **v0.4.69** | 2026-12-12 |  | Movies list: Japanese titles added under the 17 Japanese films (for example Your Name: Kimi no Na wa · 君の名は。). | 26 | 158,258 | about 5 minutes (no helpers) |
 | **v0.4.68** | 2026-12-12 |  | Movies list: a filter under every column heading (Seen?, Film, Year, Main actors, What it is about, Age guide, My note). | 26 | 158,264 | about 10 minutes (no helpers) |
 | **v0.4.67** | 2026-12-12 |  | Movies list: the coloured "video box" tiles and symbols were removed; each film is a plain title with its source link again. | 26 | 158,228 | about 5 minutes (no helpers) |
@@ -107,6 +108,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.70 — 2026-12-12
+**Summary:** Movies list: the word "Claude" removed from the page, including the notes on films the owner has seen.  
+**Pages on site:** 26  
+**Words on site:** 158248  
+**Time spent:** about 5 minutes (no helpers)
+
+**What changed**
+- Notes now read simply "My favorite so far." and "Saw it recently. It was good." without "(told to Claude, ...)".
+- Help texts say "paste the text into your chat" and "suggestions" instead of naming the assistant.
+- Other pages of the site were not changed.
+
+**Why**
+- The owner asked for that wording to be removed.
 
 ## v0.4.69 — 2026-12-12
 **Summary:** Movies list: Japanese titles added under the 17 Japanese films (for example Your Name: Kimi no Na wa · 君の名は。).  
