@@ -1,0 +1,201 @@
+{
+ "id": "movies-list",
+ "name": "Movies list",
+ "emoji": "🎬",
+ "home_section": "Reading/Movies list",
+ "order": 12,
+ "updated": "2026-12-12",
+ "status": "Started 12 Dec 2026 with five empty categories. No films have been added yet: the owner chooses them.",
+ "summary": "The owner's film list in five categories: Fun with Kids, Adventure/Action, Learning, Sports and My favorites. Each row will say what the film is about, an age guide, whether it has been watched, and a short note.",
+ "quick_facts": [
+  [
+   "Films listed",
+   "0"
+  ],
+  [
+   "Categories",
+   "Fun with Kids · Adventure/Action · Learning · Sports · My favorites"
+  ],
+  [
+   "How to add a film",
+   "Tell Claude the title and the category. It checks the title and year before adding"
+  ],
+  [
+   "Cost",
+   "💲 Renting or streaming a film usually costs money. Free options: your public library's DVDs or its streaming app"
+  ]
+ ],
+ "sections": [
+  {
+   "emoji": "👨‍👩‍👧",
+   "title": "Fun with Kids",
+   "intro": "Films to watch together as a family.",
+   "parts": [
+    {
+     "kind": "table",
+     "heading": null,
+     "headers": [
+      "Film",
+      "Year",
+      "What it is about",
+      "Age guide",
+      "Watched?",
+      "My note"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "(no films yet)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "emoji": "🗺️",
+   "title": "Adventure/Action",
+   "intro": "Adventure and action films.",
+   "parts": [
+    {
+     "kind": "table",
+     "heading": null,
+     "headers": [
+      "Film",
+      "Year",
+      "What it is about",
+      "Age guide",
+      "Watched?",
+      "My note"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "(no films yet)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "emoji": "🎓",
+   "title": "Learning",
+   "intro": "Films and documentaries that teach something.",
+   "parts": [
+    {
+     "kind": "table",
+     "heading": null,
+     "headers": [
+      "Film",
+      "Year",
+      "What it is about",
+      "Age guide",
+      "Watched?",
+      "My note"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "(no films yet)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "emoji": "🏅",
+   "title": "Sports",
+   "intro": "Sports films and documentaries. A film that helps with a page on this site will link to that page.",
+   "parts": [
+    {
+     "kind": "table",
+     "heading": null,
+     "headers": [
+      "Film",
+      "Year",
+      "What it is about",
+      "Age guide",
+      "Watched?",
+      "My note"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "(no films yet)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "emoji": "⭐",
+   "title": "My favorites",
+   "intro": "The owner's own favorites, from any category.",
+   "parts": [
+    {
+     "kind": "table",
+     "heading": null,
+     "headers": [
+      "Film",
+      "Year",
+      "What it is about",
+      "Age guide",
+      "Watched?",
+      "My note"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "(no films yet)",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "emoji": "🔗",
+   "title": "Related pages on this site",
+   "parts": [
+    {
+     "kind": "list",
+     "heading": null,
+     "rows": [
+      [
+       "Reading list: the books behind the stories on this site",
+       "https://anishimori123.github.io/News/agents/reading-list.html"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -40,11 +40,12 @@ Singers, producers and record labels: how they grew up, who opened the door, who
 
 ## 📚 Reading/Movies list
 
-Books (and later films) that explain the stories on this site. The page still lives in `Agents/reading-list/`; its data file sets `"home_section": "Reading/Movies list"`, which places it under this heading on the home page.
+Books (and later films) that explain the stories on this site. The pages live in `Agents/reading-list/` and `Agents/movies-list/`; each data file sets `"home_section": "Reading/Movies list"`, which places it under this heading on the home page.
 
 | Page | What it is | Updated |
 |---|---|---|
 | 📚 [Reading list](reading-list/README.md) | Books behind the stories: Robert Whiting's baseball and Japan books, with Japanese editions, renamed titles and a 'Read?' column | 2026-11-27 |
+| 🎬 [Movies list](movies-list/README.md) | Films in five categories: Fun with Kids, Adventure/Action, Learning, Sports, My favorites. Empty until the owner names films | 2026-12-12 |
 
 Rules for this folder:
 - Professional role and public sources only.

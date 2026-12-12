@@ -62,6 +62,7 @@ None found about Whiting himself (27 Nov 2026; not searched in depth).
 - Don Nomura: the agent at the centre of the 1999 book. ([source](https://anishimori123.github.io/News/agents/don-nomura.html))
 - Shawn Novak: reported to be a friend of Whiting's (rumour). ([source](https://anishimori123.github.io/News/agents/shawn-novak.html))
 - Teruaki Sato: the 2026 version of the same fight between a player's wish and a club's rights. ([source](https://anishimori123.github.io/News/sports/baseball/teruaki-sato.html))
+- Movies list: films in five categories ([source](https://anishimori123.github.io/News/agents/movies-list.html))
 
 ## ❓ Not verified / sources disagree
 - Prices and what is in stock: not checked; they change. One US shop listed The Samurai Way of Baseball at a $21.99 list price.
