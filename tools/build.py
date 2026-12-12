@@ -669,7 +669,9 @@ def parts_html(parts):
 CHECK_JS = """<style>
 .chk{width:1.4rem;height:1.4rem;cursor:pointer}.note{width:100%;min-width:180px;min-height:2.6rem;font:inherit;padding:6px;border:1px solid #c9c7c0;border-radius:6px;box-sizing:border-box}
 .chkbar{margin:14px 0;padding:12px 14px;border:1px solid #c9c7c0;border-radius:8px}.chkbar button{font:inherit;padding:6px 12px;cursor:pointer;margin-right:8px}
-tr.seen td{background:rgba(27,175,122,.10)}@media print{.chkbar{display:none}}
+tr.seen td{background:rgba(27,175,122,.10)}
+.vbox{width:92px;height:128px;border-radius:5px;padding:7px 7px 8px 9px;box-sizing:border-box;color:#fff;display:flex;flex-direction:column;justify-content:space-between;border-left:9px solid rgba(0,0,0,.38);box-shadow:3px 3px 0 rgba(0,0,0,.22);margin-bottom:8px;overflow:hidden}
+.vbox .y{font-size:.62rem;letter-spacing:.08em;opacity:.9}.vbox .e{font-size:2.3rem;line-height:1;text-align:center}.vbox .t{font-size:.63rem;font-weight:700;line-height:1.15;max-height:2.4em;overflow:hidden}@media print{.chkbar{display:none}}
 </style><script>
 (function(){
   var KEY='news-checklist-v1', mem={};
@@ -717,6 +719,9 @@ def find_links(title, year):
             f'<a href="https://www.google.com/search?tbm=isch&amp;q={qy}+original+movie+poster" target="_blank" rel="noopener">🖼 Original poster</a>')
 
 
+VBOX_COLORS = ["#1f4e8c", "#8c2f39", "#2d6a4f", "#6a4c93", "#b5651d", "#0b7285", "#5c3d2e", "#3a3a5c", "#9c2c6e", "#34623f"]
+
+
 def checklist_html(part):
     """A list the reader can tick (part kind "checklist"): a checkbox and a note box per row.
     Ticks and notes typed on the page are kept in that browser only. "done" and "note" in the data file are the
@@ -730,8 +735,11 @@ def checklist_html(part):
         cells = [E(c) for c in it["cells"]]
         if it.get("url"):
             cells[0] += " " + link("[source]", it["url"])
-        if it.get("icon"):  # a plain emoji chosen for the row; never a poster or a still from the film
-            cells[0] = f'<span style="font-size:1.9rem;line-height:1" aria-hidden="true">{E(it["icon"])}</span><br>' + cells[0]
+        if it.get("icon"):  # our own "video box" tile: a colour, an emoji, the title and year. Never a poster or a still from the film
+            col = VBOX_COLORS[sum(ord(ch) for ch in it["id"]) % len(VBOX_COLORS)]
+            year = E(it["cells"][1]) if len(it["cells"]) > 1 else ""
+            cells[0] = (f'<div class="vbox" style="background:{col}" aria-hidden="true"><span class="y">{year}</span>'
+                        f'<span class="e">{E(it["icon"])}</span><span class="t">{E(it["cells"][0])}</span></div>' + cells[0])
         key = f'{part["key"]}:{it["id"]}'
         rows.append(f'<tr data-ck="{E(key)}" data-name="{E(it["cells"][0])}"><td><input type="checkbox" class="chk" aria-label="Seen: {E(it["cells"][0])}"{" checked" if it.get("done") else ""}></td>'
                     + "".join(f"<td>{c}</td>" for c in cells)
