@@ -57,7 +57,7 @@ Films that teach something about science, computers, data or money while still b
 - [ ] The Social Network · 2010 · Jesse Eisenberg, Andrew Garfield, Justin Timberlake · How a student's coding project became Facebook, and the fights over who owned it. · ⚠️ PG-13 · age 14+ (Common Sense Media). Sexual content, drinking and drugs, strong language. A drama, not a documentary: some of it is invented.
 - [ ] The Big Short · 2015 · Christian Bale, Steve Carell, Ryan Gosling · A few traders see the 2008 housing crash coming. It stops to explain financial words with jokes. · ⚠️ R · age 16+ (Common Sense Media). Constant strong language, strip-club scenes with nudity, heavy drinking. A film, not advice on trading.
 
-## 🇺🇸 4. History
+## 🗽 4. History
 American history, in the order the events happened, from 1776 to the 1970s. A film is a story, not a textbook: each one changes details, so treat it as a way in and check what surprises you. Hidden Figures and Apollo 13 (under Learning) are American history too.
 
 - [ ] Hamilton · 2020 · Lin-Manuel Miranda, Leslie Odom Jr., Daveed Diggs · 1776–1804: the founding of the United States told as a hip-hop stage musical, filmed in the theatre. Fast, funny and moving; some events are simplified. · PG-13 · age 11+ (Common Sense Media). An affair, strong language, duels and war; slavery is played down.

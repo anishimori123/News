@@ -494,7 +494,7 @@ First-hand accounts only. Humour, Marine discipline and 'one-take' stories are o
 | A church manner under hard words | NPR: a rich voice that made harsh lyrics sound less dangerous. | 🟡 | [link](https://www.npr.org/sections/therecord/2011/03/17/134597595/remembering-nate-dogg-hip-hops-hook-man) |
 | Where the gift came from | Sources point only to gospel choir training from early childhood and the singers he copied. Nobody claims more than that, and neither does this page. | ✅ | [link](https://www.vice.com/en/article/how-v11n7/) |
 
-## 🇯🇵 19. The Japan link: Okinawa, and what Japanese sources say
+## 🗾 19. The Japan link: Okinawa, and what Japanese sources say
 Checked because the site's owner is Japanese and because the Okinawa story is repeated everywhere. The record is thinner than the story.
 
 | Topic | Finding | How sure | Source |

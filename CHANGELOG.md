@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.73** | 2026-12-12 |  | Fixed two chapter icons that showed as the letters "US" and "JP" on Windows. | 26 | 160,884 | about 5 minutes (no helpers) |
 | **v0.4.72** | 2026-12-12 |  | Movies list: new chapter "Black cinema" with 17 films, starting with the ones the owner named (Above the Rim, Bad Boys, Boyz n the Hood, then Friday After Next and High School High); 87 films in all. | 26 | 160,884 | about 15 minutes (no helpers; 15 page look-ups) |
 | **v0.4.71** | 2026-12-12 |  | Movies list: age guides checked for 66 of 70 films, a plain "what is in it" line for every film, and Terminator 2 added as seen. | 26 | 159,557 | about 25 minutes (no helpers; about 75 page look-ups) |
 | **v0.4.70** | 2026-12-12 |  | Movies list: the word "Claude" removed from the page, including the notes on films the owner has seen. | 26 | 158,248 | about 5 minutes (no helpers) |
@@ -110,6 +111,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.73 — 2026-12-12
+**Summary:** Fixed two chapter icons that showed as the letters "US" and "JP" on Windows.  
+**Pages on site:** 26  
+**Words on site:** 160884  
+**Time spent:** about 5 minutes (no helpers)
+
+**What changed**
+- Movies list, chapter 4 "History": the flag icon was replaced with 🗽.
+- Nate Dogg page, "The Japan link" chapter: the flag icon was replaced with 🗾.
+- Reason: Windows does not draw country-flag emoji; it shows the two country letters instead. Other pages of the site still use flags inside their tables.
+
+**Why**
+- The owner saw "US 4. History" on his Windows PC.
 
 ## v0.4.72 — 2026-12-12
 **Summary:** Movies list: new chapter "Black cinema" with 17 films, starting with the ones the owner named (Above the Rim, Bad Boys, Boyz n the Hood, then Friday After Next and High School High); 87 films in all.  
