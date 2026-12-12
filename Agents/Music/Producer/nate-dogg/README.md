@@ -1,4 +1,4 @@
-# 🎤 Nate Dogg (ネイト・ドッグ)
+# 🎤 Nate Dogg
 
 > The 'King of Hooks': the Long Beach singer (Nathaniel Dwayne Hale, 1969–2011) whose calm choruses sat on many of the biggest rap songs of 1992–2006, from 'Regulate' to '21 Questions'. How he grew up, who discovered him, every hit, who he worked with, where the money went, his troubles, his friends, and whether he had an enemy.
 

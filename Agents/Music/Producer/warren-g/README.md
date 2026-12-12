@@ -1,4 +1,4 @@
-# 🚪 Warren G (ウォーレン・G)
+# 🚪 Warren G
 
 > Rapper and record producer from Long Beach, and the gateway person in Nate Dogg's story: school-age friend, bandmate in 213, stepbrother of Dr. Dre, the one who played the tape, and the producer of 'Regulate'. Left out of Death Row Records, he built his own career at Def Jam and still holds Nate Dogg's unreleased songs.
 

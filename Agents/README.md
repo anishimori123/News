@@ -21,23 +21,23 @@ The people behind the moves: football and baseball agents, and how Japanese play
 | 🗽 [Japanese players at the Yankees ヤンキースの日本人選手](japanese-players-yankees/README.md) | Baseball topic: how the Yankees treated Irabu, Matsui, Igawa, Kuroda, Ichiro, Igarashi and Tanaka; charts, agents, the stars who said no, and what a Japanese player needs to survive in America | 2026-12-01 |
 | 🫂 [Who gets a player to 100%? 海外で戦う日本人選手を支える人たち](support-circle/README.md) | Topic: mentors, daily companions, family and agents around about 35 Japanese athletes abroad; what agents really do; the interpreter as bridge or wall; soccer comparison; what research says | 2026-12-01 |
 
-## 🎮 Programming › Games
+## 🎮 Programming/Games
 
 Games and the companies that build them: how they started, how they make money, how they are programmed, and what parents should know. Pages live in `Agents/Programming/Games/<id>/data.json`.
 
 | Page | What it is | Updated |
 |---|---|---|
-| 🎮 [Fortnite and Epic Games フォートナイト](Programming/Games/fortnite/README.md) | The free game that became a platform: Tim Sweeney, milestones, money and owners, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes | 2026-12-05 |
+| 🎮 [Fortnite and Epic Games](Programming/Games/fortnite/README.md) | The free game that became a platform: Tim Sweeney, milestones, money and owners, 2026 strategy, addiction science and court cases, a parents' guide, the creator economy, and a fact-check of AI-written notes | 2026-12-05 |
 
-## 🎤 Music › Producer
+## 🎤 Music/Producer
 
 Singers, producers and record labels: how they grew up, who opened the door, who they worked with, and where the money went. Pages live in `Agents/Music/Producer/<id>/data.json`.
 
 | Page | What it is | Updated |
 |---|---|---|
-| 🎤 [Nate Dogg ネイト・ドッグ](Music/Producer/nate-dogg/README.md) | The 'King of Hooks' (1969–2011): childhood, discovery, every Hot 100 song, collaborators, money and estate, court cases and strokes, best friend, and whether he had an enemy | 2026-12-10 |
-| 🚪 [Warren G ウォーレン・G](Music/Producer/warren-g/README.md) | The gateway: bandmate in 213, Dr. Dre's stepbrother, producer of 'Regulate', keeper of Nate Dogg's unreleased songs | 2026-12-10 |
-| 💿 [Death Row Records デス・ロウ・レコード](Music/Producer/death-row-records/README.md) | The label that signed Nate Dogg: how the money was split, what it sold, who said they were unpaid, bankruptcy, and Snoop Dogg's purchase | 2026-12-10 |
+| 🎤 [Nate Dogg](Music/Producer/nate-dogg/README.md) | The 'King of Hooks' (1969–2011): childhood, discovery, every Hot 100 song, collaborators, money and estate, court cases and strokes, best friend, and whether he had an enemy | 2026-12-10 |
+| 🚪 [Warren G](Music/Producer/warren-g/README.md) | The gateway: bandmate in 213, Dr. Dre's stepbrother, producer of 'Regulate', keeper of Nate Dogg's unreleased songs | 2026-12-10 |
+| 💿 [Death Row Records](Music/Producer/death-row-records/README.md) | The label that signed Nate Dogg: how the money was split, what it sold, who said they were unpaid, bankruptcy, and Snoop Dogg's purchase | 2026-12-10 |
 
 Rules for this folder:
 - Professional role and public sources only.

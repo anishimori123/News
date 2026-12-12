@@ -1,4 +1,4 @@
-# 💿 Death Row Records (デス・ロウ・レコード)
+# 💿 Death Row Records
 
 > The Los Angeles record label of Dr. Dre, Snoop Dogg and Tupac Shakur, and the label that signed Nate Dogg in 1993. This page explains in plain words how a label and its artists split the money, what the label sold, who said they were not paid, how it went bankrupt, and how its name ended up with Snoop Dogg.
 

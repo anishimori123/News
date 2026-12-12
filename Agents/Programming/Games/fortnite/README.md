@@ -1,4 +1,4 @@
-# 🎮 Fortnite and Epic Games (フォートナイト)
+# 🎮 Fortnite and Epic Games
 
 > The free online game that became a platform: how it started, who Tim Sweeney is, how it makes money, what it is aiming for, what science and courts say about addiction, what a parent should know, and a fact-check of a set of AI-written notes about its 2026 strategy.
 

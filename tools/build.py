@@ -687,7 +687,7 @@ def parts_md(parts):
 def build_generic_html(d, folder, cat=""):
     depth = 1 + (len(cat.split("/")) if cat else 0)
     src = f"{folder}/{cat}/{d['id']}" if cat else f"{folder}/{d['id']}"
-    crumb = f' <span class="small">{E(folder)} › {E(cat.replace("/", " › "))}</span>' if cat else ""
+    crumb = f' <span class="small">{E(cat)}</span>' if cat else ""
     b = [f'<nav class="top"><a href="{"../" * depth}index.html">← Home</a>{crumb}<button class="printbtn" onclick="window.print()">🖨️ Print this page</button></nav>']
     ja = f' <span class="ja">{E(d["name_ja"])}</span>' if d.get("name_ja") else ""
     b.append(f'<h1>{d.get("emoji", "")} {E(d["name"])}{ja}</h1><p>{E(d["summary"])}</p>')
@@ -922,7 +922,7 @@ def main():
     def ocard(f, cat, d):
         sub = (cat.lower() + "/") if cat else ""
         key = f"{f}/{cat}/{d['id']}" if cat else f"{f}/{d['id']}"
-        where = f"{f} › {cat.replace('/', ' › ')}" if cat else f
+        where = cat if cat else f
         return (f'<div class="card"><h3>{d.get("emoji", "🤝")} <a href="{f.lower()}/{sub}{d["id"]}.html">{E(d["name"])} {E(d.get("name_ja", ""))}</a></h3>'
                 f'<p>{E(d["summary"])}</p><p class="small">{E(where)} · updated {E(d["updated"])}{auto_badge(key)}</p></div>')
 
@@ -931,7 +931,7 @@ def main():
     if ocards:
         body += f"<h2>🤝 Agents</h2>{ocards}"
     for cat in sorted({c for _, c, _ in others if c}, key=lambda c: (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, c)):  # sub-categories under Agents, each with its own heading
-        body += (f'<h2>{CATEGORY_EMOJI.get(cat, "📂")} Agents › {E(cat.replace("/", " › "))}</h2>'
+        body += (f'<h2>{CATEGORY_EMOJI.get(cat, "📂")} {E(cat)}</h2>'
                  + "".join(ocard(f, c, d) for f, c, d in others if c == cat))
     cfg = ROOT / "tools" / "site_config.json"
     checks = json.loads(cfg.read_text(encoding="utf-8")).get("auto_checks", []) if cfg.exists() else []

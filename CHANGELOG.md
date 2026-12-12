@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.60** | 2026-12-12 |  | Section names shortened to "Programming/Games" and "Music/Producer", and katakana names removed from the four pages in those sections. | 25 | 154,266 | about 10 minutes (no helpers) |
 | **v0.4.59** | 2026-12-11 |  | Teruaki Sato page: Japanese pitcher Hiromi Itoh has joined him at the Cubs, and the Cubs cancelled their January fan event because of the lockout. | 25 | 154,270 | about 10 minutes (automatic 10-day check; no helpers; headlines only, no pages opened) |
 | **v0.4.58** | 2026-12-10 |  | Nate Dogg page: new chapter "Who still mourns him?" (family, Warren G, Snoop Dogg, Eminem and others, Long Beach, new listeners). | 25 | 153,616 | about 10 minutes (no helpers, two searches) |
 | **v0.4.57** | 2026-12-10 |  | Nate Dogg page: the "enemy" chapter corrected after the owner opened BlackPast's biography, which reports a mid-1990s fight with two rappers from the rival label Ruthless Records. | 25 | 152,983 | about 10 minutes (no helpers) |
@@ -97,6 +98,20 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.60 — 2026-12-12
+**Summary:** Section names shortened to "Programming/Games" and "Music/Producer", and katakana names removed from the four pages in those sections.  
+**Pages on site:** 25  
+**Words on site:** 154266  
+**Time spent:** about 10 minutes (no helpers)
+
+**What changed**
+- Home page headings, the small label on each page and each card, `README.md` and `Agents/README.md` now say "Programming/Games" and "Music/Producer" instead of "Agents › Programming › Games" and "Agents › Music › Producer".
+- The katakana after the title is gone from Nate Dogg, Warren G, Death Row Records and Fortnite (the `name_ja` field was removed from their data files).
+- Nothing was deleted: the Warren G and Death Row Records pages stay until the owner decides.
+
+**Why**
+- The owner asked for the shorter section names and does not want katakana. New standing rules, recorded in the project guide: ask before creating any section or extra page he did not ask for, and ask before adding Japanese.
 
 ## v0.4.59 — 2026-12-11
 **🤖 Found by: 10-day Sato check**
