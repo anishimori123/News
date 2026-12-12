@@ -1,7 +1,6 @@
 {
  "id": "reading-list",
  "name": "Reading list",
- "name_ja": "読書リスト",
  "emoji": "📚",
  "home_section": "Reading/Movies list",
  "order": 11,

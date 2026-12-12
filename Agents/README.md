@@ -44,7 +44,7 @@ Books (and later films) that explain the stories on this site. The page still li
 
 | Page | What it is | Updated |
 |---|---|---|
-| 📚 [Reading list 読書リスト](reading-list/README.md) | Books behind the stories: Robert Whiting's baseball and Japan books, with Japanese editions, renamed titles and a 'Read?' column | 2026-11-27 |
+| 📚 [Reading list](reading-list/README.md) | Books behind the stories: Robert Whiting's baseball and Japan books, with Japanese editions, renamed titles and a 'Read?' column | 2026-11-27 |
 
 Rules for this folder:
 - Professional role and public sources only.

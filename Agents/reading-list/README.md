@@ -1,4 +1,4 @@
-# 📚 Reading list (読書リスト)
+# 📚 Reading list
 
 > Books that explain the stories on this site: how Japanese players, clubs and agents think, and why moving to America was so hard for so long. Each row says what the book is about, why it matters for a page on this site, and what to search for, because some books changed their title.
 
