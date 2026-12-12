@@ -5,115 +5,420 @@
  "home_section": "Reading/Movies list",
  "order": 12,
  "updated": "2026-12-12",
- "status": "Started 12 Dec 2026 with five empty categories. No films have been added yet: the owner chooses them.",
- "summary": "The owner's film list in five categories: Fun with Kids, Adventure/Action, Learning, Sports and My favorites. Each row will say what the film is about, an age guide, whether it has been watched, and a short note.",
+ "status": "Started 12 Dec 2026. 47 films in seven categories, most of them Claude's suggestions. Seen so far: F1 ('was good') and Moneyball (the owner's favorite so far). Tick a film when you have seen it and leave a comment.",
+ "summary": "The owner's film list in seven categories: Fun with Kids, Adventure/Action, Learning, History, Sports, Cartoons and My favorites. Every film has a box to tick once seen, a space for a short comment and links to find where it is streaming; the list can be filtered by actor.",
  "quick_facts": [
   [
    "Films listed",
-   "0"
+   "47: 45 suggested by Claude on 12 Dec 2026, plus F1 and Moneyball, which the owner has seen. Seven are Eddie Murphy films"
+  ],
+  [
+   "Who chose them",
+   "Claude, as suggestions. They are opinions, not facts. Say 'remove' or 'move' and it is done"
   ],
   [
    "Categories",
-   "Fun with Kids · Adventure/Action · Learning · Sports · My favorites"
+   "Fun with Kids · Adventure/Action · Learning · History · Sports · Cartoons · My favorites"
   ],
   [
    "How to add a film",
    "Tell Claude the title and the category. It checks the title and year before adding"
   ],
   [
-   "Cost",
-   "💲 Renting or streaming a film usually costs money. Free options: your public library's DVDs or its streaming app"
+   "How to filter",
+   "Type an actor's name, a title or any word in the Filter box at the top. Only matching films stay on screen"
+  ],
+  [
+   "How to mark a film as seen",
+   "Tick its box and type a comment. This is saved in your browser on that device only"
+  ],
+  [
+   "How to keep ticks for good",
+   "Press 'Copy my ticks and notes' and paste the text to Claude. It then saves them on the site, so they show on every device"
+  ],
+  [
+   "Where to watch",
+   "Each film has search links: 'Where is it streaming?' (JustWatch, a free site that shows which service has a film today, including HBO Max and Netflix), Netflix and YouTube. They are searches, not promises: films move between services every month. 💲 On YouTube most films cost money to rent or buy; YouTube Premium only removes adverts and does not include films"
   ]
  ],
  "sections": [
   {
    "emoji": "👨‍👩‍👧",
    "title": "Fun with Kids",
-   "intro": "Films to watch together as a family.",
+   "intro": "Live-action films to laugh at together (cartoons have their own chapter). ⚠️ marks the ones to think about before showing small children.",
    "parts": [
     {
-     "kind": "table",
+     "kind": "checklist",
      "heading": null,
-     "headers": [
+     "key": "movies-kids",
+     "check_label": "Seen?",
+     "columns": [
       "Film",
       "Year",
+      "Main actors",
       "What it is about",
-      "Age guide",
-      "Watched?",
-      "My note"
+      "Age guide and concerns"
      ],
-     "rows": [
+     "empty": "No films yet. Tell Claude a title to add it here.",
+     "items": [
       {
+       "id": "daddy-day-care",
        "cells": [
-        "(no films yet)",
-        "",
-        "",
-        "",
-        "",
-        ""
-       ]
+        "Daddy Day Care",
+        "2003",
+        "Eddie Murphy, Jeff Garlin, Steve Zahn",
+        "Two fathers lose their jobs and open a day-care centre at home. Chaos with small children.",
+        "PG. Toilet humour."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      },
+      {
+       "id": "dr-dolittle",
+       "cells": [
+        "Dr. Dolittle",
+        "1998",
+        "Eddie Murphy, with animal voices by Chris Rock and Norm Macdonald",
+        "A doctor finds he can hear animals talk, and they all want his help.",
+        "PG-13. ⚠️ Ruder than it looks: a lot of crude animal jokes. Better for about 10 and up."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      },
+      {
+       "id": "paddington-2",
+       "cells": [
+        "Paddington 2",
+        "2017",
+        "Hugh Grant, Sally Hawkins, Ben Whishaw (voice of Paddington)",
+        "A polite bear in London is sent to prison by mistake and makes everyone there kinder. Pure delight.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Paddington_2"
+      },
+      {
+       "id": "home-alone",
+       "cells": [
+        "Home Alone",
+        "1990",
+        "Macaulay Culkin, Joe Pesci, Daniel Stern",
+        "A boy left behind at Christmas defends his house against two clumsy burglars.",
+        "PG. Cartoon-style violence that children find hilarious; do not try it at home."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Home_Alone"
+      },
+      {
+       "id": "school-of-rock",
+       "cells": [
+        "School of Rock",
+        "2003",
+        "Jack Black, Joan Cusack",
+        "A failed rock guitarist pretends to be a teacher and turns his class into a band.",
+        "PG-13. Some rude words; fine for about 9 and up."
+       ],
+       "url": "https://en.wikipedia.org/wiki/School_of_Rock"
       }
-     ]
+     ],
+     "find_links": true
     }
    ]
   },
   {
    "emoji": "🗺️",
    "title": "Adventure/Action",
-   "intro": "Adventure and action films.",
+   "intro": "Adventure with a sense of fun. Check the age guide: one of these is for grown-ups only.",
    "parts": [
     {
-     "kind": "table",
+     "kind": "checklist",
      "heading": null,
-     "headers": [
+     "key": "movies-action",
+     "check_label": "Seen?",
+     "columns": [
       "Film",
       "Year",
+      "Main actors",
       "What it is about",
-      "Age guide",
-      "Watched?",
-      "My note"
+      "Age guide and concerns"
      ],
-     "rows": [
+     "empty": "No films yet. Tell Claude a title to add it here.",
+     "items": [
       {
+       "id": "beverly-hills-cop",
        "cells": [
-        "(no films yet)",
-        "",
-        "",
-        "",
-        "",
-        ""
-       ]
+        "Beverly Hills Cop",
+        "1984",
+        "Eddie Murphy, Judge Reinhold",
+        "A fast-talking Detroit policeman goes to rich Beverly Hills to find a friend's killer. The film that made Murphy a world star.",
+        "R. ⚠️ Not for children: constant swearing, shooting, a strip-club scene. For you, not for family night."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      },
+      {
+       "id": "the-golden-child",
+       "cells": [
+        "The Golden Child",
+        "1986",
+        "Eddie Murphy, Charlotte Lewis",
+        "A Los Angeles social worker is told he is the chosen one who must rescue a magical child. Silly fantasy adventure.",
+        "PG-13. Some scary monsters and swearing."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      },
+      {
+       "id": "raiders-of-the-lost-ark",
+       "cells": [
+        "Raiders of the Lost Ark",
+        "1981",
+        "Harrison Ford, Karen Allen",
+        "Indiana Jones races the Nazis to find a lost treasure. The model for every adventure film since.",
+        "PG. ⚠️ Rated before PG-13 existed: the ending is frightening for younger children."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark"
+      },
+      {
+       "id": "the-princess-bride",
+       "cells": [
+        "The Princess Bride",
+        "1987",
+        "Cary Elwes, Robin Wright, Mandy Patinkin, André the Giant",
+        "A fairy tale with sword fights, a giant and jokes in every scene. Funny for adults and children at once.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)"
+      },
+      {
+       "id": "back-to-the-future",
+       "cells": [
+        "Back to the Future",
+        "1985",
+        "Michael J. Fox, Christopher Lloyd",
+        "A teenager travels back to 1955 in a car built by a mad scientist and must get his parents to fall in love.",
+        "PG. Some swearing."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Back_to_the_Future"
+      },
+      {
+       "id": "jumanji-welcome-to-the-jungle",
+       "cells": [
+        "Jumanji: Welcome to the Jungle",
+        "2017",
+        "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan",
+        "Four teenagers are pulled into a video game and wake up in the wrong bodies.",
+        "PG-13. Some crude jokes."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle"
+      },
+      {
+       "id": "rush-hour",
+       "cells": [
+        "Rush Hour",
+        "1998",
+        "Jackie Chan, Chris Tucker",
+        "A Hong Kong detective and a loud Los Angeles policeman are forced to work together. Jackie Chan does his own stunts.",
+        "PG-13. Action violence and swearing; some jokes about race have aged badly."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Rush_Hour_(1998_film)"
       }
-     ]
+     ],
+     "find_links": true
     }
    ]
   },
   {
    "emoji": "🎓",
    "title": "Learning",
-   "intro": "Films and documentaries that teach something.",
+   "intro": "Films that teach something about science, computers, data or money while still being good stories.",
    "parts": [
     {
-     "kind": "table",
+     "kind": "checklist",
      "heading": null,
-     "headers": [
+     "key": "movies-learning",
+     "check_label": "Seen?",
+     "columns": [
       "Film",
       "Year",
+      "Main actors",
       "What it is about",
-      "Age guide",
-      "Watched?",
-      "My note"
+      "Age guide and concerns"
      ],
-     "rows": [
+     "empty": "No films yet. Tell Claude a title to add it here.",
+     "items": [
       {
+       "id": "hidden-figures",
        "cells": [
-        "(no films yet)",
-        "",
-        "",
-        "",
-        "",
-        ""
-       ]
+        "Hidden Figures",
+        "2016",
+        "Taraji P. Henson, Octavia Spencer, Janelle Monáe",
+        "The Black women mathematicians who did the sums that put American astronauts in orbit. Warm, with real laughs.",
+        "PG. Good for children about 9 and up."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Hidden_Figures"
+      },
+      {
+       "id": "apollo-13",
+       "cells": [
+        "Apollo 13",
+        "1995",
+        "Tom Hanks, Kevin Bacon, Ed Harris",
+        "A real moon mission goes wrong and engineers on the ground must invent a way home. A lesson in solving problems step by step.",
+        "PG. Tense."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)"
+      },
+      {
+       "id": "alphago",
+       "cells": [
+        "AlphaGo",
+        "2017",
+        "Documentary: Lee Sedol, Demis Hassabis",
+        "A computer program plays the world's best player at the board game Go. The clearest film about what modern AI is.",
+        "Not rated. Fine for older children. The makers put the whole film on YouTube free of charge when I last knew; please check."
+       ],
+       "url": "https://en.wikipedia.org/wiki/AlphaGo_(film)"
+      },
+      {
+       "id": "the-social-network",
+       "cells": [
+        "The Social Network",
+        "2010",
+        "Jesse Eisenberg, Andrew Garfield, Justin Timberlake",
+        "How a student's coding project became Facebook, and the fights over who owned it.",
+        "PG-13. Drinking and adult themes. A drama, not a documentary: some of it is invented."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Social_Network"
+      },
+      {
+       "id": "the-big-short",
+       "cells": [
+        "The Big Short",
+        "2015",
+        "Christian Bale, Steve Carell, Ryan Gosling",
+        "A few traders see the 2008 housing crash coming. It stops to explain financial words with jokes.",
+        "R. ⚠️ Not for children: constant swearing and a strip-club scene. A film, not advice on trading."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Big_Short_(film)"
+      }
+     ],
+     "find_links": true
+    }
+   ]
+  },
+  {
+   "emoji": "🇺🇸",
+   "title": "History",
+   "intro": "American history, in the order the events happened, from 1776 to the 1970s. A film is a story, not a textbook: each one changes details, so treat it as a way in and check what surprises you. Hidden Figures and Apollo 13 (under Learning) are American history too.",
+   "parts": [
+    {
+     "kind": "checklist",
+     "heading": null,
+     "key": "movies-history",
+     "check_label": "Seen?",
+     "columns": [
+      "Film",
+      "Year",
+      "Main actors",
+      "What it is about",
+      "Age guide and concerns"
+     ],
+     "empty": "No films yet.",
+     "find_links": true,
+     "items": [
+      {
+       "id": "hamilton",
+       "cells": [
+        "Hamilton",
+        "2020",
+        "Lin-Manuel Miranda, Leslie Odom Jr., Daveed Diggs",
+        "1776–1804: the founding of the United States told as a hip-hop stage musical, filmed in the theatre. Fast, funny and moving; some events are simplified.",
+        "PG-13. Some swearing; a duel."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Hamilton_(2020_film)"
+      },
+      {
+       "id": "lincoln",
+       "cells": [
+        "Lincoln",
+        "2012",
+        "Daniel Day-Lewis, Sally Field, Tommy Lee Jones",
+        "1865: President Lincoln fights to pass the law that ended slavery before the Civil War finishes. Mostly men arguing in rooms, and gripping.",
+        "PG-13. A short, grim battlefield scene."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Lincoln_(film)"
+      },
+      {
+       "id": "glory",
+       "cells": [
+        "Glory",
+        "1989",
+        "Matthew Broderick, Denzel Washington, Morgan Freeman",
+        "1863: one of the first Black regiments of the Union army in the Civil War.",
+        "R. ⚠️ War violence. Not for children."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Glory_(1989_film)"
+      },
+      {
+       "id": "the-civil-war",
+       "cells": [
+        "The Civil War",
+        "1990",
+        "Documentary series by Ken Burns (9 episodes, shown on PBS)",
+        "1861–65 told through photographs, letters and historians. The classic place to start; long, so watch an episode at a time.",
+        "Not rated (television). Photographs of the dead."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Civil_War_(miniseries)"
+      },
+      {
+       "id": "42",
+       "cells": [
+        "42",
+        "2013",
+        "Chadwick Boseman, Harrison Ford",
+        "1947: Jackie Robinson becomes the first Black player in modern Major League Baseball. Sport and civil rights in one story.",
+        "PG-13. ⚠️ Racist insults are shouted at him at length, as happened. Also fits Sports."
+       ],
+       "url": "https://en.wikipedia.org/wiki/42_(film)"
+      },
+      {
+       "id": "selma",
+       "cells": [
+        "Selma",
+        "2014",
+        "David Oyelowo, Carmen Ejogo, Tom Wilkinson",
+        "1965: Martin Luther King Jr. and the marches in Alabama that won Black Americans the vote in practice.",
+        "PG-13. Police violence against marchers."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Selma_(film)"
+      },
+      {
+       "id": "all-the-president-s-men",
+       "cells": [
+        "All the President's Men",
+        "1976",
+        "Robert Redford, Dustin Hoffman",
+        "1972–74: two newspaper reporters uncover the Watergate scandal that forced President Nixon to resign. Shows how reporters check a fact.",
+        "PG. Swearing."
+       ],
+       "url": "https://en.wikipedia.org/wiki/All_the_President%27s_Men_(film)"
+      },
+      {
+       "id": "forrest-gump",
+       "cells": [
+        "Forrest Gump",
+        "1994",
+        "Tom Hanks, Robin Wright, Gary Sinise",
+        "A kind, simple man from Alabama wanders through thirty years of American history, from Elvis to Vietnam to Watergate. Fiction, but a warm and funny tour of the period.",
+        "PG-13. War scenes, drug use, adult themes."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Forrest_Gump"
+      },
+      {
+       "id": "oppenheimer",
+       "cells": [
+        "Oppenheimer",
+        "2023",
+        "Cillian Murphy, Emily Blunt, Robert Downey Jr.",
+        "1940s–50s: the scientist who led the making of the atomic bomb, and what it cost him. Three hours long. It shows the American side; the bombing of Japan is spoken of, not shown.",
+        "R. ⚠️ Not for children: nudity and adult themes."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)"
       }
      ]
     }
@@ -122,61 +427,334 @@
   {
    "emoji": "🏅",
    "title": "Sports",
-   "intro": "Sports films and documentaries. A film that helps with a page on this site will link to that page.",
+   "intro": "Sports films chosen for laughs and warmth, not for accuracy.",
    "parts": [
     {
-     "kind": "table",
+     "kind": "checklist",
      "heading": null,
-     "headers": [
+     "key": "movies-sports",
+     "check_label": "Seen?",
+     "columns": [
       "Film",
       "Year",
+      "Main actors",
       "What it is about",
-      "Age guide",
-      "Watched?",
-      "My note"
+      "Age guide and concerns"
      ],
-     "rows": [
+     "empty": "No films yet. Tell Claude a title to add it here.",
+     "items": [
       {
+       "id": "f1",
        "cells": [
-        "(no films yet)",
-        "",
-        "",
-        "",
-        "",
-        ""
-       ]
+        "F1",
+        "2025",
+        "Brad Pitt, Damson Idris, Kerry Condon, Javier Bardem",
+        "A retired driver returns to Formula One to help a struggling team and its young star. Filmed at real race weekends. (Also sold as 'F1: The Movie'.)",
+        "PG-13. Swearing and crashes."
+       ],
+       "url": "https://en.wikipedia.org/wiki/F1_(film)",
+       "done": true,
+       "note": "Saw it recently. It was good. (told to Claude, 12 Dec 2026)"
+      },
+      {
+       "id": "cool-runnings",
+       "cells": [
+        "Cool Runnings",
+        "1993",
+        "John Candy, Leon, Doug E. Doug",
+        "Four Jamaicans who have never seen snow enter the Winter Olympics in a bobsled. Loosely based on a real team.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Cool_Runnings"
+      },
+      {
+       "id": "mr-baseball",
+       "cells": [
+        "Mr. Baseball",
+        "1992",
+        "Tom Selleck, Ken Takakura",
+        "A fading American star is sent to play in Japan for the Chunichi Dragons and clashes with his manager. The reverse of the stories on this site.",
+        "PG-13. Some swearing and a little nudity."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Mr._Baseball"
+      },
+      {
+       "id": "the-sandlot",
+       "cells": [
+        "The Sandlot",
+        "1993",
+        "Tom Guiry, Mike Vitar, James Earl Jones",
+        "A summer of neighbourhood baseball in 1962 and a ball lost behind a fence guarded by a huge dog.",
+        "PG. Some old-fashioned name-calling."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Sandlot"
+      },
+      {
+       "id": "a-league-of-their-own",
+       "cells": [
+        "A League of Their Own",
+        "1992",
+        "Geena Davis, Tom Hanks, Madonna",
+        "The women's professional baseball league that played while the men were at war.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/A_League_of_Their_Own"
+      },
+      {
+       "id": "bend-it-like-beckham",
+       "cells": [
+        "Bend It Like Beckham",
+        "2002",
+        "Parminder Nagra, Keira Knightley",
+        "A London girl from a strict Indian family plays football in secret.",
+        "PG-13. Mild."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Bend_It_Like_Beckham"
+      },
+      {
+       "id": "shaolin-soccer",
+       "cells": [
+        "Shaolin Soccer",
+        "2001",
+        "Stephen Chow",
+        "Kung fu monks form a football team. Completely ridiculous, on purpose.",
+        "PG in the US (please check). Cartoon-style fighting."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Shaolin_Soccer"
       }
-     ]
+     ],
+     "find_links": true
+    }
+   ]
+  },
+  {
+   "emoji": "🦊",
+   "title": "Cartoons",
+   "intro": "Animated films, starting with the one the owner named: Fantastic Mr. Fox. Good for the whole family unless the age guide says otherwise.",
+   "parts": [
+    {
+     "kind": "checklist",
+     "heading": null,
+     "key": "movies-cartoons",
+     "check_label": "Seen?",
+     "columns": [
+      "Film",
+      "Year",
+      "Main actors",
+      "What it is about",
+      "Age guide and concerns"
+     ],
+     "empty": "No films yet.",
+     "items": [
+      {
+       "id": "fantastic-mr-fox",
+       "cells": [
+        "Fantastic Mr. Fox",
+        "2009",
+        "Voices: George Clooney, Meryl Streep, Jason Schwartzman, Bill Murray",
+        "A clever fox cannot stop stealing from three nasty farmers, and his whole family pays for it. Made with puppets, frame by frame; dry, quick humour that adults enjoy as much as children.",
+        "PG. Mild peril; the animals say 'cuss' in place of swear words."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)"
+      },
+      {
+       "id": "shrek",
+       "cells": [
+        "Shrek",
+        "2001",
+        "Eddie Murphy (voice of Donkey), Mike Myers, Cameron Diaz",
+        "A grumpy green ogre and a donkey who never stops talking rescue a princess. The donkey steals the film.",
+        "PG. A few rude jokes that go over small children's heads."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      },
+      {
+       "id": "shrek-2",
+       "cells": [
+        "Shrek 2",
+        "2004",
+        "Eddie Murphy (voice), Mike Myers, Cameron Diaz, Antonio Banderas",
+        "Shrek meets his wife's royal parents. Many people find it funnier than the first.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      },
+      {
+       "id": "mulan",
+       "cells": [
+        "Mulan",
+        "1998",
+        "Eddie Murphy (voice of Mushu the dragon), Ming-Na Wen",
+        "A girl in old China takes her father's place in the army, helped by a tiny, loud dragon.",
+        "G. A battle scene may scare very young children."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      },
+      {
+       "id": "my-neighbor-totoro",
+       "cells": [
+        "My Neighbor Totoro",
+        "1988",
+        "Animated film by Hayao Miyazaki (Studio Ghibli)",
+        "Two sisters move to the countryside and meet a huge, gentle forest spirit. Calm and happy.",
+        "G."
+       ],
+       "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro"
+      },
+      {
+       "id": "zootopia",
+       "cells": [
+        "Zootopia",
+        "2016",
+        "Voices: Ginnifer Goodwin, Jason Bateman, Idris Elba",
+        "A rabbit police officer and a fox who lives by his wits solve a mystery in a city of animals. Another charming fox.",
+        "PG. One or two jump scares."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Zootopia"
+      },
+      {
+       "id": "toy-story",
+       "cells": [
+        "Toy Story",
+        "1995",
+        "Voices: Tom Hanks, Tim Allen",
+        "A cowboy doll is jealous of the new spaceman toy. The first film made entirely by computer.",
+        "G."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Toy_Story"
+      },
+      {
+       "id": "the-incredibles",
+       "cells": [
+        "The Incredibles",
+        "2004",
+        "Voices: Craig T. Nelson, Holly Hunter, Samuel L. Jackson",
+        "A family of superheroes has to pretend to be ordinary. Funny about family life.",
+        "PG. Action violence."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Incredibles"
+      },
+      {
+       "id": "kung-fu-panda",
+       "cells": [
+        "Kung Fu Panda",
+        "2008",
+        "Voices: Jack Black, Dustin Hoffman, Angelina Jolie, Jackie Chan",
+        "A clumsy panda who loves noodles is chosen as a kung fu hero.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Kung_Fu_Panda_(film)"
+      },
+      {
+       "id": "the-lego-movie",
+       "cells": [
+        "The Lego Movie",
+        "2014",
+        "Voices: Chris Pratt, Elizabeth Banks, Will Arnett, Morgan Freeman",
+        "An ordinary Lego builder is mistaken for the hero who will save the world. Jokes every few seconds.",
+        "PG."
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Lego_Movie"
+      },
+      {
+       "id": "wallace-gromit-the-curse-of-the-were-rabbit",
+       "cells": [
+        "Wallace & Gromit: The Curse of the Were-Rabbit",
+        "2005",
+        "Voices: Peter Sallis, Helena Bonham Carter, Ralph Fiennes",
+        "A cheese-loving inventor and his silent, smarter dog hunt a giant rabbit that is eating the town's vegetables. Made from clay.",
+        "G."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Wallace_%26_Gromit:_The_Curse_of_the_Were-Rabbit"
+      },
+      {
+       "id": "spirited-away",
+       "cells": [
+        "Spirited Away",
+        "2001",
+        "Animated film by Hayao Miyazaki (Studio Ghibli)",
+        "A girl wanders into a bathhouse for spirits and must work to free her parents. Strange and wonderful rather than laugh-out-loud.",
+        "PG. Some frightening images for small children."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Spirited_Away"
+      },
+      {
+       "id": "spider-man-into-the-spider-verse",
+       "cells": [
+        "Spider-Man: Into the Spider-Verse",
+        "2018",
+        "Voices: Shameik Moore, Jake Johnson, Hailee Steinfeld",
+        "A Brooklyn teenager becomes Spider-Man and meets other Spider-People from other worlds. Looks like a moving comic book.",
+        "PG. Action; a death in the family."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
+      }
+     ],
+     "find_links": true
     }
    ]
   },
   {
    "emoji": "⭐",
    "title": "My favorites",
-   "intro": "The owner's own favorites, from any category.",
+   "intro": "The owner's own favorites, from any category. Moneyball is here because he named it as his favorite so far.",
    "parts": [
     {
-     "kind": "table",
+     "kind": "checklist",
      "heading": null,
-     "headers": [
+     "key": "movies-favorites",
+     "check_label": "Seen?",
+     "columns": [
       "Film",
       "Year",
+      "Main actors",
       "What it is about",
-      "Age guide",
-      "Watched?",
-      "My note"
+      "Age guide and concerns"
      ],
-     "rows": [
+     "empty": "Empty on purpose: these are your own picks. Tell Claude a title, or say which films above belong here.",
+     "items": [
       {
+       "id": "moneyball",
        "cells": [
-        "(no films yet)",
-        "",
-        "",
-        "",
-        "",
-        ""
-       ]
+        "Moneyball",
+        "2011",
+        "Brad Pitt, Jonah Hill",
+        "A poor baseball team uses statistics instead of scouts' opinions to pick players. Data against gut feeling.",
+        "PG-13. Some swearing. A sports film and a film about data."
+       ],
+       "url": "https://en.wikipedia.org/wiki/Moneyball_(film)",
+       "done": true,
+       "note": "My favorite so far. (told to Claude, 12 Dec 2026)"
       }
+     ],
+     "find_links": true
+    }
+   ]
+  },
+  {
+   "emoji": "⚠️",
+   "title": "Concerns to know about",
+   "parts": [
+    {
+     "kind": "list",
+     "heading": null,
+     "rows": [
+      [
+       "Eddie Murphy's most famous comedies are for adults. Beverly Hills Cop is rated R; so are Coming to America, Trading Places and 48 Hrs., which are not on this list because there is no grown-up comedy category yet.",
+       "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      ],
+      [
+       "His family films are a different person on screen: Shrek, Mulan and Daddy Day Care are safe; Dr. Dolittle is ruder than its poster suggests.",
+       "https://en.wikipedia.org/wiki/Eddie_Murphy_filmography"
+      ],
+      [
+       "Older comedies (1980s and 1990s) contain jokes about race, women and gay people that many viewers now find uncomfortable. Rush Hour and Beverly Hills Cop are examples.",
+       null
+      ],
+      [
+       "These are one assistant's suggestions (my opinion). Taste in comedy is personal: remove anything that does not make you laugh.",
+       null
+      ]
      ]
     }
    ]
@@ -197,5 +775,12 @@
     }
    ]
   }
+ ],
+ "unverified": [
+  "US age ratings (G, PG, PG-13, R) were written from memory and not checked against the official ratings site. Check before watching with children, especially the rows marked ⚠️.",
+  "The Wikipedia links for films other than Eddie Murphy's were not opened one by one. Eddie Murphy's titles, years and roles were checked against his filmography page.",
+  "Where each film is streaming today (HBO Max, Netflix, YouTube TV) was not checked for any film. The links on each row are searches that show the answer when clicked.",
+  "Whether the documentary AlphaGo is still free on YouTube.",
+  "The address format of HBO Max's own search page is not known to me, so there is no direct HBO Max link; the 'Where is it streaming?' link covers it."
  ]
 }

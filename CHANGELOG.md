@@ -7,7 +7,8 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
-| **v0.4.62** | 2026-12-12 | 🆕 **🎬 Movies list** | New page "Movies list" under Reading/Movies list, with five categories ready for films. | 26 | 154,615 | about 10 minutes (no helpers) |
+| **v0.4.63** | 2026-12-12 |  | Movies list: tick boxes and comment boxes, an actor filter, links to find where each film is streaming, new Cartoons and History chapters, and 48 films: 46 suggestions chosen for laughs and learning (seven with Eddie Murphy) plus two the owner has seen. | 26 | 157,139 | about 35 minutes (no helpers) |
+| **v0.4.62** | 2026-12-12 | 🆕 **🎬 Movies list** | New page "Movies list" under Reading/Movies list, with five categories ready for films. | 27 | 155,036 | about 10 minutes (no helpers) |
 | **v0.4.61** | 2026-12-12 |  | The reading list now has its own home-page section, "Reading/Movies list", below Music/Producer. | 25 | 154,265 | about 10 minutes (no helpers) |
 | **v0.4.60** | 2026-12-12 |  | Section names shortened to "Programming/Games" and "Music/Producer", and katakana names removed from the four pages in those sections. | 25 | 154,266 | about 10 minutes (no helpers) |
 | **v0.4.59** | 2026-12-11 |  | Teruaki Sato page: Japanese pitcher Hiromi Itoh has joined him at the Cubs, and the Cubs cancelled their January fan event because of the lockout. | 25 | 154,270 | about 10 minutes (automatic 10-day check; no helpers; headlines only, no pages opened) |
@@ -101,11 +102,32 @@
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
 
+## v0.4.63 — 2026-12-12
+**Summary:** Movies list: tick boxes and comment boxes, an actor filter, links to find where each film is streaming, new Cartoons and History chapters, and 48 films: 46 suggestions chosen for laughs and learning (seven with Eddie Murphy) plus two the owner has seen.  
+**Pages on site:** 26  
+**Words on site:** 157139  
+**Time spent:** about 35 minutes (no helpers)
+
+**What changed**
+- Every film has a "Seen?" box to tick and a "My note" box for a comment. They are saved in the browser on that device. A "Copy my ticks and notes" button makes a text to paste to Claude, which then saves them on the site for every device.
+- A Filter box at the top: type an actor (for example "Eddie Murphy"), a title or any word, and only matching films stay on screen.
+- A "Find it" column on every film: search links for JustWatch ("Where is it streaming?"), Netflix and YouTube. They are searches, so they stay right when films move between services. No film's availability was checked.
+- New chapter "Cartoons", starting with Fantastic Mr. Fox; the animated films moved there from Fun with Kids.
+- New chapter "History": nine films and one documentary series on American history, in the order the events happened (1776 to the 1970s).
+- From the owner: F1 (2025) added to Sports and ticked as seen ("was good"); Moneyball moved to My favorites and ticked ("my favorite so far").
+- New column "Main actors"; the age column also carries concerns (⚠️ on films to think about before showing children).
+- 46 suggestions by Claude in Fun with Kids, Adventure/Action, Learning, History, Sports and Cartoons.
+- New chapter "Concerns to know about" (grown-up Eddie Murphy films, dated jokes, these being opinions).
+- `tools/build.py`: new part kind `checklist` (`key`, `columns`, `items` with `id`, `cells`, optional `url`, `done`, `note`; `find_links: true` adds the search links).
+
+**Why**
+- The owner asked for a list he can tick and comment on, a way to filter by actor, cartoon and American-history sections, links for his streaming services, and films that make him laugh and feel delighted, with concerns pointed out.
+
 ## v0.4.62 — 2026-12-12
 **Summary:** New page "Movies list" under Reading/Movies list, with five categories ready for films.  
 **New pages:** 🎬 Movies list  
-**Pages on site:** 26  
-**Words on site:** 154615  
+**Pages on site:** 27  
+**Words on site:** 155036  
 **Time spent:** about 10 minutes (no helpers)
 
 **What changed**

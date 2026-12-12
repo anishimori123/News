@@ -652,6 +652,8 @@ def parts_html(parts):
             b.append(table(part["headers"], [[E(x) for x in r["cells"][:-1]] + [f'{E(r["cells"][-1])} {link("[source]", r.get("url"))}' if r.get("url") else E(r["cells"][-1])] for r in part["rows"]]))
         elif part["kind"] == "text":
             b.append(f'<p>{E(part["text"])}</p>')
+        elif part["kind"] == "checklist":
+            b.append(checklist_html(part))
         elif part["kind"] == "gantt":
             b.append(chart_gantt(part) + (f'<p class="small">{E(part["caption"])}</p>' if part.get("caption") else ""))
         elif part["kind"] == "line":
@@ -664,6 +666,86 @@ def parts_html(parts):
     return "".join(b)
 
 
+CHECK_JS = """<style>
+.chk{width:1.4rem;height:1.4rem;cursor:pointer}.note{width:100%;min-width:180px;min-height:2.6rem;font:inherit;padding:6px;border:1px solid #c9c7c0;border-radius:6px;box-sizing:border-box}
+.chkbar{margin:14px 0;padding:12px 14px;border:1px solid #c9c7c0;border-radius:8px}.chkbar button{font:inherit;padding:6px 12px;cursor:pointer;margin-right:8px}
+tr.seen td{background:rgba(27,175,122,.10)}@media print{.chkbar{display:none}}
+</style><script>
+(function(){
+  var KEY='news-checklist-v1', mem={};
+  try{ mem=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ mem={}; }
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(mem)); return true; }catch(e){ return false; } }
+  var rows=[].slice.call(document.querySelectorAll('tr[data-ck]'));
+  rows.forEach(function(tr){
+    var k=tr.getAttribute('data-ck'), box=tr.querySelector('.chk'), note=tr.querySelector('.note'), st=mem[k];
+    if(st){ if(typeof st.done==='boolean') box.checked=st.done; if(typeof st.note==='string') note.value=st.note; }
+    function paint(){ tr.className=box.checked?'seen':''; }
+    function keep(){ mem[k]={done:box.checked, note:note.value}; var ok=save(); paint();
+      var m=document.getElementById('chkmsg'); if(m) m.textContent= ok ? 'Saved on this device.' : 'Could not save on this device (the browser refused). Use the Copy button.'; }
+    box.addEventListener('change', keep); note.addEventListener('input', keep); paint();
+  });
+  var flt=document.getElementById('chkfilter');
+  if(flt) flt.addEventListener('input', function(){
+    var q=flt.value.trim().toLowerCase(), shown=0;
+    rows.forEach(function(tr){ var hit=!q||tr.textContent.toLowerCase().indexOf(q)>=0||tr.querySelector('.note').value.toLowerCase().indexOf(q)>=0;
+      tr.style.display=hit?'':'none'; if(hit) shown++; });
+    document.getElementById('chkcount').textContent = q ? ('Showing '+shown+' of '+rows.length) : '';
+  });
+  var btn=document.getElementById('chkcopy');
+  if(btn) btn.addEventListener('click', function(){
+    var out=['My ticks and notes from '+document.title+':'];
+    rows.forEach(function(tr){ var box=tr.querySelector('.chk'), note=tr.querySelector('.note');
+      if(box.checked||note.value.trim()) out.push('- '+tr.getAttribute('data-name')+' | '+(box.checked?'seen':'not seen')+(note.value.trim()?' | note: '+note.value.trim():'')); });
+    if(out.length===1) out.push('(nothing ticked yet)');
+    var text=out.join('\\n'), m=document.getElementById('chkmsg'), ta=document.getElementById('chkout');
+    function show(){ ta.style.display='block'; ta.value=text; ta.focus(); ta.select(); m.textContent='Copy the text in the box, then paste it to Claude.'; }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(function(){ m.textContent='Copied. Paste it to Claude to save it on the site for good.'; }, show); } else { show(); }
+  });
+})();
+</script>"""
+
+
+def find_links(title, year):
+    """Search links for a film: they open a search for the title, so they stay right when films move between services."""
+    from urllib.parse import quote_plus
+    q = quote_plus(title)
+    qy = quote_plus(f"{title} {year}".strip())
+    return (f'<a href="https://www.justwatch.com/us/search?q={q}" target="_blank" rel="noopener">Where is it streaming?</a><br>'
+            f'<a href="https://www.netflix.com/search?q={q}" target="_blank" rel="noopener">Netflix</a> · '
+            f'<a href="https://www.youtube.com/results?search_query={qy}+movie" target="_blank" rel="noopener">YouTube</a>')
+
+
+def checklist_html(part):
+    """A list the reader can tick (part kind "checklist"): a checkbox and a note box per row.
+    Ticks and notes typed on the page are kept in that browser only. "done" and "note" in the data file are the
+    permanent values (they show on every device) and are the starting state of each row."""
+    cols = part["columns"]
+    find = part.get("find_links")  # true = add a column of search links (never a claim about where a film is showing)
+    head = ("<tr><th>" + E(part.get("check_label", "Seen?")) + "</th>" + "".join(f"<th>{E(c)}</th>" for c in cols)
+            + ("<th>Find it</th>" if find else "") + "<th>My note</th></tr>")
+    rows = []
+    for it in part["items"]:
+        cells = [E(c) for c in it["cells"]]
+        if it.get("url"):
+            cells[0] += " " + link("[source]", it["url"])
+        key = f'{part["key"]}:{it["id"]}'
+        rows.append(f'<tr data-ck="{E(key)}" data-name="{E(it["cells"][0])}"><td><input type="checkbox" class="chk" aria-label="Seen: {E(it["cells"][0])}"{" checked" if it.get("done") else ""}></td>'
+                    + "".join(f"<td>{c}</td>" for c in cells)
+                    + (f"<td>{find_links(it['cells'][0], it['cells'][1] if len(it['cells']) > 1 else '')}</td>" if find else "")
+                    + f'<td><textarea class="note" aria-label="My note: {E(it["cells"][0])}" placeholder="Your comment">{E(it.get("note", ""))}</textarea></td></tr>')
+    if not rows:
+        rows.append(f'<tr><td colspan="{len(cols) + (3 if find else 2)}"><i>{E(part.get("empty", "Nothing here yet."))}</i></td></tr>')
+    return f'<table><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table>'
+
+
+CHECK_BAR = ('<div class="chkbar"><b>✅ How the ticks work:</b> tick a box or type a comment and it is saved in this browser on this device only. '
+             'To keep it on the site for good (and see it on your phone too), press the button and paste the text to Claude.<br><br>'
+             '<button id="chkcopy" type="button">📋 Copy my ticks and notes</button><span id="chkmsg" class="small"></span><br><br>'
+             '<label for="chkfilter"><b>🔎 Filter:</b></label> <input id="chkfilter" type="search" class="note" style="width:min(100%,360px);min-height:0" placeholder="Type an actor, a title or any word"> '
+             '<span id="chkcount" class="small"></span>'
+             '<textarea id="chkout" class="note" style="display:none;margin-top:10px;min-height:7rem" readonly></textarea></div>')
+
+
 def parts_md(parts):
     o = []
     for part in parts:
@@ -673,6 +755,9 @@ def parts_md(parts):
             o += [md_table(part["headers"] + ["Source"], [r["cells"] + [mdl("link", r["url"]) if r.get("url") else ""] for r in part["rows"]]), ""]
         elif part["kind"] == "text":
             o += [part["text"], ""]
+        elif part["kind"] == "checklist":
+            o += [f'- [{"x" if it.get("done") else " "}] ' + " · ".join(str(c) for c in it["cells"] if c) + (f' — note: {it["note"]}' if it.get("note") else "") for it in part["items"]] or [f'- ({part.get("empty", "nothing yet")})']
+            o += [""]
         elif part["kind"] == "gantt":
             o += [f'- {r["label"]}: ' + ", ".join(f"{int(a)} to {int(b) if b == int(b) else b}" for a, b in r["spans"]) + (f' ({r["note"]})' if r.get("note") else "") for r in part["rows"]] + ["", part.get("caption", ""), ""]
         elif part["kind"] == "line":
@@ -696,11 +781,16 @@ def build_generic_html(d, folder, cat=""):
     b.append(auto_note(src))
     if d.get("quick_facts"):
         b.append(table(["Quick fact", "Detail"], [[f"<b>{E(k)}</b>", E(v)] for k, v in d["quick_facts"]]))
+    has_checks = any(p["kind"] == "checklist" for sec in d["sections"] for p in sec["parts"])
+    if has_checks:
+        b.append(CHECK_BAR)
     for n, sec in enumerate(d["sections"], 1):
         b.append(f'<h2>{sec["emoji"]} {n}. {E(sec["title"])}</h2>')
         if sec.get("intro"):
             b.append(f'<div class="{sec.get("box", "box")}">{E(sec["intro"])}</div>')
         b.append(parts_html(sec["parts"]))
+    if has_checks:
+        b.append(CHECK_JS)
     if d.get("unverified"):
         b.append("<h2>❓ Not verified / sources disagree</h2><ul>" + "".join(f"<li>{E(u)}</li>" for u in d["unverified"]) + "</ul>")
     b.append(f'<p class="small">Last updated {E(d["updated"])}. Built from <code>{src}/data.json</code> with <code>tools/build.py</code>. Professional role and public sources only.</p>')
