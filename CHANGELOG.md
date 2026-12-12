@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.76** | 2026-12-12 |  | The home page is now titled "People I follow / Reading and Movies". | 26 | 162,367 | about 5 minutes (no helpers) |
 | **v0.4.75** | 2026-12-12 |  | Movies list: every name in the "Main actors" column is now a link to that person's Wikipedia page. | 26 | 162,367 | about 10 minutes (no helpers) |
 | **v0.4.74** | 2026-12-12 |  | Movies list, Learning chapter: 22 more films in new groups for science (to watch with children), programming and computers, and making music; 109 films in all. | 26 | 162,348 | about 20 minutes (no helpers; 22 page look-ups) |
 | **v0.4.73** | 2026-12-12 |  | Fixed two chapter icons that showed as the letters "US" and "JP" on Windows. | 26 | 160,884 | about 5 minutes (no helpers) |
@@ -113,6 +114,19 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.76 — 2026-12-12
+**Summary:** The home page is now titled "People I follow / Reading and Movies".  
+**Pages on site:** 26  
+**Words on site:** 162367  
+**Time spent:** about 5 minutes (no helpers)
+
+**What changed**
+- The big heading on the home page and the name on the browser tab both changed from "People I follow" / "News: people I follow" to "People I follow / Reading and Movies".
+- The line under the heading now mentions the reading and movie lists.
+
+**Why**
+- The owner asked for the new name.
 
 ## v0.4.75 — 2026-12-12
 **Summary:** Movies list: every name in the "Main actors" column is now a link to that person's Wikipedia page.  

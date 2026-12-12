@@ -1077,7 +1077,7 @@ def main():
                 f'<p>{E(d["summary"])}</p><p class="small">{E(where)} · updated {E(d["updated"])}{auto_badge(key)}</p></div>')
 
     ocards = "".join(ocard(f, cat, d) for f, cat, d in others if not sect(cat, d))
-    body = f"<h1>📚 People I follow</h1><p>My own database: athletes, the people around them, and how the sports business works.</p><h2>🏅 Sports</h2>{cards}"
+    body = f"<h1>📚 People I follow / Reading and Movies</h1><p>My own database: athletes and the people around them, how the sports business works, and my reading and movie lists.</p><h2>🏅 Sports</h2>{cards}"
     if ocards:
         body += f"<h2>🤝 Agents</h2>{ocards}"
     for cat in sorted({sect(c, d) for _, c, d in others if sect(c, d)}, key=lambda c: (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, c)):  # sub-categories under Agents, each with its own heading
@@ -1090,7 +1090,7 @@ def main():
         body += ('<h2>🔄 Automatic checks</h2><p>Pages with the green <span class="auto">🔄 Auto-check</span> label are checked for news by a scheduled task. '
                  'Each run uses some plan usage. To stop one, pause or delete it in Claude’s scheduled tasks list, then remove it from <code>tools/site_config.json</code> so the label disappears.</p>'
                  + table(["Scheduled task", "When it runs", "Pages it covers"], rows))
-    (ROOT / "docs" / "index.html").write_text(page("News: people I follow", body, 0), encoding="utf-8")
+    (ROOT / "docs" / "index.html").write_text(page("People I follow / Reading and Movies", body, 0), encoding="utf-8")
     (ROOT / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     update_changelog()
 
