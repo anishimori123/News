@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| 🤖 **v0.4.77** | 2026-12-16 |  | Bridging to the US page: Shoki Oda is reported to have decided to join the Yomiuri Giants instead of going straight to the US. | 26 | 162,596 | about 10 minutes (no helpers; 6 web searches, no pages opened) |
 | **v0.4.76** | 2026-12-12 |  | The home page is now titled "People I follow / Reading and Movies". | 26 | 162,367 | about 5 minutes (no helpers) |
 | **v0.4.75** | 2026-12-12 |  | Movies list: every name in the "Main actors" column is now a link to that person's Wikipedia page. | 26 | 162,367 | about 10 minutes (no helpers) |
 | **v0.4.74** | 2026-12-12 |  | Movies list, Learning chapter: 22 more films in new groups for science (to watch with children), programming and computers, and making music; 109 films in all. | 26 | 162,348 | about 20 minutes (no helpers; 22 page look-ups) |
@@ -114,6 +115,25 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.77 — 2026-12-16
+**🤖 Found by: weekly scheduled check**
+**Summary:** Bridging to the US page: Shoki Oda is reported to have decided to join the Yomiuri Giants instead of going straight to the US.  
+**Pages on site:** 26  
+**Words on site:** 162596  
+**Time spent:** about 10 minutes (no helpers; 6 web searches, no pages opened)
+
+**What changed**
+- `Agents/bridging-to-the-us/data.json`: three new rows in the Shoki Oda case study, a new status, a new section title, and the "Not verified" list updated.
+- Sports Hochi (17 Dec, Japan time): Oda has decided to join the Giants and will say so within days; manager Hideki Matsui's visit is credited. [Source](https://news.yahoo.co.jp/articles/ac9c01e539d1cc8a3b0a14e1162ee581e3b0b674)
+- Full-Count reports the same. [Source](https://full-count.jp/2026/12/17/post2060966/)
+- Sports Hochi explainer: the open-ended MLB lockout is given as the background. [Source](https://news.yahoo.co.jp/articles/03b1e4a815632fab136a90b8ba78506befb036d0)
+- US reaction (Dodgers-focused outlets relaying the Japanese reports). [Source](https://dodgerblue.com/mlb-lockout-shoki-oda-decision-sign-yomiuri-giants-not-dodgers/2026/12/16)
+- Marked as a media report: no statement by Oda or the Giants, no contract money and no agent were seen. Only headlines were read.
+- No confirmed news for Rintaro Sasaki or Shotaro Morii, and no new rule for international amateurs was found.
+
+**Why**
+- The weekly check found that Oda's open question (MLB club, US college or the Giants) is reported to be answered.
 
 ## v0.4.76 — 2026-12-12
 **Summary:** The home page is now titled "People I follow / Reading and Movies".  

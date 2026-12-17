@@ -2,8 +2,8 @@
 
 > A beginner's guide to how a Japanese baseball player gets to America, and who looks after daily life once he is there: language, food, housing, training, school and visas. It compares three routes (Japanese pro baseball then the 'posting' sale; a US college; a minor-league contract straight from high school), uses Rintaro Sasaki, Shotaro Morii and Shoki Oda as case studies, lists the companies already doing this as a business, and marks where support is thin for players who are not stars. Soccer (Maya Yoshida) is used only as a comparison.
 
-**Last updated:** 2026-12-02  
-**📌 Status:** Three young players are testing three different roads at the same time. Rintaro Sasaki (Stanford, then the Miami Marlins in July 2026) has not yet played a professional game because of a visa delay. Shotaro Morii has finished his second minor-league year with the Athletics. Shoki Oda said in October 2026 that he will go to the US and was still drafted first by the Yomiuri Giants. He finished meeting ten MLB clubs on 18 November and met the Giants face to face for the first time on 26 November (Japan time). He has not announced a decision. MLB's labour agreement ended on 1 December with no new deal, and a lockout (owners shutting out the players) had begun by 2 December. Sports Business Journal reports that MLB has told clubs the international signing period, which normally opens on 15 January, will be postponed during a lockout, so he may not be able to sign with an American club on that date. No new date is known. As of 2 December he was still waiting before deciding.
+**Last updated:** 2026-12-16  
+**📌 Status:** Three young players are testing three different roads at the same time. Rintaro Sasaki (Stanford, then the Miami Marlins in July 2026) has not yet played a professional game because of a visa delay. Shotaro Morii has finished his second minor-league year with the Athletics. Shoki Oda said in October 2026 that he will go to the US and was still drafted first by the Yomiuri Giants. He finished meeting ten MLB clubs on 18 November and met the Giants face to face for the first time on 26 November (Japan time). MLB's labour agreement ended on 1 December with no new deal and a lockout (owners shutting out the players) began, which was reported to postpone the 15 January signing date for international amateurs. On 17 December (Japan time) Sports Hochi and Full-Count reported that Oda has decided to join the Giants and will say so himself within days; the headlines credit manager Hideki Matsui's visit and the open-ended lockout. This is a media report: as of 16 December (US time) no statement by Oda or the Giants and no contract had been seen at the weekly check.
 
 🖨️ **Colour web page:** `docs/agents/bridging-to-the-us.html`
 
@@ -18,7 +18,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Most-named problem | Language. Sasaki, Morii and Oda all name it first; food comes second. |
 | Case studies | Rintaro Sasaki 佐々木麟太郎, Shotaro Morii 森井翔太郎, Shoki Oda 織田翔希 |
 | Money labels | OFFICIAL = announced by a club or league. REPORTED = from news media. ESTIMATE = a rough figure. |
-| Date of research | 21 November 2026. Last weekly check: 2 December 2026. |
+| Date of research | 21 November 2026. Last weekly check: 16 December 2026. |
 
 ## 🧒 1. In short
 - There are three roads from Japan to Major League Baseball (MLB). The old road goes through Japan's pro league and can take up to nine years. The two new roads skip Japan's pro league. ([source](https://www.mlb.com/ja/news/rintaro-sasaki-announces-plan-to-sign-with-marlins-via-social-media))
@@ -105,7 +105,7 @@ Born 15 December 2006 in Tokyo. Hits left-handed, pitches right-handed and also 
 | His own verdict | He does not know if this is the shortest road. He wanted to play inside an organisation that has major leaguers in it. | [link](https://www.daily.co.jp/mlb/2026/11/17/0021042439.shtml) |
 | 18 Nov 2026 | He sat in on the Athletics' meeting with Shoki Oda at Yokohama High School, as the 'senior' who took the same road. 「どういう生活かを一番に伝えたかった」 ("Above all I wanted to tell him what the life is like"). | [link](https://www.daily.co.jp/mlb/2026/11/18/0021045940.shtml) |
 
-## 🔥 6. Case study 3: Shoki Oda (undecided, as of 2 December 2026)
+## 🔥 6. Case study 3: Shoki Oda (reported to have chosen the Giants, as of 16 December 2026)
 18 years old. Right-handed pitcher from Yokohama High School, fastest pitch 157 km/h. Grew up in Kitakyushu and chose to move to Yokohama for high school. Everything below can change quickly.
 
 | Date | What happened | Source |
@@ -130,7 +130,10 @@ Born 15 December 2006 in Tokyo. Hits left-handed, pitches right-handed and also 
 | 1 Dec | US reporter Francys Romero (a member of the US baseball writers' association) posted that, according to people in the industry, Oda is still waiting and watching before he decides his future. Daily Sports relayed the post. It names no agent and carries no words from Oda or the Giants. No decision announced. | [link](https://www.daily.co.jp/baseball/2026/12/01/0021094101.shtml) |
 | 1–2 Dec (lockout) | MLB's labour agreement ended and a lockout began. Sports Business Journal reported that MLB has told clubs the international amateur signing period, which normally opens on 15 January, will be postponed during a lockout. That is the window Oda would need in order to sign with an MLB club. No new date was given. | [link](https://x.com/SBJ/status/2127508112701542864) |
 | 2 Dec (what it means for Oda) | Chunichi Sports: the lockout gives him 'blank time'. A person in US baseball (not named) said contracts will be frozen. Oda's side has set no deadline for its answer, and the Giants have about four months (to 31 March 2027) to change his mind. (Headline only read.) | [link](https://news.yahoo.co.jp/articles/7384b1a275aa20851e4d3bd6a6619269191ce1a1) |
-| Next | The lockout has started and the 15 January 2027 signing date is reported to be postponed, with no new date. A proposed international draft could delay an MLB signing further. The Giants' right runs to 31 March 2027. Full step-by-step on the Hideki Matsui page. | [link](https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html) |
+| 17 Dec, Japan time (reported decision) | Sports Hochi: Oda has decided to join the Yomiuri Giants and is expected to say so himself within days. The headline calls it a big turnaround after he announced a US challenge and was drafted first anyway, and credits manager Hideki Matsui's sudden trip back to Japan and their first meeting. Full-Count reports the same. This is a media report, not yet an announcement by Oda or the club. (Headlines only read.) | [link](https://news.yahoo.co.jp/articles/ac9c01e539d1cc8a3b0a14e1162ee581e3b0b674) |
+| 17 Dec (why, as Sports Hochi explains it) | Sports Hochi's explainer headline gives the background as the lockout with no end in sight: too many unknowns, a risk of being left 'in limbo' (中ぶらりん) and a risk of ending up at a club that is not his first choice. (Headline only read.) | [link](https://news.yahoo.co.jp/articles/03b1e4a815632fab136a90b8ba78506befb036d0) |
+| 16 Dec, US time (US reaction) | US outlets that follow the Dodgers reported the decision as a loss for the Dodgers and linked it to the lockout. These relay the Japanese reports; they are not a separate confirmation. | [link](https://dodgerblue.com/mlb-lockout-shoki-oda-decision-sign-yomiuri-giants-not-dodgers/2026/12/16) |
+| Next | Reported 17 December: he has chosen the Giants and will announce it within days. Still to come and not yet seen: his own statement, the contract and its money, and whether anything is agreed about moving to MLB later through the 'posting' sale (route 1 on this page). Until he signs, the Giants' right runs to 31 March 2027. Full step-by-step on the Hideki Matsui page. | [link](https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html) |
 
 ## 🧳 7. Life support: who provides it and who pays
 The same need is met very differently depending on the player's level. 'Not stated' means no source I found says who pays.
@@ -276,7 +279,7 @@ Reader comments are opinions and are never used as a source for facts on this pa
 - Sasaki's and Morii's US agents or advisers: none is named in the sources found. Sasaki's management (Nice Guy Partners) is confirmed; whether it or someone else negotiated with the Marlins is not.
 - A Tokyo Sports article (2024) says a 'skilled agent' introduced Sasaki to US colleges. It gives no name, and it conflicts with accounts that Stanford's coaches found him by video. Left out of the tables.
 - Which Japanese management company handles Oda. US media describe it only as linked to the company that supported Yamamoto and Roki Sasaki. Tabloid claims that it is the advertising agency Dentsu are not confirmed on the record.
-- Whether Oda will sign with Wasserman or any US agency: no report says so as of 2 December 2026.
+- Whether Oda will sign with Wasserman or any US agency: no report says so as of 16 December 2026.
 - How long international amateur signings will be frozen in the MLB lockout, and the new opening date. Sports Business Journal reported (late November to 2 December 2026) that MLB told clubs the signing period that normally opens on 15 January will be postponed during a lockout (https://x.com/SBJ/status/2127508112701542864). No public MLB announcement was seen at the weekly check on 2 December 2026, and only headlines were read. In the 2021–22 lockout such signings went ahead.
 - The value of Sasaki's Stanford scholarship (about ¥50 million over four years) comes from one Japanese sports paper.
 - Morii's 2026 Single-A games: Daily Sports says 53, Number and Baseball-Reference say 63. The batting average (.227) and pitching line agree.
@@ -285,5 +288,5 @@ Reader comments are opinions and are never used as a source for facts on this pa
 - Fees charged by Nice Guy Partners, Athlete Brand Japan and amateur advisers: not published in any source found.
 - The Daily Sports question-and-answer with Morii and parts of the Number and Sportiva articles are behind paywalls; only the free parts were read.
 - Whether any MLB club has a written programme for Japanese minor leaguers (language classes, host families). Not found.
-- When Oda will decide. Chunichi Sports (2 December 2026) says his side has set no deadline; Japanese tabloids say the decision may slip into 2027 or that he may now choose the Giants or a US college. Those are opinions, not announcements.
+- Oda and the Giants: Sports Hochi and Full-Count reported on 17 December 2026 (Japan time) that he has decided to join. At the weekly check on 16 December (US time) only headlines could be read. Not confirmed: a statement by Oda or the club, the date of a press conference, the contract money, and any promise about a later move to MLB.
 
