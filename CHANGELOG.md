@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.79** | 2026-12-21 |  | Teruaki Sato's Cubs pay is now reported year by year ($8 million in 2027 rising to $24 million), and Seiya Suzuki is reported to be joining the Padres. | 26 | 164,234 | about 15 minutes (automatic 10-day check; 6 web searches, 5 pages tried, 4 opened) |
 | 🤖 **v0.4.78** | 2026-12-20 |  | Maya Yoshida is joining his hometown club V-Varen Nagasaki (first J.League club since 2009), and Hideki Matsui flew to Japan to meet draft pick Shoki Oda. | 26 | 163,344 | about 15 minutes (automatic weekly check; 10 web searches, 2 pages opened) |
 | 🤖 **v0.4.77** | 2026-12-16 |  | Bridging to the US page: Shoki Oda is reported to have decided to join the Yomiuri Giants instead of going straight to the US. | 26 | 162,596 | about 10 minutes (no helpers; 6 web searches, no pages opened) |
 | **v0.4.76** | 2026-12-12 |  | The home page is now titled "People I follow / Reading and Movies". | 26 | 162,367 | about 5 minutes (no helpers) |
@@ -116,6 +117,26 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.79 — 2026-12-21
+**🤖 Found by: 10-day Sato check**
+**Summary:** Teruaki Sato's Cubs pay is now reported year by year ($8 million in 2027 rising to $24 million), and Seiya Suzuki is reported to be joining the Padres.  
+**Pages on site:** 26  
+**Words on site:** 164234  
+**Time spent:** about 15 minutes (automatic 10-day check; 6 web searches, 5 pages tried, 4 opened)
+
+**What changed**
+- `Sports/Baseball/teruaki-sato/data.json`: new status, one new timeline row, four new headlines, new money rows (yearly pay, no-trade clause, one new row in the pay-changes table, 2027 bar in the chart changed from the average to the reported first-year salary), position line, three "Now and next" rows, and the "Not verified" list updated.
+- MLB Trade Rumors, quoting AP's Jay Cohen (REPORTED, page opened): $8M, $18M, $23M, $23M, $24M, $24M for 2027 to 2032; full no-trade clause for two seasons, then eight clubs he can refuse. A no-trade clause means the club cannot trade him without his consent. [Source](https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html)
+- Chicago Sun-Times (29 Nov, page opened): Seiya Suzuki reportedly agreed with the San Diego Padres, 5 years and $110 million (REPORTED); the Cubs called Sato an outfielder. [Source](https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres)
+- Chicago Sun-Times (1 Dec, page opened): MLB announced the lockout on Tuesday 1 Dec; Sato is meant for right field and the middle of the lineup; invited to work out with Alex Bregman in Arizona in February. [Source](https://chicago.suntimes.com/cubs/2026/12/01/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-trevor-rogers-teruaki-sato-hiromi-itoh-contract)
+- Sportiva (8 Dec, page 3 opened): Cubs baseball chief Jed Hoyer says strikeouts are part of Sato's game and the first year is usually the hardest. [Source](https://sportiva.shueisha.co.jp/clm/baseball/mlb/2026/12/08/mlb_13/?page=3)
+- Kept in "Not verified": signing bonus, opt-outs, the official fee to Hanshin, the uniform number, an official Padres confirmation for Suzuki, and whether the Bregman workout happens.
+- `Sports/README.md`: status and date for Sato.
+- No news about the agent Shawn Novak or VC Sports Group. No new rumours added.
+
+**Why**
+- The 10-day check found pay details that settle part of an open item on the page, and the page still said it was unknown whether Suzuki would return.
 
 ## v0.4.78 — 2026-12-20
 **🤖 Found by: weekly scheduled check**
