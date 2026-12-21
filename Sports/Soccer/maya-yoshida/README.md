@@ -2,8 +2,8 @@
 
 > Japanese centre-back (a defender who plays in the middle of the back line). He played in the top division of six countries, captained Japan at a World Cup, and captained LA Galaxy to the 2024 MLS Cup.
 
-**Last updated:** 2026-11-21  
-**📌 Status:** Free agent. His LA Galaxy contract ended on 20 Nov 2026. He has NOT announced retirement. Next step: undecided.
+**Last updated:** 2026-12-20  
+**📌 Status:** Joining V-Varen Nagasaki (Japan, J1 League), his hometown club. The club announced a 'basic agreement' (the main terms are agreed; the final paperwork comes later) for a permanent transfer on 19 Dec 2026. It is his first J.League club since 2009. He said he is ready to retire if the team drops to J2. He has not played for them yet.
 
 🖨️ **Colour web page (best for printing):** `docs/sports/soccer/maya-yoshida.html`
 
@@ -15,7 +15,7 @@ _This file is generated from `data.json` by `tools/build.py`. Edit `data.json`, 
 | Born | 24 August 1988, Nagasaki, Japan (age 38) |
 | Position | Centre-back |
 | Height | 1.89 m |
-| Club career | 2007 to 2026: Japan, Netherlands, England, Italy, Germany, USA |
+| Club career | 2007 to 2026: Japan, Netherlands, England, Italy, Germany, USA. Dec 2026: agreed to join V-Varen Nagasaki (Japan) |
 | Club matches | 580 matches, 36 goals (all competitions, added up from the season table below) |
 | Japan national team | 127 caps (official matches), 12 goals, 2010 to 2026 |
 | Big tournaments | 3 World Cups (2014, 2018, 2022) and 3 Olympics (2008, 2012, 2021) |
@@ -134,6 +134,7 @@ _Matches in all competitions (league, cups, continental). Source: English Wikipe
 | 2024 | 36 | 🇺🇸 | Captain of LA Galaxy. Starts every league match. Wins the MLS Cup (7 Dec), his first club trophy. Club Defender of the Year. |
 | 2025 | 37 | 🇺🇸 | Signs a new 2-year deal (18 Jan) with a pay cut. Galaxy have a very bad season (14th in the West). 👶 Announces his second child, a son, on 12 Nov (age 37). |
 | 2026 | 38 | 🇺🇸 | Farewell match for Japan (31 May, 127th cap). Travels to the World Cup as a non-playing support member. Gets a US green card (16 July). Loses his starting place from September; knee injury. Contract ends 20 Nov; future undecided. |
+| Dec 2026 | 38 | 🇯🇵 | 14 Dec: at the players' union 30th anniversary ceremony in Tokyo he says his injury is much better and 'all that is left is to decide on a club'. 19 Dec: V-Varen Nagasaki, the J1 club of his home city, announce a basic agreement for a permanent transfer. It is his first J.League club since 2009. He says he is ready to retire if the team is relegated to J2. |
 
 ### Season by season (all competitions)
 | Season | Club | Matches | Goals |
@@ -200,6 +201,10 @@ _Matches in all competitions (league, cups, continental). Source: English Wikipe
 | 2026-11-20 | 🇬🇧 English | [LA Galaxy Announce 2026 Roster Decisions](https://www.lagalaxy.com/news/la-galaxy-announce-2026-roster-decisions) (LA Galaxy (official)) | (same) | The official news: out of contract after 117 matches as captain. |
 | 2026-11-21 | 🇯🇵 Japanese | [吉田麻也、契約満了で退団　LAギャラクシー発表　去就は未定　昨夏加入FW古橋亨梧は２季目へ](https://news.yahoo.co.jp/pickup/6603399) (Nikkan Sports) | Yoshida leaves as contract expires, LA Galaxy announce; future undecided; Kyogo Furuhashi stays for a 2nd season | The article you sent. It says 'leaving', not 'retiring'. |
 | 2026-11-21 | 🇯🇵 Japanese | [吉田麻也の人徳とリーダーシップ　退団する主将にLAギャラクシーGM「プロ選手としても模範」](https://news.yahoo.co.jp/articles/b1e6ff9cb36ec0ec9a8991818348363f530ce7fe) (Nikkan Sports) | Yoshida's character and leadership: Galaxy GM on the departing captain: 'a model as a professional' | How his last club describes him on the day he leaves. |
+| 2026-12-15 | 🇯🇵 Japanese | [元日本代表主将・吉田麻也が去就に言及　来季２１年目、現役続行か問われ「それも含めて考えます」　日本プロサッカー選手会３０周年記念式典](https://www.daily.co.jp/soccer/2026/12/15/0021137095.shtml) (Daily Sports) | Former Japan captain Maya Yoshida speaks about his future; asked if he will play a 21st season: 'I will think about that too'; at the players' union 30th anniversary ceremony | His own words five days before the move: the injury is much better and only the club was left to decide. |
+| 2026-12-19 | 🇯🇵 Japanese | [吉田 麻也 選手 完全移籍加入 基本合意のお知らせ](https://www.v-varen.com/news/255698.html) (V-Varen Nagasaki (official)) | Notice: basic agreement for Maya Yoshida to join on a permanent transfer | The club's own announcement: the official source for the move (headline only; the page itself was not opened). |
+| 2026-12-19 | 🇯🇵 Japanese | [電撃発表!吉田麻也選手がV・ファーレン長崎へ「このスタジアムでプレーしたくて帰ってきました」故郷で再出発 「J2に降格した場合、引退する覚悟」](https://news.yahoo.co.jp/articles/9e0446c342aed969bc81998617a148da365ea23d) (NBC Nagasaki Broadcasting (via Yahoo! News Japan)) | Surprise announcement! Maya Yoshida to V-Varen Nagasaki: 'I came back because I wanted to play in this stadium'; a new start at home; 'ready to retire if we are relegated to J2' | Local TV on his first words in Nagasaki, including the retirement pledge (headline only). Yahoo links die within weeks. |
+| 2026-12-19 | 🇯🇵 Japanese | [吉田麻也が長崎への完全移籍加入で基本合意! 2009年以来のJリーグ復帰](https://web.gekisaka.jp/news/jleague/detail/?465448-465448-fl=) (Gekisaka) | Maya Yoshida reaches a basic agreement to join Nagasaki on a permanent transfer! First J.League return since 2009 | A football news site confirming the same move (headline only). |
 
 ## 🌱 6. Roots: where he comes from
 - **🏠 A house full of people:** His father liked a lively home and later opened a boarding house. Guests were always around, so Maya grew up talking with older people. He connects his easy way with people to this. ([source](https://www.soccer-king.jp/sk_column/article/84825.html))
@@ -536,6 +541,8 @@ _Read on 2026-11-21. The top 30 of 141 reader comments in 'recommended' order (1
 - LA Galaxy finishing 11th in the West in 2026 comes from a fan-site summary, not an official table.
 - The ages of MLS signings come from one independent analysis; the league has not published its own figure here.
 - Full text of his old blog posts (Ameba, LINE BLOG): both blogs are offline; only news reports and short excerpts were read. Checked 21 Nov 2026.
+- Nagasaki move, details not confirmed from the club's own page (checked 20 Dec 2026): a web magazine (MediaDogs) says the contract is for more than one year, that he joins training after the new year, that he can be registered to play from 1 Feb 2027, and that Nagasaki were 19th in J1 (in the relegation places) on the day. Source: https://mediadogs.jp/2026/12/20/yoshida-maya-nagasaki-retire-if-relegated/
+- Nagasaki move: his shirt number is reported as 3 in a Sporting News Japan headline, not checked on the club page. His salary and who (which agent) handled the move are not confirmed. Source: https://news.yahoo.co.jp/articles/68f3813bb59f7ac39ec1dd0f76cc07b4643917f6
 
 ## 🎥 Appendix: videos and interviews
 I could not confirm direct YouTube links from my tools, so the YouTube rows are SEARCH links: click and the video with that exact title should be at or near the top. The other rows are direct links to official pages.

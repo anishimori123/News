@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| 🤖 **v0.4.78** | 2026-12-20 |  | Maya Yoshida is joining his hometown club V-Varen Nagasaki (first J.League club since 2009), and Hideki Matsui flew to Japan to meet draft pick Shoki Oda. | 26 | 163,344 | about 15 minutes (automatic weekly check; 10 web searches, 2 pages opened) |
 | 🤖 **v0.4.77** | 2026-12-16 |  | Bridging to the US page: Shoki Oda is reported to have decided to join the Yomiuri Giants instead of going straight to the US. | 26 | 162,596 | about 10 minutes (no helpers; 6 web searches, no pages opened) |
 | **v0.4.76** | 2026-12-12 |  | The home page is now titled "People I follow / Reading and Movies". | 26 | 162,367 | about 5 minutes (no helpers) |
 | **v0.4.75** | 2026-12-12 |  | Movies list: every name in the "Main actors" column is now a link to that person's Wikipedia page. | 26 | 162,367 | about 10 minutes (no helpers) |
@@ -115,6 +116,32 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.78 — 2026-12-20
+**🤖 Found by: weekly scheduled check**
+**Summary:** Maya Yoshida is joining his hometown club V-Varen Nagasaki (first J.League club since 2009), and Hideki Matsui flew to Japan to meet draft pick Shoki Oda.  
+**Pages on site:** 26  
+**Words on site:** 163344  
+**Time spent:** about 15 minutes (automatic weekly check; 10 web searches, 2 pages opened)
+
+**What changed**
+- `Sports/Soccer/maya-yoshida/data.json`: new status, one new timeline row, four new headlines, two new "Not verified" items.
+- V-Varen Nagasaki (official, 19 Dec): basic agreement for Yoshida to join on a permanent transfer. A "basic agreement" means the main terms are agreed and the final paperwork comes later. [Source](https://www.v-varen.com/news/255698.html)
+- NBC Nagasaki Broadcasting: his first words, including that he is ready to retire if the team is relegated to J2. [Source](https://news.yahoo.co.jp/articles/9e0446c342aed969bc81998617a148da365ea23d)
+- Gekisaka: first J.League return since 2009. [Source](https://web.gekisaka.jp/news/jleague/detail/?465448-465448-fl=)
+- Daily Sports (15 Dec, page opened): on 14 Dec he said his injury is much better and only the club was left to decide. [Source](https://www.daily.co.jp/soccer/2026/12/15/0021137095.shtml)
+- Kept in "Not verified": contract length, training and registration dates, league position (MediaDogs, page opened) and shirt number 3 (headline only). Salary and agent for this move: not confirmed.
+- `Sports/Baseball/hideki-matsui/data.json`: new status, one new timeline row, four new headlines, one new "Not verified" item.
+- Jiji Press (14 Dec): Matsui met Shoki Oda in person. [Source](https://www.jiji.com/jc/article?k=2026121400570&g=spo&m=rss)
+- Nikkei on the same meeting. [Source](https://www.nikkei.com/article/DGXZQODH141X20U6A211C2000000/)
+- Full-Count: a surprise trip to Japan and 30 minutes of talks. [Source](https://news.yahoo.co.jp/articles/d6ee53ebb34722b73f330956e7c20567da59ce43)
+- Nikkan Sports: Oda described as joining the Giants. [Source](https://news.yahoo.co.jp/articles/3ea223e9a395fe1421fda31311e1257a439eff20)
+- The Matsui items are headlines only: the article page could not be opened in this run.
+- `Sports/README.md`: status and date for Yoshida, date for Matsui.
+- No confirmed news for Hideo Nomo, Teruaki Sato or Asashoryu.
+
+**Why**
+- The weekly check found that Yoshida's open question (his next club) is answered by the club itself, and that Matsui's status line (not due in Japan until mid-January) was out of date.
 
 ## v0.4.77 — 2026-12-16
 **🤖 Found by: weekly scheduled check**

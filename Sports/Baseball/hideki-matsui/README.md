@@ -2,8 +2,8 @@
 
 > 'Godzilla'. A country boy from Ishikawa who was walked on purpose five times in one famous high-school game, became the cleanup hitter of Japan's most popular club under Shigeo Nagashima, then left as a free agent for the New York Yankees. 507 home runs in Japan and America together. World Series MVP in 2009, and gone from the Yankees six weeks later, which is why some Japanese fans still say the club did not treat him right. This page tests that belief against the record: the club did not try to keep him, and he has written that it left him sad and frustrated; but he calls wearing the pinstripes the happiest thing in his career, and the Yankees have honoured and employed him ever since. In October 2026 he went home to manage the Giants because, in his words, love for the club outweighed everything. Known in two countries for the same thing: he never made excuses and never spoke badly of anyone in public.
 
-**Last updated:** 2026-11-30  
-**📌 Status:** Manager of the Yomiuri Giants (Japan) since 23 Oct 2026: 3-year contract, uniform number 90. Retired as a player in Dec 2012. Lives in the New York area; flew back there on 19 Nov 2026 and is expected in Japan again in mid-January 2027.
+**Last updated:** 2026-12-20  
+**📌 Status:** Manager of the Yomiuri Giants (Japan) since 23 Oct 2026: 3-year contract, uniform number 90. Retired as a player in Dec 2012. Lives in the New York area. In mid-December 2026 he flew to Japan and met the Giants' first-round draft pick, pitcher Shoki Oda, in person (reported 14 Dec); Oda is since reported to have chosen the Giants. Where Matsui is now is not confirmed.
 
 🖨️ **Colour web page (best for printing):** `docs/sports/baseball/hideki-matsui.html`
 
@@ -125,6 +125,7 @@ _Sources: the official NPB player page for 1993–2002 and Baseball-Reference fo
 | 2024 | 49 | 🇯🇵 | After the Noto earthquake hits his home prefecture, hosts a baseball day for about 150 children from the damaged towns (5 May). In September plays on Ichiro's team at Tokyo Dome and hits a home run. |
 | 2025 | 50 | 🇯🇵 | 3 June: Shigeo Nagashima dies. Matsui flies from New York, sits alone with him, gives the eulogy at the funeral, and says he has a promise to keep. Nagashima's daughter reveals that the 'promise' was their running joke that he would one day manage the Giants. |
 | 2026 | 52 | 🇯🇵 | 23 October: named manager of the Yomiuri Giants, 24 years after leaving. Three-year contract, number 90. 'My love for the Giants in the end outweighed everything.' |
+| Dec 2026 | 52 | 🇯🇵 | Flies in from the USA and meets first-round draft pick Shoki Oda (Yokohama High School) in person for the first time (reported 14 Dec). Jiji Press quotes him promising to 'support him responsibly'. Days later Oda is reported to have chosen the Giants over going straight to the USA. |
 
 ### Season by season (regular season; Japan's top league 1993–2002, MLB 2003–2012)
 | Season | Club | Games | Batting average | Home runs | RBI |
@@ -169,6 +170,10 @@ _Sources: the official NPB player page for 1993–2002 and Baseball-Reference fo
 ## 📰 5. Headline news
 | Date | Lang | Headline (original) | English | Why it matters |
 |---|---|---|---|---|
+| 2026-12-17 | 🇯🇵 Japanese | [巨人入りの横浜・織田翔希、松井秀喜監督との面談で投げかけた質問「どのような球団なのか」](https://news.yahoo.co.jp/articles/3ea223e9a395fe1421fda31311e1257a439eff20) (Nikkan Sports (via Yahoo! News Japan)) | Yokohama's Shoki Oda, who is joining the Giants: the question he put to manager Hideki Matsui at their meeting: 'What kind of club is it?' | The result of the visit: Oda is described as joining the Giants (headline only; the date is my best reading, see Not verified). Yahoo links die within weeks. |
+| 2026-12-14 | 🇯🇵 Japanese | [巨人の松井秀喜監督、織田翔希投手と面談 「責任持ってサポート」―プロ野球・入団交渉](https://www.jiji.com/jc/article?k=2026121400570&g=spo&m=rss) (Jiji Press) | Giants manager Hideki Matsui meets pitcher Shoki Oda: 'we will support him responsibly'; pro baseball signing talks | A news agency confirming the meeting (headline only). |
+| 2026-12-14 | 🇯🇵 Japanese | [プロ野球:巨人・松井秀喜新監督、強行指名の横浜高・織田と面談「目の力強い」](https://www.nikkei.com/article/DGXZQODH141X20U6A211C2000000/) (Nikkei) | Pro baseball: new Giants manager Hideki Matsui meets Yokohama High's Oda, whom the club drafted against his stated wish: 'his eyes are strong' | Japan's main business newspaper on the same meeting (headline only). |
+| 2026-12-14 | 🇯🇵 Japanese | [巨人・松井秀喜監督が織田と初面談 電撃来日で30分の入団交渉、報道陣90人騒然「有意義な時間」](https://news.yahoo.co.jp/articles/d6ee53ebb34722b73f330956e7c20567da59ce43) (Full-Count (via Yahoo! News Japan)) | Giants manager Hideki Matsui meets Oda for the first time: a surprise trip to Japan, 30 minutes of signing talks, 90 reporters in a stir: 'a meaningful time' | His first face-to-face move as manager in a signing (headline only; the date is my best reading). |
 | 2026-11-26 | 🇯🇵 Japanese | [巨人、ドラ1織田翔希に異例の背番号「55」提示 初面談で誠意…松井秀喜監督の意向「ぜひ織田投手に」](https://news.infoseek.co.jp/article/fullcount_2050761/) (Full-Count) | Giants offer first-round pick Shoki Oda the unusual number 55; sincerity at the first meeting; manager Hideki Matsui's wish: 'by all means, to Oda' | Matsui's first real move in the negotiation, made from New York. |
 | 2026-11-29 | 🇯🇵 Japanese | [鈴木誠也獲得レース「ヤンキースが遅れて参戦してきた」米記者ポスト　最有力はパドレス　条件は192億円”サトテル超え”か](https://news.yahoo.co.jp/articles/55c944efa1df05f6dbc2e0010265700d01a5ae94) (Chunichi Sports (via Yahoo! News Japan)) | Race to sign Seiya Suzuki: 'the Yankees have joined late', US reporter posts; Padres are favourites; terms said to be 19.2 billion yen, more than Teruaki Sato? | The article you sent. It is not about Matsui at all; one reader comment under it says the Yankees never apologised for how they treated him. That comment is the trigger for this page. |
 | 2026-11-19 | 🇯🇵 Japanese | [【巨人】松井秀喜監督が米ニューヨークへ帰国　再来日は来年１月中旬の見込み](https://www.tokyo-sports.co.jp/articles/-/410439) (Tokyo Sports) | Giants manager Hideki Matsui goes home to New York; expected back in Japan in mid-January | The newest news about Matsui himself. |
@@ -995,6 +1000,7 @@ _Read on 2026-11-29. All 20 top-level comments, plus the 3 replies under the Mat
 - His part, if any, in the Yankees' approaches to Tanaka (before signing), Kikuchi, Sasaki, Murakami, Okamoto, Sato and Suzuki.
 - Details of his Tarrytown (18 May 2024) and Ardsley (12 Oct 2024) clinics beyond the dates in the foundation's filing: the venue is the owner's identification from video, and the exact dates of several YouTube clinic videos are worked out from 'posted N days ago', not stated. Whether he plays in any local adult league in Westchester: no source found.
 - Oda: his own reaction to number 55; the exact wording of the posting promise; the bonus the Giants offered; whether the '10 MLB clubs' count is right (another report says 12 planned); whether Matsui has spoken to Oda or his family privately.
+- Oda meeting, Dec 2026 (checked 20 Dec 2026): only headlines were read. Not confirmed: the exact day and place of the meeting, the publication dates of the Full-Count and Nikkan Sports articles, an official Giants or Oda statement that he has signed, and whether Matsui has flown back to New York. A Daily Shincho column calls the story 'too beautiful' and questions it (opinion, not fact): https://news.yahoo.co.jp/articles/1db9ac89e7eeb6159f5198ec37eb3820d76a0202
 
 ## 🎥 Appendix: videos and interviews
 Links seen in search results; I did not open the videos, so titles and dates come from the listings. No photo or video of him is stored on this site.
