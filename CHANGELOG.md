@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| 🤖 **v0.4.80** | 2026-12-23 |  | Bridging to the US page: Shoki Oda himself announced on 18 December that he will join the Yomiuri Giants, and Rintaro Sasaki gave off-season interviews in Japan. | 26 | 164,600 | about 15 minutes (automatic weekly check; 5 web searches, 0 pages opened: Yahoo! News Japan refused the page reader and the other page reads were stopped) |
 | **v0.4.79** | 2026-12-21 |  | Teruaki Sato's Cubs pay is now reported year by year ($8 million in 2027 rising to $24 million), and Seiya Suzuki is reported to be joining the Padres. | 26 | 164,234 | about 15 minutes (automatic 10-day check; 6 web searches, 5 pages tried, 4 opened) |
 | 🤖 **v0.4.78** | 2026-12-20 |  | Maya Yoshida is joining his hometown club V-Varen Nagasaki (first J.League club since 2009), and Hideki Matsui flew to Japan to meet draft pick Shoki Oda. | 26 | 163,344 | about 15 minutes (automatic weekly check; 10 web searches, 2 pages opened) |
 | 🤖 **v0.4.77** | 2026-12-16 |  | Bridging to the US page: Shoki Oda is reported to have decided to join the Yomiuri Giants instead of going straight to the US. | 26 | 162,596 | about 10 minutes (no helpers; 6 web searches, no pages opened) |
@@ -117,6 +118,27 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.80 — 2026-12-23
+**🤖 Found by: weekly scheduled check**
+**Summary:** Bridging to the US page: Shoki Oda himself announced on 18 December that he will join the Yomiuri Giants, and Rintaro Sasaki gave off-season interviews in Japan.  
+**Pages on site:** 26  
+**Words on site:** 164600  
+**Time spent:** about 15 minutes (automatic weekly check; 5 web searches, 0 pages opened: Yahoo! News Japan refused the page reader and the other page reads were stopped)
+
+**What changed**
+- `Agents/bridging-to-the-us/data.json`: four new rows and a new "Next" row in the Oda case study, new section title, two new rows in the Sasaki case study, new status, and the "Not verified" list updated. All items below come from headlines seen in search results; no page could be opened.
+- Oda announced at a press conference that he will join the Giants and said he wants to play under manager Hideki Matsui (Sports Hochi). [Source](https://news.yahoo.co.jp/articles/fbff27624aafaa71e197490c3de9b3bd1b1ad52b)
+- The press conference was set for the morning of the 18th (Mainichi). [Source](https://news.yahoo.co.jp/articles/dd5b2dbb8d8b53024471d6fb6a36c4631c174e3d)
+- His speech linked his birthday to the death anniversary of Shigeo Nagashima (Sankei Sports). [Source](https://news.yahoo.co.jp/articles/9f16015c4b2cc5ea3e0784ac764a19209f46dd2c)
+- Giants executive Mizuno said the club will support him with everything it has (Sports Hochi). [Source](https://news.yahoo.co.jp/articles/44c9cffad323402b58fb659cf96e0537b1d96d77)
+- His school's vice-principal asked the public to hold back criticism (Daily Sports). [Source](https://news.yahoo.co.jp/articles/44f0584122cd3b4a91288da94360f14e33c966b5)
+- Sasaki checked his batting form with Yoshinobu Takahashi and said he will try a new fielding position (THE DIGEST). [Source](https://news.yahoo.co.jp/articles/ad9ffa0bf7687904db742198e153f74d83a02a4c)
+- Sasaki talked on 21 December about what surprised him at the Marlins (Sponichi). [Source](https://news.infoseek.co.jp/article/sponichin_20261221_0102/)
+- Not added as fact: the contract money, the uniform number 55 (headline with no date seen), and whether the 15 January signing day is suspended (two US headlines disagree). These are in "Not verified".
+
+**Why**
+- The 16 December entry was only a media report. Oda's own announcement settles his choice: he moves from the "straight to the US" road to the "Japanese pro baseball first" road.
 
 ## v0.4.79 — 2026-12-21
 **🤖 Found by: 10-day Sato check**

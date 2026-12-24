@@ -4,8 +4,8 @@
  "name_ja": "日本人選手とアメリカをつなぐ",
  "emoji": "🌉",
  "order": 8,
- "updated": "2026-12-16",
- "status": "Three young players are testing three different roads at the same time. Rintaro Sasaki (Stanford, then the Miami Marlins in July 2026) has not yet played a professional game because of a visa delay. Shotaro Morii has finished his second minor-league year with the Athletics. Shoki Oda said in October 2026 that he will go to the US and was still drafted first by the Yomiuri Giants. He finished meeting ten MLB clubs on 18 November and met the Giants face to face for the first time on 26 November (Japan time). MLB's labour agreement ended on 1 December with no new deal and a lockout (owners shutting out the players) began, which was reported to postpone the 15 January signing date for international amateurs. On 17 December (Japan time) Sports Hochi and Full-Count reported that Oda has decided to join the Giants and will say so himself within days; the headlines credit manager Hideki Matsui's visit and the open-ended lockout. This is a media report: as of 16 December (US time) no statement by Oda or the Giants and no contract had been seen at the weekly check.",
+ "updated": "2026-12-23",
+ "status": "Three young players are testing three different roads at the same time. Rintaro Sasaki (Stanford, then the Miami Marlins in July 2026) has not yet played a professional game because of a visa delay. Shotaro Morii has finished his second minor-league year with the Athletics. Shoki Oda said in October 2026 that he will go to the US and was still drafted first by the Yomiuri Giants. He finished meeting ten MLB clubs on 18 November and met the Giants face to face for the first time on 26 November (Japan time). MLB's labour agreement ended on 1 December with no new deal and a lockout (owners shutting out the players) began, which was reported to postpone the 15 January signing date for international amateurs. On 18 December Oda himself announced at a press conference that he will join the Giants, saying he wants to play under manager Hideki Matsui (headlines of Sports Hochi, Mainichi, Sankei Sports and Daily Sports; the pages could not be opened at the 23 December check). Not yet seen: the signed contract, its money, and whether anything is agreed about a later move to MLB.",
  "summary": "A beginner's guide to how a Japanese baseball player gets to America, and who looks after daily life once he is there: language, food, housing, training, school and visas. It compares three routes (Japanese pro baseball then the 'posting' sale; a US college; a minor-league contract straight from high school), uses Rintaro Sasaki, Shotaro Morii and Shoki Oda as case studies, lists the companies already doing this as a business, and marks where support is thin for players who are not stars. Soccer (Maya Yoshida) is used only as a comparison.",
  "quick_facts": [
   [
@@ -34,7 +34,7 @@
   ],
   [
    "Date of research",
-   "21 November 2026. Last weekly check: 16 December 2026."
+   "21 November 2026. Last weekly check: 23 December 2026."
   ]
  ],
  "sections": [
@@ -396,6 +396,20 @@
         "His visa change (student to professional) was not finished before the Single-A season ended. He spent about two months at the club's Florida base unable to join team practice and trained alone. His pro career starts properly in spring 2027."
        ],
        "url": "https://kumanichi.com/articles/2037389"
+      },
+      {
+       "cells": [
+        "Dec 2026 (off-season in Japan)",
+        "THE DIGEST's headline: he checked how his batting form has changed with former Giants star Yoshinobu Takahashi, whom the headline calls his 'baseball father', and said he will try a new fielding position (the headline does not say which). (Headline only read; date not seen.)"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/ad9ffa0bf7687904db742198e153f74d83a02a4c"
+      },
+      {
+       "cells": [
+        "21 Dec 2026",
+        "Sponichi's headline: he talked about what surprised him after joining the Marlins. The headline carries his words 「悔しい」 (\"frustrating\") and 「浮いているんじゃないか」 (roughly \"maybe I stand out\"). (Headline only read, so what he was describing is not confirmed.)"
+       ],
+       "url": "https://news.infoseek.co.jp/article/sponichin_20261221_0102/"
       }
      ]
     }
@@ -510,7 +524,7 @@
   },
   {
    "emoji": "🔥",
-   "title": "Case study 3: Shoki Oda (reported to have chosen the Giants, as of 16 December 2026)",
+   "title": "Case study 3: Shoki Oda (announced on 18 December 2026 that he will join the Giants)",
    "intro": "18 years old. Right-handed pitcher from Yokohama High School, fastest pitch 157 km/h. Grew up in Kitakyushu and chose to move to Yokohama for high school. Everything below can change quickly.",
    "parts": [
     {
@@ -683,8 +697,36 @@
       },
       {
        "cells": [
+        "18 Dec (his own announcement)",
+        "Oda held a press conference (Mainichi's headline: the morning of the 18th) and announced that he will join the Yomiuri Giants. Sports Hochi's headline quotes him: 「松井監督さんの下で野球をしたい」 (\"I want to play under manager Matsui\") and 「不思議な縁」 (\"a strange bond\"). This is now his own statement, no longer only a media report. (Headlines only read; the pages could not be opened.)"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/fbff27624aafaa71e197490c3de9b3bd1b1ad52b"
+      },
+      {
+       "cells": [
+        "18 Dec (the bond he named)",
+        "Sankei Sports' headline of his speech: he pointed out that his birthday is the same date as the death anniversary of Giants legend Shigeo Nagashima. (Headline only read.)"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/9f16015c4b2cc5ea3e0784ac764a19209f46dd2c"
+      },
+      {
+       "cells": [
+        "18 Dec (the club)",
+        "Sports Hochi's headline: Giants executive Katsuhito Mizuno (head of team building) said the club wants to support him with everything it has. (Headline only read.)"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/44c9cffad323402b58fb659cf96e0537b1d96d77"
+      },
+      {
+       "cells": [
+        "18 Dec (the school)",
+        "Daily Sports' headline: at the start, Yokohama High School's vice-principal made an unusual request to the public: he is still a high-school student, so please hold back criticism and watch over him warmly as a professional too. (Headline only read.)"
+       ],
+       "url": "https://news.yahoo.co.jp/articles/44f0584122cd3b4a91288da94360f14e33c966b5"
+      },
+      {
+       "cells": [
         "Next",
-        "Reported 17 December: he has chosen the Giants and will announce it within days. Still to come and not yet seen: his own statement, the contract and its money, and whether anything is agreed about moving to MLB later through the 'posting' sale (route 1 on this page). Until he signs, the Giants' right runs to 31 March 2027. Full step-by-step on the Hideki Matsui page."
+        "He has announced the Giants. Still to come and not yet seen: the signed contract and its money, his uniform number, and whether anything is agreed about moving to MLB later through the 'posting' sale (route 1 on this page). He has now moved from route 3 to route 1. Until he signs, the Giants' right runs to 31 March 2027. Full step-by-step on the Hideki Matsui page."
        ],
        "url": "https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html"
       }
@@ -1404,7 +1446,7 @@
   "Sasaki's and Morii's US agents or advisers: none is named in the sources found. Sasaki's management (Nice Guy Partners) is confirmed; whether it or someone else negotiated with the Marlins is not.",
   "A Tokyo Sports article (2024) says a 'skilled agent' introduced Sasaki to US colleges. It gives no name, and it conflicts with accounts that Stanford's coaches found him by video. Left out of the tables.",
   "Which Japanese management company handles Oda. US media describe it only as linked to the company that supported Yamamoto and Roki Sasaki. Tabloid claims that it is the advertising agency Dentsu are not confirmed on the record.",
-  "Whether Oda will sign with Wasserman or any US agency: no report says so as of 16 December 2026.",
+  "Whether Oda will sign with Wasserman or any US agency: no report says so as of 23 December 2026.",
   "How long international amateur signings will be frozen in the MLB lockout, and the new opening date. Sports Business Journal reported (late November to 2 December 2026) that MLB told clubs the signing period that normally opens on 15 January will be postponed during a lockout (https://x.com/SBJ/status/2127508112701542864). No public MLB announcement was seen at the weekly check on 2 December 2026, and only headlines were read. In the 2021–22 lockout such signings went ahead.",
   "The value of Sasaki's Stanford scholarship (about ¥50 million over four years) comes from one Japanese sports paper.",
   "Morii's 2026 Single-A games: Daily Sports says 53, Number and Baseball-Reference say 63. The batting average (.227) and pitching line agree.",
@@ -1413,6 +1455,8 @@
   "Fees charged by Nice Guy Partners, Athlete Brand Japan and amateur advisers: not published in any source found.",
   "The Daily Sports question-and-answer with Morii and parts of the Number and Sportiva articles are behind paywalls; only the free parts were read.",
   "Whether any MLB club has a written programme for Japanese minor leaguers (language classes, host families). Not found.",
-  "Oda and the Giants: Sports Hochi and Full-Count reported on 17 December 2026 (Japan time) that he has decided to join. At the weekly check on 16 December (US time) only headlines could be read. Not confirmed: a statement by Oda or the club, the date of a press conference, the contract money, and any promise about a later move to MLB."
+  "Oda and the Giants: his announcement on 18 December 2026 is confirmed by the headlines of four Japanese outlets, but the pages could not be opened at the 23 December check (Yahoo! News Japan blocks Claude's page reader). Not confirmed: the contract date and money, his uniform number (a Kanagawa Shimbun headline says the Giants offered number 55; its date was not seen: https://www.kanaloco.jp/sports/baseball/npb/article-1323839.html), his full reasons, and any promise about a later move to MLB.",
+  "Whether the 15 January 2027 signing day for international amateurs is suspended. At the 23 December check two US headlines disagreed: one speaks of the 'signing period suspension' (https://sports.yahoo.com/mlb/articles/international-amateur-signing-period-suspension-015016989.html) and one says signing day is 'not affected by lockout' (https://www.si.com/mlb/guardians/onsi/news/mlb-international-signing-day-not-affected-by-lockout). Neither page was opened, and their dates were not seen.",
+  "Sasaki's December 2026 interviews: only headlines were read. Which new fielding position he will try, and what exactly he meant by the words in the Sponichi headline, are not confirmed."
  ]
 }
