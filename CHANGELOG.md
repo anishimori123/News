@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| 🤖 **v0.4.83** | 2026-12-27 |  | Bridging to the US page: Shoki Oda signed with the Yomiuri Giants on 22 December (number 55; reported ¥100 million signing bonus), so his "where will he go" question is settled. | 26 | 165,180 | about 10 minutes (automatic weekly check; 6 web searches, 0 pages opened: the page reader was stopped, so only headlines and search summaries were read) |
 | **v0.4.82** | 2026-12-27 |  | The home page now shows a blue "✅ Auto-updated" mark, with the date, on every page a scheduled check has changed, plus a short "Latest automatic updates" list at the top. | 26 | 164,808 | about 15 minutes (no helpers) |
 | 🤖 **v0.4.81** | 2026-12-27 |  | Hideki Matsui's first game as Giants manager is set: a practice game against DeNA in Okinawa on 16 February 2027. | 26 | 164,808 | about 10 minutes (automatic weekly check; 10 web searches, 0 pages opened: the page reader was blocked) |
 | 🤖 **v0.4.80** | 2026-12-23 |  | Bridging to the US page: Shoki Oda himself announced on 18 December that he will join the Yomiuri Giants, and Rintaro Sasaki gave off-season interviews in Japan. | 26 | 164,600 | about 15 minutes (automatic weekly check; 5 web searches, 0 pages opened: Yahoo! News Japan refused the page reader and the other page reads were stopped) |
@@ -120,6 +121,24 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.83 — 2026-12-27
+**🤖 Found by: weekly scheduled check**
+**Summary:** Bridging to the US page: Shoki Oda signed with the Yomiuri Giants on 22 December (number 55; reported ¥100 million signing bonus), so his "where will he go" question is settled.  
+**Pages on site:** 26  
+**Words on site:** 165180  
+**Time spent:** about 10 minutes (automatic weekly check; 6 web searches, 0 pages opened: the page reader was stopped, so only headlines and search summaries were read)
+
+**What changed**
+- `Agents/bridging-to-the-us/data.json`, Oda case study: he signed his contract on 22 December 2026 and held his joining press conference in Tokyo, wearing Hideki Matsui's old number 55. Source: [Kanagawa Shimbun](https://www.kanaloco.jp/sports/baseball/npb/article-1331092.html).
+- Money, REPORTED (not announced by the club): signing bonus ¥100 million, performance bonuses up to ¥50 million, salary ¥16 million; called a first for a high-school player under the current rules. Source: [Daily Sports, 22 Dec](https://www.daily.co.jp/baseball/2026/12/22/0021162224.shtml) and [Daily Sports, 23 Dec](https://www.daily.co.jp/baseball/2026/12/23/0021163400.shtml).
+- His own words: he worried every day and decided by himself; Daisuke Matsuzaka encouraged him. Source: [Daily Sports, 22 Dec](https://www.daily.co.jp/baseball/2026/12/22/0021161712.shtml).
+- MLB lockout: a 22 December headline says MLB suspended the 15 January international signings, according to the players' union. Kept under "Not verified" because no official MLB announcement was seen. Source: [El Imparcial](https://www.elimparcial.com/deporte/2026/12/22/mlb-suspende-las-contrataciones-internacionales-del-15-de-enero-por-el-paro-patronal-y-deja-en-espera-a-jovenes-prospectos-mexicanos-y-latinoamericanos-segun-el-sindicato/).
+- Status, quick facts, section title and "Not verified" updated. No confirmed news for Rintaro Sasaki or Shotaro Morii this week.
+- Seen but not added to the table: a Nikkan Gendai tabloid article about how the ¥50 million bonus can be earned.
+
+**Why**
+- The weekly check found that Oda's contract is signed, which was the main open question on this page.
 
 ## v0.4.82 — 2026-12-27
 **Summary:** The home page now shows a blue "✅ Auto-updated" mark, with the date, on every page a scheduled check has changed, plus a short "Latest automatic updates" list at the top.  

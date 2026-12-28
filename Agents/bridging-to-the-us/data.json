@@ -4,8 +4,8 @@
  "name_ja": "日本人選手とアメリカをつなぐ",
  "emoji": "🌉",
  "order": 8,
- "updated": "2026-12-23",
- "status": "Three young players are testing three different roads at the same time. Rintaro Sasaki (Stanford, then the Miami Marlins in July 2026) has not yet played a professional game because of a visa delay. Shotaro Morii has finished his second minor-league year with the Athletics. Shoki Oda said in October 2026 that he will go to the US and was still drafted first by the Yomiuri Giants. He finished meeting ten MLB clubs on 18 November and met the Giants face to face for the first time on 26 November (Japan time). MLB's labour agreement ended on 1 December with no new deal and a lockout (owners shutting out the players) began, which was reported to postpone the 15 January signing date for international amateurs. On 18 December Oda himself announced at a press conference that he will join the Giants, saying he wants to play under manager Hideki Matsui (headlines of Sports Hochi, Mainichi, Sankei Sports and Daily Sports; the pages could not be opened at the 23 December check). Not yet seen: the signed contract, its money, and whether anything is agreed about a later move to MLB.",
+ "updated": "2026-12-27",
+ "status": "Three young players are testing three different roads at the same time. Rintaro Sasaki (Stanford, then the Miami Marlins in July 2026) has not yet played a professional game because of a visa delay. Shotaro Morii has finished his second minor-league year with the Athletics. Shoki Oda said in October 2026 that he will go to the US and was still drafted first by the Yomiuri Giants. He finished meeting ten MLB clubs on 18 November and met the Giants face to face for the first time on 26 November (Japan time). MLB's labour agreement ended on 1 December with no new deal and a lockout (owners shutting out the players) began, which was reported to postpone the 15 January signing date for international amateurs. On 18 December Oda himself announced at a press conference that he will join the Giants, saying he wants to play under manager Hideki Matsui. On 22 December he signed the contract and put on number 55 at his joining press conference in Tokyo (Kanagawa Shimbun). Daily Sports reports a ¥100 million signing bonus, up to ¥50 million in performance bonuses and a ¥16 million salary (REPORTED; headlines only read at the 27 December check). His question is now settled; not yet seen is whether anything is agreed about a later move to MLB. A 22 December El Imparcial headline says MLB has suspended the 15 January international signings because of the lockout, according to the players' union.",
  "summary": "A beginner's guide to how a Japanese baseball player gets to America, and who looks after daily life once he is there: language, food, housing, training, school and visas. It compares three routes (Japanese pro baseball then the 'posting' sale; a US college; a minor-league contract straight from high school), uses Rintaro Sasaki, Shotaro Morii and Shoki Oda as case studies, lists the companies already doing this as a business, and marks where support is thin for players who are not stars. Soccer (Maya Yoshida) is used only as a comparison.",
  "quick_facts": [
   [
@@ -34,7 +34,7 @@
   ],
   [
    "Date of research",
-   "21 November 2026. Last weekly check: 23 December 2026."
+   "21 November 2026. Last weekly check: 27 December 2026."
   ]
  ],
  "sections": [
@@ -524,7 +524,7 @@
   },
   {
    "emoji": "🔥",
-   "title": "Case study 3: Shoki Oda (announced on 18 December 2026 that he will join the Giants)",
+   "title": "Case study 3: Shoki Oda (signed with the Giants on 22 December 2026)",
    "intro": "18 years old. Right-handed pitcher from Yokohama High School, fastest pitch 157 km/h. Grew up in Kitakyushu and chose to move to Yokohama for high school. Everything below can change quickly.",
    "parts": [
     {
@@ -725,8 +725,36 @@
       },
       {
        "cells": [
+        "22 Dec (signed)",
+        "Kanagawa Shimbun: he signed his contract with the Giants on 22 December and held his joining press conference in Tokyo. He put on uniform number 55, the number manager Hideki Matsui wore as a player. (Search summary only read; the page was not opened.)"
+       ],
+       "url": "https://www.kanaloco.jp/sports/baseball/npb/article-1331092.html"
+      },
+      {
+       "cells": [
+        "22 Dec (the money)",
+        "Daily Sports' headline: signing bonus ¥100 million, performance bonuses (extra pay for reaching targets) up to ¥50 million, first-year salary ¥16 million. All REPORTED, not announced by the club. The headline calls it the top terms, a first for a high-school player under the current rules, above Kazuma Okamoto and Shogo Asano. His words in the headline: 「少しでも早くチームの力になれるよう」 (\"so I can help the team as soon as I can\"). (Headline only read.)"
+       ],
+       "url": "https://www.daily.co.jp/baseball/2026/12/22/0021162224.shtml"
+      },
+      {
+       "cells": [
+        "22 Dec (his words)",
+        "Daily Sports' headline: he said he worried every day and decided by himself, and that Daisuke Matsuzaka, a famous older graduate of Yokohama High School, encouraged him. 「覚悟を持っていく」 (\"I will go in with resolve\"). He also thanked people for their reactions after the decision. (Headline only read.)"
+       ],
+       "url": "https://www.daily.co.jp/baseball/2026/12/22/0021161712.shtml"
+      },
+      {
+       "cells": [
+        "23 Dec",
+        "Daily Sports' headline: number 55 was shown to the public and he called the move 「大きな挑戦」 (\"a big challenge\"). The headline says the terms are the highest the club has given a high-school rookie. (Headline only read.)"
+       ],
+       "url": "https://www.daily.co.jp/baseball/2026/12/23/0021163400.shtml"
+      },
+      {
+       "cells": [
         "Next",
-        "He has announced the Giants. Still to come and not yet seen: the signed contract and its money, his uniform number, and whether anything is agreed about moving to MLB later through the 'posting' sale (route 1 on this page). He has now moved from route 3 to route 1. Until he signs, the Giants' right runs to 31 March 2027. Full step-by-step on the Hideki Matsui page."
+        "He is now a Giants player: signed on 22 December 2026, number 55. He has moved from route 3 to route 1 on this page. Still not seen: whether anything is agreed about moving to MLB later through the 'posting' sale, and the club's own announcement of the terms. The 31 March 2027 deadline no longer matters because he has signed. Full step-by-step on the Hideki Matsui page."
        ],
        "url": "https://anishimori123.github.io/News/sports/baseball/hideki-matsui.html"
       }
@@ -1446,7 +1474,7 @@
   "Sasaki's and Morii's US agents or advisers: none is named in the sources found. Sasaki's management (Nice Guy Partners) is confirmed; whether it or someone else negotiated with the Marlins is not.",
   "A Tokyo Sports article (2024) says a 'skilled agent' introduced Sasaki to US colleges. It gives no name, and it conflicts with accounts that Stanford's coaches found him by video. Left out of the tables.",
   "Which Japanese management company handles Oda. US media describe it only as linked to the company that supported Yamamoto and Roki Sasaki. Tabloid claims that it is the advertising agency Dentsu are not confirmed on the record.",
-  "Whether Oda will sign with Wasserman or any US agency: no report says so as of 23 December 2026.",
+  "Whether Oda has a US agency such as Wasserman: no report says so as of 27 December 2026. He signed with the Giants on 22 December 2026.",
   "How long international amateur signings will be frozen in the MLB lockout, and the new opening date. Sports Business Journal reported (late November to 2 December 2026) that MLB told clubs the signing period that normally opens on 15 January will be postponed during a lockout (https://x.com/SBJ/status/2127508112701542864). No public MLB announcement was seen at the weekly check on 2 December 2026, and only headlines were read. In the 2021–22 lockout such signings went ahead.",
   "The value of Sasaki's Stanford scholarship (about ¥50 million over four years) comes from one Japanese sports paper.",
   "Morii's 2026 Single-A games: Daily Sports says 53, Number and Baseball-Reference say 63. The batting average (.227) and pitching line agree.",
@@ -1455,8 +1483,8 @@
   "Fees charged by Nice Guy Partners, Athlete Brand Japan and amateur advisers: not published in any source found.",
   "The Daily Sports question-and-answer with Morii and parts of the Number and Sportiva articles are behind paywalls; only the free parts were read.",
   "Whether any MLB club has a written programme for Japanese minor leaguers (language classes, host families). Not found.",
-  "Oda and the Giants: his announcement on 18 December 2026 is confirmed by the headlines of four Japanese outlets, but the pages could not be opened at the 23 December check (Yahoo! News Japan blocks Claude's page reader). Not confirmed: the contract date and money, his uniform number (a Kanagawa Shimbun headline says the Giants offered number 55; its date was not seen: https://www.kanaloco.jp/sports/baseball/npb/article-1323839.html), his full reasons, and any promise about a later move to MLB.",
-  "Whether the 15 January 2027 signing day for international amateurs is suspended. At the 23 December check two US headlines disagreed: one speaks of the 'signing period suspension' (https://sports.yahoo.com/mlb/articles/international-amateur-signing-period-suspension-015016989.html) and one says signing day is 'not affected by lockout' (https://www.si.com/mlb/guardians/onsi/news/mlb-international-signing-day-not-affected-by-lockout). Neither page was opened, and their dates were not seen.",
+  "Oda and the Giants: the signing on 22 December 2026 and number 55 come from a Kanagawa Shimbun search summary, and the money (¥100 million bonus, up to ¥50 million performance bonuses, ¥16 million salary) from Daily Sports headlines. The pages could not be opened at the 27 December check, so it is not confirmed whether the papers mark the money as an estimate, as Japanese papers usually do. A Nikkan Gendai tabloid article asks whether the ¥50 million can be earned in full without pitching for the first team; that is not confirmed and is left out of the table (https://www.nikkan-gendai.com/articles/view/sports/397381). Also not confirmed: his full reasons, and any promise about a later move to MLB.",
+  "Whether the 15 January 2027 signing day for international amateurs is suspended. At the 23 December check two US headlines disagreed: one speaks of the 'signing period suspension' (https://sports.yahoo.com/mlb/articles/international-amateur-signing-period-suspension-015016989.html) and one says signing day is 'not affected by lockout' (https://www.si.com/mlb/guardians/onsi/news/mlb-international-signing-day-not-affected-by-lockout). Neither page was opened, and their dates were not seen. At the 27 December check, a 22 December 2026 El Imparcial (Mexico) headline says MLB suspended the 15 January signings because of the lockout, 'according to the union' (https://www.elimparcial.com/deporte/2026/12/22/mlb-suspende-las-contrataciones-internacionales-del-15-de-enero-por-el-paro-patronal-y-deja-en-espera-a-jovenes-prospectos-mexicanos-y-latinoamericanos-segun-el-sindicato/), and other Spanish-language and US team-site headlines say the same. No official MLB announcement and no new opening date were seen; the pages were not opened.",
   "Sasaki's December 2026 interviews: only headlines were read. Which new fielding position he will try, and what exactly he meant by the words in the Sponichi headline, are not confirmed."
  ]
 }
