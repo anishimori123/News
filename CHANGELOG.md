@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| 🤖 **v0.4.81** | 2026-12-27 |  | Hideki Matsui's first game as Giants manager is set: a practice game against DeNA in Okinawa on 16 February 2027. | 26 | 164,808 | about 10 minutes (automatic weekly check; 10 web searches, 0 pages opened: the page reader was blocked) |
 | 🤖 **v0.4.80** | 2026-12-23 |  | Bridging to the US page: Shoki Oda himself announced on 18 December that he will join the Yomiuri Giants, and Rintaro Sasaki gave off-season interviews in Japan. | 26 | 164,600 | about 15 minutes (automatic weekly check; 5 web searches, 0 pages opened: Yahoo! News Japan refused the page reader and the other page reads were stopped) |
 | **v0.4.79** | 2026-12-21 |  | Teruaki Sato's Cubs pay is now reported year by year ($8 million in 2027 rising to $24 million), and Seiya Suzuki is reported to be joining the Padres. | 26 | 164,234 | about 15 minutes (automatic 10-day check; 6 web searches, 5 pages tried, 4 opened) |
 | 🤖 **v0.4.78** | 2026-12-20 |  | Maya Yoshida is joining his hometown club V-Varen Nagasaki (first J.League club since 2009), and Hideki Matsui flew to Japan to meet draft pick Shoki Oda. | 26 | 163,344 | about 15 minutes (automatic weekly check; 10 web searches, 2 pages opened) |
@@ -118,6 +119,24 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.81 — 2026-12-27
+**🤖 Found by: weekly scheduled check**
+**Summary:** Hideki Matsui's first game as Giants manager is set: a practice game against DeNA in Okinawa on 16 February 2027.  
+**Pages on site:** 26  
+**Words on site:** 164808  
+**Time spent:** about 10 minutes (automatic weekly check; 10 web searches, 0 pages opened: the page reader was blocked)
+
+**What changed**
+- `Sports/Baseball/hideki-matsui/data.json`: new status, one new timeline row, two new headlines, the "what comes next" line, and one new "Not verified" item. All items come from headlines seen in search results; no page could be opened.
+- The Giants announced their spring camp games, and Matsui's first game as manager is a practice game against DeNA in Okinawa on 16 Feb 2027 (Daily Sports, 24 Dec). [Source](https://www.daily.co.jp/baseball/2026/12/24/0021166863.shtml)
+- Kyodo News reported the same date on 23 Dec. [Source](https://www.daily.co.jp/baseball/2026/12/23/0021165278.shtml)
+- Sankei Sports says the club "announced" the schedule. [Source](https://news.yahoo.co.jp/articles/35ec7f0967e104737a1847218a1a5650a5bb62f9)
+- Checked with no confirmed news: Maya Yoshida (nothing after the 19–20 Dec Nagasaki announcement), Teruaki Sato, Hideo Nomo, Asashoryu.
+- Not added as fact: the stadium, the start time and Matsui's own words. These are in "Not verified".
+
+**Why**
+- The weekly check found a new, club-announced date for the first game of Matsui's time as manager.
 
 ## v0.4.80 — 2026-12-23
 **🤖 Found by: weekly scheduled check**

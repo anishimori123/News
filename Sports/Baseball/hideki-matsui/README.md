@@ -2,8 +2,8 @@
 
 > 'Godzilla'. A country boy from Ishikawa who was walked on purpose five times in one famous high-school game, became the cleanup hitter of Japan's most popular club under Shigeo Nagashima, then left as a free agent for the New York Yankees. 507 home runs in Japan and America together. World Series MVP in 2009, and gone from the Yankees six weeks later, which is why some Japanese fans still say the club did not treat him right. This page tests that belief against the record: the club did not try to keep him, and he has written that it left him sad and frustrated; but he calls wearing the pinstripes the happiest thing in his career, and the Yankees have honoured and employed him ever since. In October 2026 he went home to manage the Giants because, in his words, love for the club outweighed everything. Known in two countries for the same thing: he never made excuses and never spoke badly of anyone in public.
 
-**Last updated:** 2026-12-20  
-**📌 Status:** Manager of the Yomiuri Giants (Japan) since 23 Oct 2026: 3-year contract, uniform number 90. Retired as a player in Dec 2012. Lives in the New York area. In mid-December 2026 he flew to Japan and met the Giants' first-round draft pick, pitcher Shoki Oda, in person (reported 14 Dec); Oda is since reported to have chosen the Giants. Where Matsui is now is not confirmed.
+**Last updated:** 2026-12-27  
+**📌 Status:** Manager of the Yomiuri Giants (Japan) since 23 Oct 2026: 3-year contract, uniform number 90. Retired as a player in Dec 2012. Lives in the New York area. In mid-December 2026 he flew to Japan and met the Giants' first-round draft pick, pitcher Shoki Oda, in person (reported 14 Dec); Oda is since reported to have chosen the Giants. New on 27 Dec: the Giants announced their spring camp games, and his first game as manager will be a practice game against the DeNA BayStars in Okinawa on 16 Feb 2027. Where Matsui is now is not confirmed.
 
 🖨️ **Colour web page (best for printing):** `docs/sports/baseball/hideki-matsui.html`
 
@@ -126,6 +126,7 @@ _Sources: the official NPB player page for 1993–2002 and Baseball-Reference fo
 | 2025 | 50 | 🇯🇵 | 3 June: Shigeo Nagashima dies. Matsui flies from New York, sits alone with him, gives the eulogy at the funeral, and says he has a promise to keep. Nagashima's daughter reveals that the 'promise' was their running joke that he would one day manage the Giants. |
 | 2026 | 52 | 🇯🇵 | 23 October: named manager of the Yomiuri Giants, 24 years after leaving. Three-year contract, number 90. 'My love for the Giants in the end outweighed everything.' |
 | Dec 2026 | 52 | 🇯🇵 | Flies in from the USA and meets first-round draft pick Shoki Oda (Yokohama High School) in person for the first time (reported 14 Dec). Jiji Press quotes him promising to 'support him responsibly'. Days later Oda is reported to have chosen the Giants over going straight to the USA. |
+| Dec 2026 | 52 | 🇯🇵 | The Giants announce their spring camp games against other clubs (reported 23–24 Dec). His first game as manager is set: a practice game (a warm-up game that does not count in the standings) against the DeNA BayStars in Okinawa on 16 Feb 2027. |
 
 ### Season by season (regular season; Japan's top league 1993–2002, MLB 2003–2012)
 | Season | Club | Games | Batting average | Home runs | RBI |
@@ -170,6 +171,8 @@ _Sources: the official NPB player page for 1993–2002 and Baseball-Reference fo
 ## 📰 5. Headline news
 | Date | Lang | Headline (original) | English | Why it matters |
 |---|---|---|---|---|
+| 2026-12-24 | 🇯🇵 Japanese | [巨人・松井監督の“初陣”が決定 ２・１６沖縄でＤｅＮＡとの練習試合を指揮](https://www.daily.co.jp/baseball/2026/12/24/0021166863.shtml) (Daily Sports) | Giants manager Matsui's 'first battle' is set: he will lead the team in a practice game against DeNA in Okinawa on 16 Feb | The newest news: the date, place and opponent of his first game as manager (headline only). |
+| 2026-12-23 | 🇯🇵 Japanese | [松井監督、２月１６日に初戦](https://www.daily.co.jp/baseball/2026/12/23/0021165278.shtml) (Kyodo News (via Daily Sports)) | Manager Matsui's first game is on 16 February | Japan's main news agency reporting the same date (headline only). |
 | 2026-12-17 | 🇯🇵 Japanese | [巨人入りの横浜・織田翔希、松井秀喜監督との面談で投げかけた質問「どのような球団なのか」](https://news.yahoo.co.jp/articles/3ea223e9a395fe1421fda31311e1257a439eff20) (Nikkan Sports (via Yahoo! News Japan)) | Yokohama's Shoki Oda, who is joining the Giants: the question he put to manager Hideki Matsui at their meeting: 'What kind of club is it?' | The result of the visit: Oda is described as joining the Giants (headline only; the date is my best reading, see Not verified). Yahoo links die within weeks. |
 | 2026-12-14 | 🇯🇵 Japanese | [巨人の松井秀喜監督、織田翔希投手と面談 「責任持ってサポート」―プロ野球・入団交渉](https://www.jiji.com/jc/article?k=2026121400570&g=spo&m=rss) (Jiji Press) | Giants manager Hideki Matsui meets pitcher Shoki Oda: 'we will support him responsibly'; pro baseball signing talks | A news agency confirming the meeting (headline only). |
 | 2026-12-14 | 🇯🇵 Japanese | [プロ野球:巨人・松井秀喜新監督、強行指名の横浜高・織田と面談「目の力強い」](https://www.nikkei.com/article/DGXZQODH141X20U6A211C2000000/) (Nikkei) | Pro baseball: new Giants manager Hideki Matsui meets Yokohama High's Oda, whom the club drafted against his stated wish: 'his eyes are strong' | Japan's main business newspaper on the same meeting (headline only). |
@@ -618,7 +621,7 @@ This is what he is doing now. The Giants job normally goes to a former ace or cl
 - Words from Ichiro, Sadaharu Oh, Koji Uehara or the Yankees' Cashman and Judge: none found.
 
 #### What comes next
-- Mid-January 2027: back in Japan. 1 February: spring camp. 26 March 2027: opening day against Chunichi (NPB schedule). ([source](https://npb.jp/games/2027/schedule_03_detail.html))
+- Mid-January 2027: back in Japan. 1 February: spring camp. 16 February: first game as manager, a practice game against DeNA in Okinawa. 26 March 2027: opening day against Chunichi (NPB schedule). ([source](https://npb.jp/games/2027/schedule_03_detail.html))
 - His Yankees post: Sports Hochi still gave his title as special adviser to the Yankees' general manager on the day he was appointed. Whether he has since resigned, paused or kept it is not confirmed. ([source](https://hochi.news/articles/20261023-OHT1T51182.html))
 - Open questions: can a first-time manager win without a proven strategist beside him; will Oda sign; how does he split life between Tokyo and a family in New York; what happens to his children's-baseball foundation.
 
@@ -1001,6 +1004,7 @@ _Read on 2026-11-29. All 20 top-level comments, plus the 3 replies under the Mat
 - Details of his Tarrytown (18 May 2024) and Ardsley (12 Oct 2024) clinics beyond the dates in the foundation's filing: the venue is the owner's identification from video, and the exact dates of several YouTube clinic videos are worked out from 'posted N days ago', not stated. Whether he plays in any local adult league in Westchester: no source found.
 - Oda: his own reaction to number 55; the exact wording of the posting promise; the bonus the Giants offered; whether the '10 MLB clubs' count is right (another report says 12 planned); whether Matsui has spoken to Oda or his family privately.
 - Oda meeting, Dec 2026 (checked 20 Dec 2026): only headlines were read. Not confirmed: the exact day and place of the meeting, the publication dates of the Full-Count and Nikkan Sports articles, an official Giants or Oda statement that he has signed, and whether Matsui has flown back to New York. A Daily Shincho column calls the story 'too beautiful' and questions it (opinion, not fact): https://news.yahoo.co.jp/articles/1db9ac89e7eeb6159f5198ec37eb3820d76a0202
+- First game as manager (checked 27 Dec 2026): only headlines were read; the page reader was blocked in this check. Not confirmed: the stadium in Okinawa, the start time, the full list of spring camp games, and anything Matsui said about it.
 
 ## 🎥 Appendix: videos and interviews
 Links seen in search results; I did not open the videos, so titles and dates come from the listings. No photo or video of him is stored on this site.
