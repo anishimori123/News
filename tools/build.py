@@ -46,6 +46,47 @@ def auto_badge(key):
     return f' <span class="auto" title="{E(c["task"])}">🔄 Auto-check: {E(c["when_short"])}</span>' if c else ""
 
 
+def auto_updates():
+    """Which pages did a scheduled task really change? Read from CHANGELOG.md: every entry that carries the
+    "🤖 Found by:" line, and the data files it names. Returns (per-page dict, list of entries), newest first.
+    Nothing to maintain by hand: the scheduled tasks already write that line."""
+    import re
+    path = ROOT / "CHANGELOG.md"
+    if not path.exists():
+        return {}, []
+    by_page, entries = {}, []
+    for block in re.split(r"(?m)^(?=## v[\d.]+ — )", path.read_text(encoding="utf-8")):
+        m = re.match(r"## (v[\d.]+) — ([\d-]+)", block)
+        if not m or "**🤖 Found by:" not in block:
+            continue
+        sm = re.search(r"\*\*Summary:\*\*\s*(.*)", block)
+        e = {"v": m.group(1), "date": m.group(2), "summary": sm.group(1).strip() if sm else "",
+             "pages": list(dict.fromkeys(re.findall(r"`([\w/.-]+)/data\.json`", block)))}
+        entries.append(e)
+        for key in e["pages"]:
+            by_page.setdefault(key, e)  # the file is newest first, so the first one seen is the latest
+            by_page.setdefault(key + "#count", 0)
+            by_page[key + "#count"] += 1
+    return by_page, entries
+
+
+def nice_date(iso):
+    from datetime import date
+    d = date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%b %Y')}"
+
+
+def updated_badge(key):
+    """The blue check mark on a home-page card: the last time a scheduled task changed this page."""
+    by_page, _ = auto_updates()
+    e = by_page.get(key)
+    if not e:
+        return ""
+    n = by_page[key + "#count"]
+    tip = f'{e["v"]}: {e["summary"]} ({n} automatic update{"s" if n != 1 else ""} so far)'
+    return f' <span class="autoupd" title="{E(tip)}">✅ Auto-updated {E(nice_date(e["date"]))}</span>'
+
+
 def auto_note(key):
     c = auto_check(key)
     if not c:
@@ -322,6 +363,7 @@ h3{font-size:1.08rem;margin:1.2em 0 .3em}.ja{color:var(--ink2);font-weight:400;f
 .photo{border:2px dashed #b9b6ab;border-radius:12px;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--ink2);font-size:.82rem;padding:10px;background:#fff}
 .photo img{max-width:100%;border-radius:8px}.figure{width:110px}
 .auto{display:inline-block;background:#e6f4ea;border:1px solid #9ccfa8;color:#1e5c2f;border-radius:999px;padding:1px 9px;font-size:.78rem;font-weight:600;white-space:nowrap}
+.autoupd{display:inline-block;background:#e3efff;border:1px solid #8fb4e8;color:#17407a;border-radius:999px;padding:1px 9px;font-size:.78rem;font-weight:600;white-space:nowrap}
 .autonote{background:#e6f4ea;border-left:6px solid #3d9a5a;padding:8px 14px;border-radius:8px;margin:10px 0;font-size:.9rem}
 .status{background:var(--warm);border-left:6px solid #eda100;padding:12px 16px;border-radius:8px;margin:14px 0}
 .box{background:var(--soft);border-left:6px solid var(--blue);padding:12px 16px;border-radius:8px;margin:14px 0}
@@ -1062,7 +1104,7 @@ def main():
             others.append((folder, cat, d))
             print("built", out.relative_to(ROOT))
     cards = "".join(f'<div class="card"><h3>{d.get("emoji", "⚽")} <a href="sports/{s.lower()}/{d["id"]}.html">{E(d["name"])} {E(d["name_ja"])}</a></h3>'
-                    f'<p>{E(d["summary"])}</p><p class="small">{E(s)} · updated {E(d["updated"])}{auto_badge(f"Sports/{s}/" + d["id"])}</p></div>' for s, d in people)
+                    f'<p>{E(d["summary"])}</p><p class="small">{E(s)} · updated {E(d["updated"])}{auto_badge(f"Sports/{s}/" + d["id"])}{updated_badge(f"Sports/{s}/" + d["id"])}</p></div>' for s, d in people)
     others.sort(key=lambda x: (x[2].get("order", 5), x[2]["name"]))
 
     def sect(cat, d):
@@ -1074,10 +1116,18 @@ def main():
         key = f"{f}/{cat}/{d['id']}" if cat else f"{f}/{d['id']}"
         where = sect(cat, d) or f
         return (f'<div class="card"><h3>{d.get("emoji", "🤝")} <a href="{f.lower()}/{sub}{d["id"]}.html">{E(d["name"])} {E(d.get("name_ja", ""))}</a></h3>'
-                f'<p>{E(d["summary"])}</p><p class="small">{E(where)} · updated {E(d["updated"])}{auto_badge(key)}</p></div>')
+                f'<p>{E(d["summary"])}</p><p class="small">{E(where)} · updated {E(d["updated"])}{auto_badge(key)}{updated_badge(key)}</p></div>')
 
     ocards = "".join(ocard(f, cat, d) for f, cat, d in others if not sect(cat, d))
-    body = f"<h1>📚 People I follow / Reading and Movies</h1><p>My own database: athletes and the people around them, how the sports business works, and my reading and movie lists.</p><h2>🏅 Sports</h2>{cards}"
+    titles = {f"Sports/{s}/{d['id']}": d["name"] for s, d in people}
+    titles.update({(f"{f}/{c}/{d['id']}" if c else f"{f}/{d['id']}"): d["name"] for f, c, d in others})
+    recent = [e for e in auto_updates()[1] if e["pages"]][:5]
+    latest = ""
+    if recent:
+        items = "".join(f'<li><b>{E(nice_date(e["date"]))}</b> · {E(", ".join(titles.get(k, k) for k in e["pages"]))}: {E(e["summary"])} <span class="small">({E(e["v"])})</span></li>' for e in recent)
+        latest = ('<div class="autonote"><b>✅ Latest automatic updates</b> (found by the scheduled checks, newest first). '
+                  f'A page with the blue <span class="autoupd">✅ Auto-updated</span> mark below was changed by a scheduled check on that date.<ul>{items}</ul></div>')
+    body = f"<h1>📚 People I follow / Reading and Movies</h1><p>My own database: athletes and the people around them, how the sports business works, and my reading and movie lists.</p>{latest}<h2>🏅 Sports</h2>{cards}"
     if ocards:
         body += f"<h2>🤝 Agents</h2>{ocards}"
     for cat in sorted({sect(c, d) for _, c, d in others if sect(c, d)}, key=lambda c: (CATEGORY_ORDER.index(c) if c in CATEGORY_ORDER else 99, c)):  # sub-categories under Agents, each with its own heading
@@ -1088,7 +1138,7 @@ def main():
     if checks:
         rows = [[E(c["task"]), E(c["when"]), E(c["covers"])] for c in checks]
         body += ('<h2>🔄 Automatic checks</h2><p>Pages with the green <span class="auto">🔄 Auto-check</span> label are checked for news by a scheduled task. '
-                 'Each run uses some plan usage. To stop one, pause or delete it in Claude’s scheduled tasks list, then remove it from <code>tools/site_config.json</code> so the label disappears.</p>'
+                 'Each run uses some plan usage. To stop one, pause or delete it in Claude’s scheduled tasks list, then remove it from <code>tools/site_config.json</code> so the label disappears. The blue <span class="autoupd">✅ Auto-updated</span> mark is different: it shows the last date a check really changed that page (read from the 🤖 entries in CHANGELOG.md).</p>'
                  + table(["Scheduled task", "When it runs", "Pages it covers"], rows))
     (ROOT / "docs" / "index.html").write_text(page("People I follow / Reading and Movies", body, 0), encoding="utf-8")
     (ROOT / "docs" / ".nojekyll").write_text("", encoding="utf-8")

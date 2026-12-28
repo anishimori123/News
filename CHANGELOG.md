@@ -7,6 +7,7 @@
 
 | Version | Date | 🆕 New people / pages | What changed, in one line | Pages on site | Words on site | Time spent |
 |---|---|---|---|---|---|---|
+| **v0.4.82** | 2026-12-27 |  | The home page now shows a blue "✅ Auto-updated" mark, with the date, on every page a scheduled check has changed, plus a short "Latest automatic updates" list at the top. | 26 | 164,808 | about 15 minutes (no helpers) |
 | 🤖 **v0.4.81** | 2026-12-27 |  | Hideki Matsui's first game as Giants manager is set: a practice game against DeNA in Okinawa on 16 February 2027. | 26 | 164,808 | about 10 minutes (automatic weekly check; 10 web searches, 0 pages opened: the page reader was blocked) |
 | 🤖 **v0.4.80** | 2026-12-23 |  | Bridging to the US page: Shoki Oda himself announced on 18 December that he will join the Yomiuri Giants, and Rintaro Sasaki gave off-season interviews in Japan. | 26 | 164,600 | about 15 minutes (automatic weekly check; 5 web searches, 0 pages opened: Yahoo! News Japan refused the page reader and the other page reads were stopped) |
 | **v0.4.79** | 2026-12-21 |  | Teruaki Sato's Cubs pay is now reported year by year ($8 million in 2027 rising to $24 million), and Seiya Suzuki is reported to be joining the Padres. | 26 | 164,234 | about 15 minutes (automatic 10-day check; 6 web searches, 5 pages tried, 4 opened) |
@@ -119,6 +120,21 @@
 <!-- SUMMARY:END -->
 
 How to add an entry: put it directly below this line, newest first. Start with `## vX.Y.Z — YYYY-MM-DD`, then `**Summary:**` (one sentence) and `**Time spent:**`, `**What changed**` and `**Why**`. `python tools/build.py` fills in `**New pages:**`, `**Pages on site:**` and `**Words on site:**` for the newest entry and updates the chart and table above.
+
+## v0.4.82 — 2026-12-27
+**Summary:** The home page now shows a blue "✅ Auto-updated" mark, with the date, on every page a scheduled check has changed, plus a short "Latest automatic updates" list at the top.  
+**Pages on site:** 26  
+**Words on site:** 164808  
+**Time spent:** about 15 minutes (no helpers)
+
+**What changed**
+- `tools/build.py`: new blue "✅ Auto-updated <date>" mark on home-page cards. It shows the last date a scheduled check really changed that page. Hover over it to read what changed.
+- `tools/build.py`: new green box at the top of the home page listing the five newest automatic updates.
+- The marks are read from the "🤖 Found by" entries in this file, so nothing has to be kept up to date by hand.
+- The green "🔄 Auto-check" label is unchanged: it only says a page is being watched.
+
+**Why**
+- The owner asked for a check mark to see at a glance what the scheduled checks have updated.
 
 ## v0.4.81 — 2026-12-27
 **🤖 Found by: weekly scheduled check**
